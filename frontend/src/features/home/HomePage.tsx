@@ -31,6 +31,14 @@ export function HomePage() {
   const navigate = useNavigate();
   const [query, setQuery] = useState('');
 
+  const getStringList = (key: string): string[] => {
+    const val: unknown = t(key, { returnObjects: true });
+    return Array.isArray(val) ? val.filter((item): item is string => typeof item === 'string') : [];
+  };
+
+  const aiPoints = getStringList('security.aiPoints');
+  const vaultPoints = getStringList('security.vaultPoints');
+
   function handleSearchSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const cleaned = query.trim();
@@ -391,7 +399,7 @@ export function HomePage() {
                 <h3 className="font-serif text-lg font-bold">{t('security.aiTitle')}</h3>
               </div>
               <ul className="mt-4 space-y-2.5 text-sm text-ink-700">
-                {(t('security.aiPoints', { returnObjects: true }) as string[]).map((pt) => (
+                {aiPoints.map((pt) => (
                   <li key={pt} className="flex items-start gap-2.5">
                     <span
                       className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-navy-900"
@@ -417,7 +425,7 @@ export function HomePage() {
                 <h3 className="font-serif text-lg font-bold">{t('security.vaultTitle')}</h3>
               </div>
               <ul className="mt-4 space-y-2.5 text-sm text-ink-700">
-                {(t('security.vaultPoints', { returnObjects: true }) as string[]).map((pt) => (
+                {vaultPoints.map((pt) => (
                   <li key={pt} className="flex items-start gap-2.5">
                     <span
                       className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-navy-900"

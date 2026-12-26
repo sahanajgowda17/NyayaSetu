@@ -55,5 +55,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pytest
-      - run: pytest tests/test_firewall.py
-      - run: python evaluation/evaluate_rag_and_firewall.py
+      - run: python -m pytest tests/test_firewall.py
+      - run: python -m evaluation.evaluate_rag_and_firewall
