@@ -5,8 +5,11 @@
   "description": "NyayaSetu - Privacy-First Legal Aid & Rights Awareness Portal (Frontend)",
   "type": "module",
   "scripts": {
+    "sync:data": "node scripts/sync-seed-data.mjs",
+    "predev": "node scripts/sync-seed-data.mjs",
     "dev": "vite",
     "typecheck": "tsc --noEmit",
+    "prebuild": "node scripts/sync-seed-data.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run"

@@ -1,6 +1,10 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { AppLayout } from './components/layout/AppLayout';
 import { HomePage } from './features/home/HomePage';
+import { RightsCentrePage } from './features/rights/RightsCentrePage';
+import { RightDetailPage } from './features/rights/RightDetailPage';
+import { LegalAidDirectoryPage } from './features/legal-aid/LegalAidDirectoryPage';
+import { GuidedNavigatorPage } from './features/navigator/GuidedNavigatorPage';
 import { MilestoneStubPage } from './components/common/MilestoneStubPage';
 
 export function App() {
@@ -10,79 +14,10 @@ export function App() {
         <Route element={<AppLayout />}>
           <Route index element={<HomePage />} />
 
-          <Route
-            path="/rights"
-            element={
-              <MilestoneStubPage
-                title="Rights Awareness Centre"
-                phaseLabel="Phase 2 — Verified Legal Knowledge Base"
-                summary="Searchable, externalized legal rights modules covering RTI, Labour Rights, PWDVA 2005, Consumer Protection Act 2019, Property & Land Rights, Fundamental Rights, and Free Legal Aid."
-                officialUrl="https://www.indiacode.nic.in/"
-                officialLabel="India Code (Official Acts)"
-                plannedFeatures={[
-                  'Simple-language explanations in English, Kannada, and Hindi',
-                  'Relevant statutory provisions & who each right applies to',
-                  'Practical examples, next steps, and general document checklists',
-                  'Verified official government source links & last-verified dates',
-                ]}
-              />
-            }
-          />
-
-          <Route
-            path="/rights/:slug"
-            element={
-              <MilestoneStubPage
-                title="Legal Right Detail Record"
-                phaseLabel="Phase 2 — Source-Verified Content"
-                summary="Individual rights pages load structured, verified JSON/API records so content can be updated and re-verified without rebuilding the frontend."
-                officialUrl="https://www.indiacode.nic.in/"
-                officialLabel="India Code (Official Repository)"
-                plannedFeatures={[
-                  'Verified statutory references and plain-language breakdown',
-                  'Official source link with verification timestamp',
-                  'Downloadable/printable general document checklist',
-                ]}
-              />
-            }
-          />
-
-          <Route
-            path="/legal-aid"
-            element={
-              <MilestoneStubPage
-                title="Find Free Legal Aid (Karnataka)"
-                phaseLabel="Phase 2 — Verified District Directory"
-                summary="District-wise directory connecting citizens to NALSA, KSLSA, DLSA (Bengaluru Urban & Bengaluru Rural), TLSCs, and Lok Adalat information."
-                officialUrl="https://kslsa.kar.nic.in/"
-                officialLabel="Karnataka State Legal Services Authority (KSLSA)"
-                plannedFeatures={[
-                  'State and district selector designed to scale nationwide',
-                  'Strict Verified vs. Needs Verification badge on every record',
-                  'Free OpenStreetMap/Leaflet office locations for verified coordinates',
-                  'Zero fabricated addresses or telephone numbers',
-                ]}
-              />
-            }
-          />
-
-          <Route
-            path="/navigator"
-            element={
-              <MilestoneStubPage
-                title="Guided Legal Help Navigator"
-                phaseLabel="Phase 2 — Anonymous Step-by-Step Wizard"
-                summary="An 8-step privacy-first wizard guiding citizens from an everyday concern to potentially relevant rights, a general document checklist, and district-level legal aid offices."
-                officialUrl="https://nalsa.gov.in/"
-                officialLabel="National Legal Services Authority (NALSA)"
-                plannedFeatures={[
-                  'Zero login and zero storage of personal case narratives',
-                  'General non-sensitive question branching by problem category',
-                  'Non-binding guidance with official next-step referrals',
-                ]}
-              />
-            }
-          />
+          <Route path="/rights" element={<RightsCentrePage />} />
+          <Route path="/rights/:slug" element={<RightDetailPage />} />
+          <Route path="/legal-aid" element={<LegalAidDirectoryPage />} />
+          <Route path="/navigator" element={<GuidedNavigatorPage />} />
 
           <Route
             path="/assistant"

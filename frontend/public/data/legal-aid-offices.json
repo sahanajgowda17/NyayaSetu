@@ -1,0 +1,194 @@
+[
+  {
+    "id": "office-nalsa-national",
+    "institution_type": "NALSA",
+    "state_code": "IN",
+    "district_code": "ALL",
+    "taluk_code": null,
+    "name": {
+      "en": "National Legal Services Authority (NALSA)",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ (NALSA)",
+      "hi": "राष्ट्रीय विधिक सेवा प्राधिकरण (NALSA)"
+    },
+    "coverage_note": {
+      "en": "Apex statutory body providing free legal aid framework nationwide under the Legal Services Authorities Act, 1987.",
+      "kn": "ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ ಕಾಯ್ದೆ, 1987 ರಡಿ ರಾಷ್ಟ್ರವ್ಯಾಪಿ ಉಚಿತ ಕಾನೂನು ನೆರವು ನೀಡುವ ಸರ್ವೋಚ್ಚ ಸಂಸ್ಥೆ.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के तहत देशभर में निःशुल्क विधिक सहायता का शीर्ष निकाय।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-nalsa",
+    "verification_status": "verified_portal_root",
+    "last_verified_at": "2026-12-26",
+    "verification_note": {
+      "en": "Official national portal and 15100 toll-free reference confirmed via NALSA framework. Check office street address and hours directly on nalsa.gov.in.",
+      "kn": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಪೋರ್ಟಲ್ ಮತ್ತು 15100 ಉಚಿತ ಸಹಾಯವಾಣಿ ಉಲ್ಲೇಖ. ಕಚೇರಿ ವಿಳಾಸ ಮತ್ತು ಸಮಯವನ್ನು nalsa.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आधिकारिक राष्ट्रीय पोर्टल और 15100 टोल-फ्री संदर्भ। कार्यालय का पता और समय nalsa.gov.in पर सत्यापित करें।"
+    }
+  },
+  {
+    "id": "office-kslsa-state",
+    "institution_type": "KSLSA",
+    "state_code": "KA",
+    "district_code": "ALL",
+    "taluk_code": null,
+    "name": {
+      "en": "Karnataka State Legal Services Authority (KSLSA)",
+      "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ (KSLSA)",
+      "hi": "कर्नाटक राज्य विधिक सेवा प्राधिकरण (KSLSA)"
+    },
+    "coverage_note": {
+      "en": "State-level authority overseeing all District Legal Services Authorities (DLSAs), Taluk Committees (TLSCs), and Lok Adalats in Karnataka.",
+      "kn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಜಿಲ್ಲಾ (DLSA), ತಾಲೂಕು (TLSC) ಸಮಿತಿಗಳು ಮತ್ತು ಲೋಕ್ ಅದಾಲತ್‌ಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವ ರಾಜ್ಯ ಪ್ರಾಧಿಕಾರ.",
+      "hi": "कर्नाटक के सभी जिला (DLSA), तालुका (TLSC) और लोक अदालतों की निगरानी करने वाला राज्य प्राधिकरण।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-kslsa",
+    "verification_status": "needs_verification",
+    "last_verified_at": null,
+    "verification_note": {
+      "en": "Direct phone, email, room address, and GPS pin must be verified from kslsa.kar.nic.in before publishing here.",
+      "kn": "ನೇರ ದೂರವಾಣಿ, ಇಮೇಲ್, ವಿಳಾಸ ಮತ್ತು GPS ಸ್ಥಳವನ್ನು kslsa.kar.nic.in ನಿಂದ ಪರಿಶೀಲಿಸಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುವುದು.",
+      "hi": "सीधा फ़ोन, ईमेल, पता और GPS स्थान kslsa.kar.nic.in से सत्यापित होने के बाद ही प्रकाशित किया जाएगा।"
+    }
+  },
+  {
+    "id": "office-dlsa-blr-urban",
+    "institution_type": "DLSA",
+    "state_code": "KA",
+    "district_code": "KA-BLR-U",
+    "taluk_code": null,
+    "name": {
+      "en": "District Legal Services Authority — Bengaluru Urban",
+      "kn": "ಜಿಲ್ಲಾ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ — ಬೆಂಗಳೂರು ನಗರ",
+      "hi": "जिला विधिक सेवा प्राधिकरण — बेंगलुरु शहरी"
+    },
+    "coverage_note": {
+      "en": "District-level free legal aid desk serving eligible citizens across Bengaluru Urban district.",
+      "kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆಯ ಅರ್ಹ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಕಾನೂನು ನೆರವು ನೀಡುವ ಜಿಲ್ಲಾ ಕಚೇರಿ.",
+      "hi": "बेंगलुरु शहरी जिले के पात्र नागरिकों के लिए जिला स्तरीय निःशुल्क विधिक सहायता केंद्र।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-kslsa",
+    "verification_status": "needs_verification",
+    "last_verified_at": null,
+    "verification_note": {
+      "en": "Street address, direct landline, timings, and map pin pending Phase 3 manual verification against KSLSA official listing.",
+      "kn": "ವಿಳಾಸ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಸಮಯ ಮತ್ತು ನಕ್ಷೆ ಸ್ಥಳವನ್ನು KSLSA ಅಧಿಕೃತ ಪಟ್ಟಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸುವುದು ಬಾಕಿಯಿದೆ.",
+      "hi": "पता, लैंडलाइन, समय और मैप पिन KSLSA की आधिकारिक सूची से सत्यापन हेतु लंबित हैं।"
+    }
+  },
+  {
+    "id": "office-dlsa-blr-rural",
+    "institution_type": "DLSA",
+    "state_code": "KA",
+    "district_code": "KA-BLR-R",
+    "taluk_code": null,
+    "name": {
+      "en": "District Legal Services Authority — Bengaluru Rural",
+      "kn": "ಜಿಲ್ಲಾ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ — ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ",
+      "hi": "जिला विधिक सेवा प्राधिकरण — बेंगलुरु ग्रामीण"
+    },
+    "coverage_note": {
+      "en": "District-level free legal aid desk serving eligible citizens across Bengaluru Rural district (Devanahalli, Doddaballapura, Hoskote, Nelamangala).",
+      "kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ ಜಿಲ್ಲೆಯ (ದೇವನಹಳ್ಳಿ, ದೊಡ್ಡಬಳ್ಳಾಪುರ, ಹೊಸಕೋಟೆ, ನೆಲಮಂಗಲ) ಅರ್ಹ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಕಾನೂನು ನೆರವು.",
+      "hi": "बेंगलुरु ग्रामीण जिले (देवनहल्ली, डोड्डाबल्लापुर, होसकोटे, नेलमंगला) के लिए जिला विधिक सहायता केंद्र।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-kslsa",
+    "verification_status": "needs_verification",
+    "last_verified_at": null,
+    "verification_note": {
+      "en": "Street address, direct landline, timings, and map pin pending manual verification against KSLSA official listing.",
+      "kn": "ವಿಳಾಸ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಸಮಯ ಮತ್ತು ನಕ್ಷೆ ಸ್ಥಳವನ್ನು KSLSA ಅಧಿಕೃತ ಪಟ್ಟಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸುವುದು ಬಾಕಿಯಿದೆ.",
+      "hi": "पता, लैंडलाइन, समय और मैप पिन KSLSA की आधिकारिक सूची से सत्यापन हेतु लंबित हैं।"
+    }
+  },
+  {
+    "id": "office-tlsc-blr-rural",
+    "institution_type": "TLSC",
+    "state_code": "KA",
+    "district_code": "KA-BLR-R",
+    "taluk_code": null,
+    "name": {
+      "en": "Taluk Legal Services Committees (TLSC) — Bengaluru Rural Taluks",
+      "kn": "ತಾಲೂಕು ಕಾನೂನು ಸೇವೆಗಳ ಸಮಿತಿಗಳು (TLSC) — ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ",
+      "hi": "तालुका विधिक सेवा समितियाँ (TLSC) — बेंगलुरु ग्रामीण"
+    },
+    "coverage_note": {
+      "en": "Taluk-level legal aid front offices covering Devanahalli, Doddaballapura, Hoskote, and Nelamangala court complexes.",
+      "kn": "ದೇವನಹಳ್ಳಿ, ದೊಡ್ಡಬಳ್ಳಾಪುರ, ಹೊಸಕೋಟೆ ಮತ್ತು ನೆಲಮಂಗಲ ನ್ಯಾಯಾಲಯ ಆವರಣಗಳಲ್ಲಿರುವ ತಾಲೂಕು ಕಾನೂನು ನೆರವು ಕೇಂದ್ರಗಳು.",
+      "hi": "देवनहल्ली, डोड्डाबल्लापुर, होसकोटे और नेलमंगला के तालुका स्तरीय विधिक सहायता केंद्र।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-kslsa",
+    "verification_status": "needs_verification",
+    "last_verified_at": null,
+    "verification_note": {
+      "en": "Individual taluk committee desk numbers and addresses require verification via KSLSA / local court complex notice boards.",
+      "kn": "ಪ್ರತಿ ತಾಲೂಕು ಸಮಿತಿಯ ವಿಳಾಸ ಮತ್ತು ದೂರವಾಣಿಯನ್ನು KSLSA ಅಥವಾ ಸ್ಥಳೀಯ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "प्रत्येक तालुका समिति का पता और संपर्क KSLSA या स्थानीय न्यायालय से सत्यापित करें।"
+    }
+  },
+  {
+    "id": "office-lok-adalat-ka",
+    "institution_type": "LOK_ADALAT",
+    "state_code": "KA",
+    "district_code": "ALL",
+    "taluk_code": null,
+    "name": {
+      "en": "National & State Lok Adalat Venues (Karnataka)",
+      "kn": "ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ರಾಜ್ಯ ಲೋಕ್ ಅದಾಲತ್ ಕೇಂದ್ರಗಳು (ಕರ್ನಾಟಕ)",
+      "hi": "राष्ट्रीय एवं राज्य लोक अदालत केंद्र (कर्नाटक)"
+    },
+    "coverage_note": {
+      "en": "Alternative dispute resolution forum organized periodically by NALSA/KSLSA/DLSA for amicable settlement of compoundable and pending civil disputes with no court fee.",
+      "kn": "ನ್ಯಾಯಾಲಯ ಶುಲ್ಕವಿಲ್ಲದೆ ಪರಸ್ಪರ ಒಪ್ಪಿಗೆಯ ಮೂಲಕ ವಿವಾದಗಳನ್ನು ಬಗೆಹರಿಸಲು NALSA/KSLSA/DLSA ಆಯೋಜಿಸುವ ಪರ್ಯಾಯ ವೇದಿಕೆ.",
+      "hi": "बिना कोर्ट फ़ीस के आपसी सहमति से विवादों के निपटारे हेतु NALSA/KSLSA/DLSA द्वारा आयोजित वैकल्पिक मंच।"
+    },
+    "helpline": "15100",
+    "address": null,
+    "phone": null,
+    "email": null,
+    "timings": null,
+    "lat": null,
+    "lng": null,
+    "source_id": "src-nalsa",
+    "verification_status": "needs_verification",
+    "last_verified_at": null,
+    "verification_note": {
+      "en": "Upcoming Lok Adalat dates and venue lists are published per schedule on nalsa.gov.in and kslsa.kar.nic.in.",
+      "kn": "ಮುಂಬರುವ ಲೋಕ್ ಅದಾಲತ್ ದಿನಾಂಕ ಮತ್ತು ಸ್ಥಳಗಳನ್ನು nalsa.gov.in ಮತ್ತು kslsa.kar.nic.in ನಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.",
+      "hi": "आगामी लोक अदालत की तिथियाँ और स्थान nalsa.gov.in और kslsa.kar.nic.in पर प्रकाशित किए जाते हैं।"
+    }
+  }
+]

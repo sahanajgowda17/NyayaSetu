@@ -1,0 +1,198 @@
+[
+  {
+    "id": "cat-unpaid-wages",
+    "label": {
+      "en": "Salary / Wages Not Paid or Labour Issue",
+      "kn": "ಸಂಬಳ / ವೇತನ ಬಾಕಿ ಅಥವಾ ಕಾರ್ಮಿಕ ಸಮಸ್ಯೆ",
+      "hi": "वेतन / मजदूरी बकाया या श्रम समस्या"
+    },
+    "right_slugs": ["labour", "free-legal-aid"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_written_proof",
+        "prompt": {
+          "en": "Do you have any basic proof of work (messages, attendance, pay slips, or bank credits)?",
+          "kn": "ಕೆಲಸ ಮಾಡಿದ ಮೂಲ ಪುರಾವೆ (ಸಂದೇಶ, ಹಾಜರಾತಿ, ವೇತನ ಚೀಟಿ ಅಥವಾ ಬ್ಯಾಂಕ್ ವಿವರ) ಇದೆಯೇ?",
+          "hi": "क्या आपके पास कार्य का कोई मूल प्रमाण (संदेश, उपस्थिति, वेतन पर्ची या बैंक रिकॉर्ड) है?"
+        }
+      },
+      {
+        "id": "q_written_request",
+        "prompt": {
+          "en": "Have you already sent a written request asking for pending wages?",
+          "kn": "ಬಾಕಿ ವೇತನಕ್ಕಾಗಿ ನೀವು ಈಗಾಗಲೇ ಲಿಖಿತ ಮನವಿ ಕಳುಹಿಸಿದ್ದೀರಾ?",
+          "hi": "क्या आप पहले ही बकाया वेतन के लिए लिखित अनुरोध भेज चुके हैं?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-rti",
+    "label": {
+      "en": "Need Official Government Information (RTI)",
+      "kn": "ಸರ್ಕಾರಿ ದಾಖಲೆ ಅಥವಾ ಮಾಹಿತಿ ಬೇಕಿದೆ (RTI)",
+      "hi": "सरकारी रिकॉर्ड या जानकारी चाहिए (RTI)"
+    },
+    "right_slugs": ["rti"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_dept_known",
+        "prompt": {
+          "en": "Do you know which government department or office holds the record?",
+          "kn": "ಯಾವ ಸರ್ಕಾರಿ ಇಲಾಖೆ ಅಥವಾ ಕಚೇರಿಯಲ್ಲಿ ದಾಖಲೆ ಇದೆ ಎಂದು ತಿಳಿದಿದೆಯೇ?",
+          "hi": "क्या आप जानते हैं कि रिकॉर्ड किस सरकारी विभाग या कार्यालय के पास है?"
+        }
+      },
+      {
+        "id": "q_prior_rti",
+        "prompt": {
+          "en": "Have you already submitted an RTI and crossed the reply window?",
+          "kn": "ನೀವು ಈಗಾಗಲೇ RTI ಸಲ್ಲಿಸಿದ್ದು ಉತ್ತರದ ಅವಧಿ ಮುಗಿದಿದೆಯೇ?",
+          "hi": "क्या आप पहले ही RTI आवेदन कर चुके हैं और उत्तर की समय-सीमा समाप्त हो गई है?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-domestic-violence",
+    "label": {
+      "en": "Domestic Violence / Safety Concern",
+      "kn": "ಗೃಹ ಹಿಂಸೆ / ಸುರಕ್ಷತೆಯ ಕಾಳಜಿ",
+      "hi": "घरेलू हिंसा / सुरक्षा चिंता"
+    },
+    "right_slugs": ["domestic-violence", "free-legal-aid"],
+    "urgent_safety_flag": true,
+    "questions": [
+      {
+        "id": "q_immediate_danger",
+        "prompt": {
+          "en": "Are you or someone with you in immediate physical danger right now?",
+          "kn": "ನೀವು ಅಥವಾ ನಿಮ್ಮ ಜೊತೆಗಿರುವವರು ಈಗ ತಕ್ಷಣದ ದೈಹಿಕ ಅಪಾಯದಲ್ಲಿದ್ದೀರಾ?",
+          "hi": "क्या आप या आपके साथ कोई व्यक्ति इस समय तत्काल शारीरिक खतरे में है?"
+        }
+      },
+      {
+        "id": "q_support_contact",
+        "prompt": {
+          "en": "Would you like information on Protection Officers, One Stop Centres, and free legal aid?",
+          "kn": "ರಕ್ಷಣಾ ಅಧಿಕಾರಿ, ಒನ್ ಸ್ಟಾಪ್ ಸೆಂಟರ್ ಮತ್ತು ಉಚಿತ ಕಾನೂನು ನೆರವಿನ ಮಾಹಿತಿ ಬೇಕೇ?",
+          "hi": "क्या आपको संरक्षण अधिकारी, वन स्टॉप सेंटर और निःशुल्क विधिक सहायता की जानकारी चाहिए?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-consumer",
+    "label": {
+      "en": "Defective Product / Refund / Consumer Dispute",
+      "kn": "ದೋಷಯುಕ್ತ ವಸ್ತು / ಮರುಪಾವತಿ / ಗ್ರಾಹಕ ವಿವಾದ",
+      "hi": "खराब उत्पाद / रिफंड / उपभोक्ता विवाद"
+    },
+    "right_slugs": ["consumer"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_invoice",
+        "prompt": {
+          "en": "Do you still have the purchase bill, invoice, or order receipt?",
+          "kn": "ಖರೀದಿ ಬಿಲ್ ಅಥವಾ ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ರಸೀದಿ ನಿಮ್ಮ ಬಳಿ ಇದೆಯೇ?",
+          "hi": "क्या आपके पास खरीद बिल या ऑनलाइन ऑर्डर रसीद मौजूद है?"
+        }
+      },
+      {
+        "id": "q_seller_contacted",
+        "prompt": {
+          "en": "Have you raised a written complaint with the seller or service provider?",
+          "kn": "ಮಾರಾಟಗಾರರು ಅಥವಾ ಸೇವಾ ಸಂಸ್ಥೆಗೆ ಲಿಖಿತ ದೂರು ನೀಡಿದ್ದೀರಾ?",
+          "hi": "क्या आपने विक्रेता या सेवा प्रदाता को लिखित शिकायत भेजी है?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-property",
+    "label": {
+      "en": "Property, Land Records, or Inheritance Query",
+      "kn": "ಆಸ್ತಿ, ಭೂ ದಾಖಲೆ ಅಥವಾ ಉತ್ತರಾಧಿಕಾರ ಪ್ರಶ್ನೆ",
+      "hi": "संपत्ति, भूमि रिकॉर्ड या उत्तराधिकार प्रश्न"
+    },
+    "right_slugs": ["property-land", "free-legal-aid"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_land_type",
+        "prompt": {
+          "en": "Is this matter related to agricultural land records (RTC/Bhoomi) or urban property?",
+          "kn": "ಈ ವಿಷಯವು ಕೃಷಿ ಭೂ ದಾಖಲೆ (RTC/ಭೂಮಿ) ಅಥವಾ ನಗರ ಆಸ್ತಿಗೆ ಸಂಬಂಧಿಸಿದ್ದೇ?",
+          "hi": "क्या यह विषय कृषि भूमि रिकॉर्ड (RTC/भूमि) या शहरी संपत्ति से जुड़ा है?"
+        }
+      },
+      {
+        "id": "q_deeds",
+        "prompt": {
+          "en": "Do you have copies of registered deeds, khata, or RTC extracts?",
+          "kn": "ನೋಂದಾಯಿತ ಪತ್ರ, ಖಾತಾ ಅಥವಾ RTC ಪ್ರತಿಗಳು ನಿಮ್ಮ ಬಳಿ ಇವೆಯೇ?",
+          "hi": "क्या आपके पास पंजीकृत विलेख, खाता या RTC प्रतियाँ हैं?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-fundamental-rights",
+    "label": {
+      "en": "Equality, Liberty, or Constitutional Right Concern",
+      "kn": "ಸಮಾನತೆ, ಸ್ವಾತಂತ್ರ್ಯ ಅಥವಾ ಸಾಂವಿಧಾನಿಕ ಹಕ್ಕು",
+      "hi": "समानता, स्वतंत्रता या संवैधानिक अधिकार"
+    },
+    "right_slugs": ["fundamental-rights", "free-legal-aid"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_notice",
+        "prompt": {
+          "en": "Do you have a copy of any written notice or official order related to this issue?",
+          "kn": "ಈ ವಿಷಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಲಿಖಿತ ನೋಟಿಸ್ ಅಥವಾ ಆದೇಶದ ಪ್ರತಿ ಇದೆಯೇ?",
+          "hi": "क्या इस विषय से संबंधित कोई लिखित नोटिस या आधिकारिक आदेश आपके पास है?"
+        }
+      },
+      {
+        "id": "q_aid_interest",
+        "prompt": {
+          "en": "Would you like to check free legal aid pathways with DLSA/KSLSA?",
+          "kn": "DLSA/KSLSA ಉಚಿತ ಕಾನೂನು ನೆರವಿನ ಮಾರ್ಗಗಳನ್ನು ನೋಡಲು ಬಯಸುತ್ತೀರಾ?",
+          "hi": "क्या आप DLSA/KSLSA के निःशुल्क विधिक सहायता विकल्प देखना चाहते हैं?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-free-legal-aid",
+    "label": {
+      "en": "Need Free Legal Aid / Lawyer Help / Lok Adalat",
+      "kn": "ಉಚಿತ ಕಾನೂನು ನೆರವು / ಲೋಕ್ ಅದಾಲತ್ ಮಾಹಿತಿ",
+      "hi": "निःशुल्क विधिक सहायता / लोक अदालत जानकारी"
+    },
+    "right_slugs": ["free-legal-aid"],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_case_pending",
+        "prompt": {
+          "en": "Is there already a court notice or pending case, or is this pre-litigation guidance?",
+          "kn": "ಈಗಾಗಲೇ ನ್ಯಾಯಾಲಯದ ನೋಟಿಸ್ ಇದೆಯೇ ಅಥವಾ ಪ್ರಕರಣ ದಾಖಲಿಸುವ ಮುಂಚಿನ ಮಾರ್ಗದರ್ಶನವೇ?",
+          "hi": "क्या पहले से कोई कोर्ट नोटिस है या यह मुकदमे से पूर्व का मार्गदर्शन है?"
+        }
+      },
+      {
+        "id": "q_lok_adalat",
+        "prompt": {
+          "en": "Are you interested in peaceful settlement options such as Lok Adalat?",
+          "kn": "ಲೋಕ್ ಅದಾಲತ್‌ನಂತಹ ಪರಸ್ಪರ ಒಪ್ಪಿಗೆಯ ಪರಿಹಾರದ ಬಗ್ಗೆ ತಿಳಿಯಲು ಬಯಸುತ್ತೀರಾ?",
+          "hi": "क्या आप लोक अदालत जैसे आपसी सहमति समाधान विकल्पों में रुचि रखते हैं?"
+        }
+      }
+    ]
+  }
+]

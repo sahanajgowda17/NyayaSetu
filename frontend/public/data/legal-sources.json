@@ -1,0 +1,74 @@
+[
+  {
+    "id": "src-indiacode",
+    "authority": "Legislative Department, Ministry of Law & Justice (GoI)",
+    "title": "India Code — Digital Repository of All Central and State Acts",
+    "url": "https://www.indiacode.nic.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-nalsa",
+    "authority": "National Legal Services Authority (NALSA)",
+    "title": "NALSA Official Portal (Legal Services Authorities Act, 1987)",
+    "url": "https://nalsa.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-kslsa",
+    "authority": "Karnataka State Legal Services Authority (KSLSA)",
+    "title": "KSLSA Official Portal — State, District & Taluk Legal Services",
+    "url": "https://kslsa.kar.nic.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-rtionline",
+    "authority": "DoPT, Government of India",
+    "title": "RTI Online Portal",
+    "url": "https://rtionline.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-labour",
+    "authority": "Ministry of Labour & Employment (GoI)",
+    "title": "Official Labour Laws & Worker Rights Portal",
+    "url": "https://labour.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-wcd",
+    "authority": "Ministry of Women & Child Development (GoI)",
+    "title": "Women Safety & Support Schemes Portal",
+    "url": "https://wcd.nic.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-consumer",
+    "authority": "Department of Consumer Affairs (GoI)",
+    "title": "National Consumer Helpline Portal",
+    "url": "https://consumerhelpline.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-bhoomi",
+    "authority": "Revenue Department, Government of Karnataka",
+    "title": "Karnataka Land Records (Bhoomi) Portal",
+    "url": "https://landrecords.karnataka.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-ecourts",
+    "authority": "e-Committee, Supreme Court of India",
+    "title": "eCourts India Services Portal",
+    "url": "https://ecourts.gov.in/",
+    "last_verified_at": "2026-12-26",
+    "verification_status": "verified_portal_root"
+  }
+]

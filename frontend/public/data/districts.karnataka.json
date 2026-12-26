@@ -1,0 +1,49 @@
+[
+  {
+    "code": "KA-BLR-U",
+    "state_code": "KA",
+    "state_name": { "en": "Karnataka", "kn": "ಕರ್ನಾಟಕ", "hi": "कर्नाटक" },
+    "name": {
+      "en": "Bengaluru Urban",
+      "kn": "ಬೆಂಗಳೂರು ನಗರ",
+      "hi": "बेंगलुरु शहरी"
+    },
+    "active_phase": "initial_focus",
+    "taluks": [
+      { "code": "BLR-N", "name": { "en": "Bengaluru North", "kn": "ಬೆಂಗಳೂರು ಉತ್ತರ", "hi": "बेंगलुरु उत्तर" } },
+      { "code": "BLR-S", "name": { "en": "Bengaluru South", "kn": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ", "hi": "बेंगलुरु दक्षिण" } },
+      { "code": "BLR-E", "name": { "en": "Bengaluru East", "kn": "ಬೆಂಗಳೂರು ಪೂರ್ವ", "hi": "बेंगलुरु पूर्व" } },
+      { "code": "YEL", "name": { "en": "Yelahanka", "kn": "ಯಲಹಂಕ", "hi": "यलहंका" } },
+      { "code": "ANE", "name": { "en": "Anekal", "kn": "ಆನೇಕಲ್", "hi": "आनेकल" } }
+    ]
+  },
+  {
+    "code": "KA-BLR-R",
+    "state_code": "KA",
+    "state_name": { "en": "Karnataka", "kn": "ಕರ್ನಾಟಕ", "hi": "कर्नाटक" },
+    "name": {
+      "en": "Bengaluru Rural",
+      "kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ",
+      "hi": "बेंगलुरु ग्रामीण"
+    },
+    "active_phase": "initial_focus",
+    "taluks": [
+      { "code": "DEV", "name": { "en": "Devanahalli", "kn": "ದೇವನಹಳ್ಳಿ", "hi": "देवनहल्ली" } },
+      { "code": "DOD", "name": { "en": "Doddaballapura", "kn": "ದೊಡ್ಡಬಳ್ಳಾಪುರ", "hi": "डोड्डाबल्लापुर" } },
+      { "code": "HOS", "name": { "en": "Hoskote", "kn": "ಹೊಸಕೋಟೆ", "hi": "होसकोटे" } },
+      { "code": "NEL", "name": { "en": "Nelamangala", "kn": "ನೆಲಮಂಗಲ", "hi": "नेलमंगला" } }
+    ]
+  },
+  {
+    "code": "KA-OTHER",
+    "state_code": "KA",
+    "state_name": { "en": "Karnataka", "kn": "ಕರ್ನಾಟಕ", "hi": "कर्नाटक" },
+    "name": {
+      "en": "Other Karnataka Districts (State-Level Rollout)",
+      "kn": "ಇತರ ಕರ್ನಾಟಕ ಜಿಲ್ಲೆಗಳು (ಮುಂದಿನ ವಿಸ್ತರಣೆ)",
+      "hi": "कर्नाटक के अन्य जिले (अगला विस्तार)"
+    },
+    "active_phase": "planned_expansion",
+    "taluks": []
+  }
+]

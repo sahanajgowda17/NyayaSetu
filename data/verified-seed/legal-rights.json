@@ -1,0 +1,609 @@
+[
+  {
+    "slug": "rti",
+    "number": "01",
+    "act_reference": "Right to Information Act, 2005 (Act No. 22 of 2005)",
+    "provisions": [
+      "Section 6 (Request for obtaining information)",
+      "Section 7 (Disposal of request — generally within 30 days; 48 hours where life or liberty is involved)",
+      "Section 19 (First & Second Appeal to Information Commission)"
+    ],
+    "source_ids": ["src-indiacode", "src-rtionline"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["rti", "information", "public record", "government department", "appeal", "ಮಾಹಿತಿ ಹಕ್ಕು", "सूचना का अधिकार"],
+    "title": {
+      "en": "Right to Information (RTI)",
+      "kn": "ಮಾಹಿತಿ ಹಕ್ಕು (RTI)",
+      "hi": "सूचना का अधिकार (RTI)"
+    },
+    "summary": {
+      "en": "Empowers citizens to request official information, files, and records held by public authorities (government departments, local bodies, and publicly funded agencies).",
+      "kn": "ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳು, ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಹಣದಿಂದ ನಡೆಯುವ ಸಂಸ್ಥೆಗಳ ಅಧಿಕೃತ ದಾಖಲೆಗಳನ್ನು ನಾಗರಿಕರು ಪಡೆಯಲು ಈ ಹಕ್ಕು ಅವಕಾಶ ನೀಡುತ್ತದೆ.",
+      "hi": "नागरिकों को सरकारी विभागों, स्थानीय निकायों और सार्वजनिक रूप से वित्तपोषित संस्थानों से आधिकारिक रिकॉर्ड और जानकारी मांगने का अधिकार देता है।"
+    },
+    "applies_to": {
+      "en": "Citizens of India requesting information from public authorities covered under the Act (subject to legal exemptions such as Section 8).",
+      "kn": "ಕಾಯ್ದೆಯ ವ್ಯಾಪ್ತಿಗೆ ಬರುವ ಸಾರ್ವಜನಿಕ ಪ್ರಾಧಿಕಾರಗಳಿಂದ ಮಾಹಿತಿ ಕೋರುವ ಭಾರತೀಯ ನಾಗರಿಕರು (ಕಲಂ 8ರ ವಿನಾಯಿತಿಗಳಿಗೆ ಒಳಪಟ್ಟು).",
+      "hi": "अधिनियम के अंतर्गत आने वाले लोक प्राधिकरणों से सूचना मांगने वाले भारतीय नागरिक (धारा 8 के कानूनी अपवादों के अधीन)।"
+    },
+    "when_relevant": {
+      "en": "Delayed ration card, scholarship, pension, road-repair records, status of an application, or official spending details.",
+      "kn": "ಪಡಿತರ ಚೀಟಿ, ವಿದ್ಯಾರ್ಥಿವೇತನ, ಪಿಂಚಣಿ ವಿಳಂಬ, ರಸ್ತೆ ಕಾಮಗಾರಿ ವಿವರ ಅಥವಾ ಅರ್ಜಿಯ ಸ್ಥಿತಿ ತಿಳಿಯಲು.",
+      "hi": "राशन कार्ड, छात्रवृत्ति, पेंशन में देरी, सड़क निर्माण रिकॉर्ड या किसी सरकारी आवेदन की स्थिति जानने के लिए।"
+    },
+    "examples": {
+      "en": [
+        "Asking a municipal office for the action taken on a submitted civic complaint.",
+        "Requesting certified copies of an inspection report or public tender document."
+      ],
+      "kn": [
+        "ಸಲ್ಲಿಸಿದ ಸಾರ್ವಜನಿಕ ದೂರಿನ ಮೇಲೆ ಕೈಗೊಂಡ ಕ್ರಮದ ವಿವರವನ್ನು ನಗರಸಭೆ/ಬಿಬಿಎಂಪಿ ಕಚೇರಿಯಿಂದ ಕೇಳುವುದು.",
+        "ಸಾರ್ವಜನಿಕ ಕಾಮಗಾರಿ ಅಥವಾ ಪರಿಶೀಲನಾ ವರದಿಯ ದೃಢೀಕೃತ ಪ್ರತಿಯನ್ನು ಕೋರುವುದು."
+      ],
+      "hi": [
+        "दर्ज नागरिक शिकायत पर की गई कार्रवाई का विवरण नगर निगम से मांगना।",
+        "सार्वजनिक कार्य या निरीक्षण रिपोर्ट की प्रमाणित प्रति के लिए आवेदन करना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Identify the correct public authority and its Public Information Officer (PIO).",
+        "Write clear, specific questions asking for existing records (avoid asking hypothetical 'why' questions).",
+        "Submit online via rtionline.gov.in (for participating Central ministries) or via post/in person per Karnataka state RTI rules.",
+        "Pay the applicable statutory fee (confirm current Central/State fee rules and BPL exemptions on the official portal).",
+        "Keep a copy of the application and acknowledgment receipt; if no reply arrives within the statutory period, consider filing a First Appeal under Section 19."
+      ],
+      "kn": [
+        "ಸರಿಯಾದ ಸರ್ಕಾರಿ ಇಲಾಖೆ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿಯನ್ನು (PIO) ಗುರುತಿಸಿ.",
+        "ಸ್ಪಷ್ಟ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ದಾಖಲೆ ಆಧಾರಿತ ಪ್ರಶ್ನೆಗಳನ್ನು ಬರೆಯಿರಿ.",
+        "ಕೇಂದ್ರ ಇಲಾಖೆಗಳಿಗೆ rtionline.gov.in ಮೂಲಕ ಅಥವಾ ಕರ್ನಾಟಕ ರಾಜ್ಯ ನಿಯಮದಂತೆ ಅಂಚೆ/ನೇರವಾಗಿ ಸಲ್ಲಿಸಿ.",
+        "ಅಧಿಕೃತ ಶುಲ್ಕ ಮತ್ತು BPL ವಿನಾಯಿತಿ ನಿಯಮಗಳನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+        "ಅರ್ಜಿಯ ಪ್ರತಿ ಮತ್ತು ರಸೀದಿಯನ್ನು ಜೋಪಾನವಾಗಿಡಿ; ನಿಗದಿತ ಅವಧಿಯಲ್ಲಿ ಉತ್ತರ ಬಾರದಿದ್ದರೆ ಕಲಂ 19ರಡಿ ಪ್ರಥಮ ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಬಹುದು."
+      ],
+      "hi": [
+        "सही लोक प्राधिकरण और जन सूचना अधिकारी (PIO) की पहचान करें।",
+        "स्पष्ट और विशिष्ट रिकॉर्ड आधारित प्रश्न लिखें।",
+        "केंद्रीय विभागों के लिए rtionline.gov.in पर या राज्य RTI नियमों के अनुसार डाक/व्यक्तिगत रूप से आवेदन दें।",
+        "वर्तमान शुल्क और BPL छूट नियमों की आधिकारिक पोर्टल पर पुष्टि करें।",
+        "आवेदन और रसीद की प्रति रखें; समय पर उत्तर न मिलने पर धारा 19 के तहत प्रथम अपील कर सकते हैं।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Written RTI application clearly addressed to the PIO",
+        "Copy of previous complaint/application reference number (if asking for status)",
+        "Applicable fee proof / postal order (or BPL certificate if claiming statutory exemption)",
+        "Acknowledgment slip / postal tracking receipt"
+      ],
+      "kn": [
+        "PIO ಅವರಿಗೆ ಸ್ಪಷ್ಟವಾಗಿ ಬರೆದ RTI ಅರ್ಜಿ",
+        "ಹಿಂದಿನ ಅರ್ಜಿ/ದೂರಿನ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆಯ ಪ್ರತಿ (ಇದ್ದಲ್ಲಿ)",
+        "ಶುಲ್ಕ ರಸೀದಿ / ಪೋಸ್ಟಲ್ ಆರ್ಡರ್ (ಅಥವಾ ವಿನಾಯಿತಿಗೆ BPL ಪ್ರಮಾಣಪತ್ರ)",
+        "ಸ್ವೀಕೃತಿ ಪತ್ರ / ಅಂಚೆ ರಸೀದಿ"
+      ],
+      "hi": [
+        "PIO को संबोधित स्पष्ट लिखित RTI आवेदन",
+        "पिछली शिकायत या आवेदन संख्या की प्रति (यदि उपलब्ध हो)",
+        "शुल्क रसीद / पोस्टल ऑर्डर (या छूट हेतु BPL प्रमाणपत्र)",
+        "पावती रसीद / डाक ट्रैकिंग स्लिप"
+      ]
+    }
+  },
+  {
+    "slug": "labour",
+    "number": "02",
+    "act_reference": "Payment of Wages, Minimum Wages & Labour Protection Framework",
+    "provisions": [
+      "Payment of Wages Act, 1936 & Minimum Wages Act, 1948 (check Labour Codes commencement updates on India Code / labour.gov.in)",
+      "Industrial Disputes Act, 1947 (unfair termination & dispute conciliation)"
+    ],
+    "source_ids": ["src-labour", "src-indiacode", "src-kslsa"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["labour", "salary", "unpaid wages", "daily wage", "worker", "termination", "ಕಾರ್ಮಿಕ", "ಸಂಬಳ", "ವೇತನ", "मजदूरी", "वेतन"],
+    "title": {
+      "en": "Labour & Wage Rights",
+      "kn": "ಕಾರ್ಮಿಕ ಮತ್ತು ವೇತನ ಹಕ್ಕುಗಳು",
+      "hi": "श्रम और वेतन अधिकार"
+    },
+    "summary": {
+      "en": "Covers protections for salaried employees and daily-wage workers regarding timely wages, lawful minimum wages, safe workplaces, and redressal for wrongful non-payment.",
+      "kn": "ವೇತನ ಪಡೆಯುವ ಉದ್ಯೋಗಿಗಳು ಮತ್ತು ದಿನಗೂಲಿ ಕಾರ್ಮಿಕರಿಗೆ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ವೇತನ, ಕನಿಷ್ಠ ವೇತನ, ಸುರಕ್ಷಿತ ಕೆಲಸದ ಸ್ಥಳ ಮತ್ತು ಬಾಕಿ ವೇತನ ವಸೂಲಾತಿ ಕುರಿತ ರಕ್ಷಣೆಗಳನ್ನು ಇದು ಒಳಗೊಳ್ಳುತ್ತದೆ.",
+      "hi": "वेतनभोगी कर्मचारियों और दिहाड़ी मजदूरों के लिए समय पर वेतन, न्यूनतम मजदूरी, सुरक्षित कार्यस्थल और बकाया भुगतान के समाधान से जुड़े अधिकार।"
+    },
+    "applies_to": {
+      "en": "Employees, contract staff, factory/shop workers, and daily-wage earners depending on applicable central and Karnataka state notifications.",
+      "kn": "ಅನ್ವಯಿಸುವ ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ರಾಜ್ಯ ಅಧಿಸೂಚನೆಗಳ ಪ್ರಕಾರ ನೌಕರರು, ಗುತ್ತಿಗೆ ಕಾರ್ಮಿಕರು ಮತ್ತು ದಿನಗೂಲಿ ಕಾರ್ಮಿಕರು.",
+      "hi": "लागू केंद्रीय व कर्नाटक राज्य अधिसूचनाओं के अनुसार कर्मचारी, संविदा कर्मी और दिहाड़ी मजदूर।"
+    },
+    "when_relevant": {
+      "en": "Unpaid salary, arbitrary wage deductions, refusal of minimum wages, sudden termination without notice, or unsafe work conditions.",
+      "kn": "ಬಾಕಿ ಸಂಬಳ ನೀಡದಿರುವುದು, ಅನಧಿಕೃತ ವೇತನ ಕಡಿತ, ಕನಿಷ್ಠ ವೇತನ ನಿರಾಕರಣೆ ಅಥವಾ ನೋಟಿಸ್ ಇಲ್ಲದೆ ಕೆಲಸದಿಂದ ತೆಗೆದಾಗ.",
+      "hi": "वेतन न मिलना, अनुचित वेतन कटौती, न्यूनतम मजदूरी से इनकार या बिना सूचना नौकरी से निकाले जाने पर।"
+    },
+    "examples": {
+      "en": [
+        "An employer withholds two months of pending salary after resignation or project completion.",
+        "A daily-wage worker is paid less than the officially notified Karnataka minimum wage for that schedule of employment."
+      ],
+      "kn": [
+        "ಕೆಲಸ ಬಿಟ್ಟ ನಂತರವೂ ಉದ್ಯೋಗದಾತರು ಎರಡು ತಿಂಗಳ ಬಾಕಿ ಸಂಬಳವನ್ನು ನೀಡದಿರುವುದು.",
+        "ದಿನಗೂಲಿ ಕಾರ್ಮಿಕರಿಗೆ ಕರ್ನಾಟಕದ ಅಧಿಕೃತ ಕನಿಷ್ಠ ವೇತನಕ್ಕಿಂತ ಕಡಿಮೆ ನೀಡುವುದು."
+      ],
+      "hi": [
+        "इस्तीफा देने या काम पूरा होने के बाद भी नियोक्ता द्वारा दो महीने का बकाया वेतन रोका जाना।",
+        "दिहाड़ी मजदूर को आधिकारिक न्यूनतम मजदूरी से कम भुगतान मिलना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Send a polite written record (email/message/letter) requesting pending payment and keep proof of delivery.",
+        "Check current applicable Karnataka minimum wage rates and labour rules on official Labour Department portals (rates update periodically).",
+        "Approach the local Labour Officer / Conciliation Officer or Samadhan portal (where applicable).",
+        "Seek free legal aid through your district DLSA / TLSC or dial 15100 to verify eligibility."
+      ],
+      "kn": [
+        "ಬಾಕಿ ವೇತನ ಕೋರಿ ಲಿಖಿತವಾಗಿ (ಇಮೇಲ್/ಪತ್ರ/ಸಂದೇಶ) ವಿನಂತಿಸಿ ಮತ್ತು ಅದರ ಪ್ರತಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+        "ಪ್ರಸ್ತುತ ಕರ್ನಾಟಕ ಕನಿಷ್ಠ ವೇತನ ದರಗಳನ್ನು ಅಧಿಕೃತ ಕಾರ್ಮಿಕ ಇಲಾಖೆಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+        "ಸ್ಥಳೀಯ ಕಾರ್ಮಿಕ ಅಧಿಕಾರಿ / ರಾಜಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "DLSA / TLSC ಮೂಲಕ ಉಚಿತ ಕಾನೂನು ನೆರವು ಪಡೆಯಲು ಅಥವಾ ಅರ್ಹತೆ ತಿಳಿಯಲು 15100 ಗೆ ಕರೆ ಮಾಡಿ."
+      ],
+      "hi": [
+        "बकाया वेतन के लिए लिखित अनुरोध (ईमेल/पत्र/संदेश) भेजें और उसकी प्रति सुरक्षित रखें।",
+        "वर्तमान न्यूनतम मजदूरी दरों को आधिकारिक श्रम विभाग पोर्टल पर सत्यापित करें।",
+        "स्थानीय श्रम अधिकारी या सुलह अधिकारी से संपर्क करें।",
+        "निःशुल्क विधिक सहायता हेतु जिला DLSA/TLSC से मिलें या 15100 पर जानकारी लें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Appointment letter, work order, or written/message proof of employment",
+        "Pay slips, bank statements showing past salary credits, or wage register copies",
+        "Attendance records / work messages",
+        "Copy of written demand/follow-up sent to the employer"
+      ],
+      "kn": [
+        "ನೇಮಕಾತಿ ಪತ್ರ ಅಥವಾ ಕೆಲಸದ ಪುರಾವೆ",
+        "ವೇತನ ಚೀಟಿಗಳು ಅಥವಾ ಹಿಂದಿನ ಸಂಬಳ ಜಮೆಯ ಬ್ಯಾಂಕ್ ವಿವರಗಳು",
+        "ಹಾಜರಾತಿ ದಾಖಲೆ / ಕೆಲಸದ ಸಂದೇಶಗಳು",
+        "ಉದ್ಯೋಗದಾತರಿಗೆ ಕಳುಹಿಸಿದ ಲಿಖಿತ ಮನವಿಯ ಪ್ರತಿ"
+      ],
+      "hi": [
+        "नियुक्ति पत्र या कार्य का लिखित प्रमाण",
+        "वेतन पर्ची या पिछले वेतन जमा का बैंक स्टेटमेंट",
+        "उपस्थिति रिकॉर्ड / कार्य संबंधी संदेश",
+        "नियोक्ता को भेजे गए लिखित अनुरोध की प्रति"
+      ]
+    }
+  },
+  {
+    "slug": "domestic-violence",
+    "number": "03",
+    "act_reference": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005)",
+    "provisions": [
+      "Section 12 (Application to Magistrate)",
+      "Section 18 (Protection Orders)",
+      "Section 19 (Residence Orders)",
+      "Section 20 (Monetary Reliefs) & Section 21 (Custody Orders)"
+    ],
+    "source_ids": ["src-indiacode", "src-wcd", "src-nalsa"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["domestic violence", "women", "abuse", "protection order", "pwdva", "181", "ಗೃಹ ಹಿಂಸೆ", "ಮಹಿಳಾ ರಕ್ಷಣೆ", "घरेलू हिंसा", "महिला सुरक्षा"],
+    "title": {
+      "en": "Protection of Women from Domestic Violence",
+      "kn": "ಗೃಹ ಹಿಂಸೆಯಿಂದ ಮಹಿಳೆಯರ ರಕ್ಷಣೆ",
+      "hi": "घरेलू हिंसा से महिलाओं का संरक्षण"
+    },
+    "summary": {
+      "en": "Provides civil legal protections and urgent relief against physical, emotional, verbal, sexual, or economic abuse inside a domestic relationship. In immediate danger, dial 112 immediately.",
+      "kn": "ಕೌಟುಂಬಿಕ ಸಂಬಂಧದಲ್ಲಿನ ದೈಹಿಕ, ಮಾನಸಿಕ, ಮೌಖಿಕ, ಲೈಂಗಿಕ ಅಥವಾ ಆರ್ಥಿಕ ಹಿಂಸೆಯ ವಿರುದ್ಧ ನಾಗರಿಕ ಕಾನೂನು ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ. ತಕ್ಷಣದ ಅಪಾಯದಲ್ಲಿದ್ದರೆ 112 ಗೆ ಕರೆ ಮಾಡಿ.",
+      "hi": "घरेलू संबंध में शारीरिक, भावनात्मक, मौखिक, यौन या आर्थिक हिंसा से सुरक्षा और राहत प्रदान करता है। तत्काल खतरे की स्थिति में तुरंत 112 पर कॉल करें।"
+    },
+    "applies_to": {
+      "en": "Any woman who is or has been in a domestic relationship with the respondent and alleges domestic violence as defined under the Act.",
+      "kn": "ಕಾಯ್ದೆಯ ವ್ಯಾಖ್ಯಾನದಡಿ ಕೌಟುಂಬಿಕ ಸಂಬಂಧದಲ್ಲಿ ಗೃಹ ಹಿಂಸೆಯನ್ನು ಅನುಭವಿಸುತ್ತಿರುವ ಯಾವುದೇ ಮಹಿಳೆ.",
+      "hi": "अधिनियम की परिभाषा के तहत किसी भी घरेलू संबंध में हिंसा से प्रभावित महिला।"
+    },
+    "when_relevant": {
+      "en": "Threats or physical harm, forced eviction from a shared household, withholding essential money/documents, or ongoing harassment.",
+      "kn": "ದೈಹಿಕ ಹಾನಿ/ಬೆದರಿಕೆ, ಮನೆಯಿಂದ ಬಲವಂತವಾಗಿ ಹೊರಹಾಕುವುದು, ಅಗತ್ಯ ಹಣ ಅಥವಾ ದಾಖಲೆಗಳನ್ನು ತಡೆಹಿಡಿಯುವುದು.",
+      "hi": "शारीरिक नुकसान या धमकी, साझा घर से जबरन निकालने का प्रयास, या आवश्यक खर्च/दस्तावेज़ रोकना।"
+    },
+    "examples": {
+      "en": [
+        "Seeking a protection order stopping further abuse or harassment.",
+        "Requesting safe residence rights, temporary shelter, or monetary relief through a Magistrate or Protection Officer."
+      ],
+      "kn": [
+        "ಮುಂದಿನ ಹಿಂಸೆ/ಕಿರುಕುಳ ತಡೆಯಲು ರಕ್ಷಣಾ ಆದೇಶ (Protection Order) ಕೋರುವುದು.",
+        "ರಕ್ಷಣಾ ಅಧಿಕಾರಿ (Protection Officer) ಅಥವಾ ಮ್ಯಾಜಿಸ್ಟ್ರೇಟ್ ಮೂಲಕ ವಸತಿ ಮತ್ತು ಆರ್ಥಿಕ ಪರಿಹಾರ ಪಡೆಯುವುದು."
+      ],
+      "hi": [
+        "आगे की हिंसा या उत्पीड़न रोकने के लिए संरक्षण आदेश (Protection Order) मांगना।",
+        "संरक्षण अधिकारी या मजिस्ट्रेट के माध्यम से निवास और आर्थिक राहत का अनुरोध करना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Prioritize physical safety first — call Emergency 112 or Women Helpline 181 (confirm regional availability) if in danger.",
+        "Contact the District Protection Officer, One Stop Centre, or registered Service Provider under the Act.",
+        "Women are generally eligible for free legal aid under Section 12 of the Legal Services Authorities Act, 1987 — contact DLSA/TLSC or 15100.",
+        "If safe to do so, keep medical reports, messages, or incident dates stored securely."
+      ],
+      "kn": [
+        "ಮೊದಲು ಸುರಕ್ಷತೆಗೆ ಆದ್ಯತೆ ನೀಡಿ — ಅಪಾಯದಲ್ಲಿದ್ದರೆ 112 ಅಥವಾ ಮಹಿಳಾ ಸಹಾಯವಾಣಿ 181 ಗೆ ಕರೆ ಮಾಡಿ.",
+        "ಜಿಲ್ಲಾ ರಕ್ಷಣಾ ಅಧಿಕಾರಿ (Protection Officer) ಅಥವಾ ಒನ್ ಸ್ಟಾಪ್ ಸೆಂಟರ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ ಕಾಯ್ದೆ ಕಲಂ 12ರಡಿ ಮಹಿಳೆಯರಿಗೆ ಸಾಮಾನ್ಯವಾಗಿ ಉಚಿತ ಕಾನೂನು ನೆರವು ಲಭ್ಯವಿದೆ — DLSA/TLSC ಅಥವಾ 15100 ಸಂಪರ್ಕಿಸಿ.",
+        "ಸುರಕ್ಷಿತವಾಗಿದ್ದಲ್ಲಿ ಮಾತ್ರ ವೈದ್ಯಕೀಯ ವರದಿ ಮತ್ತು ಘಟನೆಗಳ ದಾಖಲೆಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ."
+      ],
+      "hi": [
+        "सबसे पहले सुरक्षा सुनिश्चित करें — खतरे की स्थिति में 112 या महिला हेल्पलाइन 181 पर कॉल करें।",
+        "जिला संरक्षण अधिकारी (Protection Officer) या वन स्टॉप सेंटर से संपर्क करें।",
+        "विधिक सेवा प्राधिकरण अधिनियम की धारा 12 के तहत महिलाएँ प्रायः निःशुल्क विधिक सहायता की पात्र होती हैं — DLSA/15100 से संपर्क करें।",
+        "सुरक्षित होने पर ही मेडिकल रिपोर्ट, संदेश या घटना की तिथियाँ सहेजें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Basic identity proof (if safely accessible — emergency help does not stop for missing documents)",
+        "Medical treatment records / injury reports (if applicable)",
+        "Police complaint / NCR / FIR copy (if previously filed)",
+        "Dated notes, messages, or relevant marriage/household proof (only if safe to carry)"
+      ],
+      "kn": [
+        "ಗುರುತಿನ ಚೀಟಿ (ಸುರಕ್ಷಿತವಾಗಿ ಲಭ್ಯವಿದ್ದರೆ ಮಾತ್ರ — ತುರ್ತು ಸಹಾಯಕ್ಕೆ ದಾಖಲೆ ಇಲ್ಲದಿದ್ದರೂ ತಡೆಯಿಲ್ಲ)",
+        "ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸಾ ವರದಿಗಳು (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        "ಪೊಲೀಸ್ ದೂರು / FIR ಪ್ರತಿ (ಸಲ್ಲಿಸಿದ್ದಲ್ಲಿ)",
+        "ದಿನಾಂಕ ಸಹಿತ ಟಿಪ್ಪಣಿ ಅಥವಾ ವಿವಾಹ/ನಿವಾಸದ ಪುರಾವೆ (ಸುರಕ್ಷಿತವಾಗಿದ್ದಲ್ಲಿ ಮಾತ್ರ)"
+      ],
+      "hi": [
+        "पहचान प्रमाण (यदि सुरक्षित रूप से उपलब्ध हो — आपातकालीन सहायता दस्तावेज़ बिना भी मिलती है)",
+        "मेडिकल रिपोर्ट (यदि लागू हो)",
+        "पुलिस शिकायत / FIR की प्रति (यदि दर्ज की गई हो)",
+        "तिथि-वार नोट्स, संदेश या निवास/विवाह प्रमाण (सुरक्षित हो तो ही)"
+      ]
+    }
+  },
+  {
+    "slug": "consumer",
+    "number": "04",
+    "act_reference": "Consumer Protection Act, 2019 (Act No. 35 of 2019)",
+    "provisions": [
+      "District, State & National Consumer Disputes Redressal Commissions",
+      "Right to be informed, choose, be heard, and seek redressal against unfair trade practices & defective goods/services"
+    ],
+    "source_ids": ["src-consumer", "src-indiacode"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["consumer", "refund", "defective", "online shopping", "warranty", "fraud", "ಗ್ರಾಹಕ", "ದೂರು", "उपभोक्ता", "शिकायत"],
+    "title": {
+      "en": "Consumer Rights",
+      "kn": "ಗ್ರಾಹಕ ಹಕ್ಕುಗಳು",
+      "hi": "उपभोक्ता अधिकार"
+    },
+    "summary": {
+      "en": "Protects buyers against defective products, deficient services, misleading advertisements, overcharging, and unfair trade practices — including online purchases.",
+      "kn": "ದೋಷಯುಕ್ತ ವಸ್ತುಗಳು, ಕಳಪೆ ಸೇವೆ, ತಪ್ಪುದಾರಿಗೆಳೆಯುವ ಜಾಹೀರಾತು, ಅಧಿಕ ಬೆಲೆ ಮತ್ತು ಆನ್‌ಲೈನ್ ಖರೀದಿ ವಂಚನೆಗಳ ವಿರುದ್ಧ ಗ್ರಾಹಕರನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.",
+      "hi": "दोषपूर्ण वस्तुओं, खराब सेवाओं, भ्रामक विज्ञापनों, अधिक मूल्य वसूली और ऑनलाइन खरीदारी विवादों से उपभोक्ताओं की रक्षा करता है।"
+    },
+    "applies_to": {
+      "en": "Persons buying goods or availing services for personal use (generally excluding purchases strictly for commercial resale, subject to statutory exceptions).",
+      "kn": "ವೈಯಕ್ತಿಕ ಬಳಕೆಗಾಗಿ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸುವ ಅಥವಾ ಸೇವೆ ಪಡೆಯುವ ನಾಗರಿಕರು.",
+      "hi": "व्यक्तिगत उपयोग के लिए वस्तुएँ खरीदने या सेवाएँ लेने वाले नागरिक।"
+    },
+    "when_relevant": {
+      "en": "Denied warranty repair, defective electronics/appliances, undelivered online orders, refused refunds, or hidden service charges.",
+      "kn": "ವಾರಂಟಿ ದುರಸ್ತಿ ನಿರಾಕರಣೆ, ದೋಷಯುಕ್ತ ಉಪಕರಣ, ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ಬಾರದಿರುವುದು ಅಥವಾ ಮರುಪಾವತಿ ನಿರಾಕರಣೆ.",
+      "hi": "वारंटी मरम्मत से इनकार, खराब उत्पाद, ऑनलाइन ऑर्डर न मिलना या रिफंड रोके जाने पर।"
+    },
+    "examples": {
+      "en": [
+        "Filing a grievance when an e-commerce seller refuses a refund for a damaged item.",
+        "Complaining against a service provider charging hidden fees not disclosed before purchase."
+      ],
+      "kn": [
+        "ಹಾನಿಗೊಳಗಾದ ವಸ್ತುವಿಗೆ ಆನ್‌ಲೈನ್ ಮಾರಾಟಗಾರ ಮರುಪಾವತಿ ನಿರಾಕರಿಸಿದಾಗ ದೂರು ಸಲ್ಲಿಸುವುದು.",
+        "ಮೊದಲು ತಿಳಿಸದೆ ಗುಪ್ತ ಶುಲ್ಕ ವಿಧಿಸಿದ ಸೇವಾ ಸಂಸ್ಥೆಯ ವಿರುದ್ಧ ದೂರು ನೀಡುವುದು."
+      ],
+      "hi": [
+        "क्षतिग्रस्त वस्तु के रिफंड से इनकार करने वाले ई-कॉमर्स विक्रेता के विरुद्ध शिकायत।",
+        "बिना पूर्व सूचना छिपे हुए शुल्क वसूलने वाले सेवा प्रदाता के विरुद्ध शिकायत।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Send a written complaint (email/support ticket) to the seller or company first and keep timestamps.",
+        "For pre-litigation grievance guidance, check the National Consumer Helpline (consumerhelpline.gov.in).",
+        "If unresolved, file a formal complaint before the appropriate Consumer Commission (verify current pecuniary jurisdiction limits on the official portal).",
+        "Be aware of limitation periods (generally 2 years from the cause of action, unless condoned)."
+      ],
+      "kn": [
+        "ಮೊದಲು ಮಾರಾಟಗಾರ/ಕಂಪನಿಗೆ ಲಿಖಿತ ದೂರು (ಇಮೇಲ್/ಟಿಕೆಟ್) ಕಳುಹಿಸಿ ದಾಖಲೆ ಇಡಿ.",
+        "ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿ ಪೋರ್ಟಲ್ (consumerhelpline.gov.in) ಮೂಲಕ ಪ್ರಾಥಮಿಕ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ.",
+        "ಪರಿಹಾರವಾಗದಿದ್ದರೆ ಸೂಕ್ತ ಗ್ರಾಹಕ ಆಯೋಗದಲ್ಲಿ ದೂರು ಸಲ್ಲಿಸಿ (ಪ್ರಸ್ತುತ ಮಿತಿಗಳನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ).",
+        "ಸಾಮಾನ್ಯವಾಗಿ ಘಟನೆ ನಡೆದ 2 ವರ್ಷದೊಳಗೆ ದೂರು ಸಲ್ಲಿಸುವ ಅವಧಿಯನ್ನು ಗಮನದಲ್ಲಿಡಿ."
+      ],
+      "hi": [
+        "पहले विक्रेता या कंपनी को लिखित शिकायत (ईमेल/टिकट) भेजें और रिकॉर्ड रखें।",
+        "प्रारंभिक सहायता के लिए राष्ट्रीय उपभोक्ता हेल्पलाइन (consumerhelpline.gov.in) देखें।",
+        "समाधान न मिलने पर उपयुक्त उपभोक्ता आयोग में औपचारिक शिकायत दर्ज करें (आधिकारिक पोर्टल पर वर्तमान सीमा सत्यापित करें)।",
+        "सामान्यतः 2 वर्ष की समय-सीमा का ध्यान रखें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Tax invoice / purchase bill / online order receipt",
+        "Warranty card / terms of service",
+        "Photos or videos showing the defect (if relevant)",
+        "Copies of emails, chats, or notice sent to the company"
+      ],
+      "kn": [
+        "ಖರೀದಿ ಬಿಲ್ / ಆನ್‌ಲೈನ್ ರಸೀದಿ",
+        "ವಾರಂಟಿ ಕಾರ್ಡ್ / ಸೇವಾ ಷರತ್ತುಗಳು",
+        "ದೋಷ ತೋರಿಸುವ ಫೋಟೋ/ವಿಡಿಯೋ",
+        "ಕಂಪನಿಗೆ ಕಳುಹಿಸಿದ ಇಮೇಲ್/ಸಂದೇಶಗಳ ಪ್ರತಿ"
+      ],
+      "hi": [
+        "खरीद बिल / ऑनलाइन रसीद",
+        "वारंटी कार्ड / सेवा शर्तें",
+        "खराबी दिखाने वाले फोटो या वीडियो",
+        "कंपनी के साथ हुए ईमेल या चैट की प्रति"
+      ]
+    }
+  },
+  {
+    "slug": "property-land",
+    "number": "05",
+    "act_reference": "Property, Registration & Karnataka Land Records Framework",
+    "provisions": [
+      "Transfer of Property Act, 1882 & Registration Act, 1908",
+      "Hindu Succession (Amendment) Act, 2005 (equal coparcenary rights for daughters in ancestral property where applicable)",
+      "Karnataka Land Revenue Act, 1964 (official record verification via Bhoomi portal)"
+    ],
+    "source_ids": ["src-bhoomi", "src-kslsa", "src-indiacode"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["property", "land", "rtc", "pahani", "mutation", "khata", "inheritance", "ಆಸ್ತಿ", "ಭೂಮಿ", "ಪಹಣಿ", "संपत्ति", "भूमि"],
+    "title": {
+      "en": "Property & Land Rights",
+      "kn": "ಆಸ್ತಿ ಮತ್ತು ಭೂಮಿ ಹಕ್ಕುಗಳು",
+      "hi": "संपत्ति और भूमि अधिकार"
+    },
+    "summary": {
+      "en": "Basic awareness of land records, mutation/titling, inheritance rights, and safe document checks before buying, transferring, or disputing property in Karnataka.",
+      "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಭೂ ದಾಖಲೆಗಳು (RTC/ಪಹಣಿ), ಮ್ಯುಟೇಷನ್, ಉತ್ತರಾಧಿಕಾರ ಹಕ್ಕುಗಳು ಮತ್ತು ಆಸ್ತಿ ವ್ಯವಹಾರಗಳ ಮೂಲಭೂತ ಅರಿವು.",
+      "hi": "कर्नाटक में भूमि रिकॉर्ड (RTC), म्यूटेशन, उत्तराधिकार अधिकारों और संपत्ति लेनदेन से जुड़ी बुनियादी जानकारी।"
+    },
+    "applies_to": {
+      "en": "Landholders, legal heirs, homebuyers, tenants, and families seeking clarity on ownership or succession records.",
+      "kn": "ಭೂ ಮಾಲೀಕರು, ಕಾನೂನುಬದ್ಧ ವಾರಸುದಾರರು, ಮನೆ ಖರೀದಿದಾರರು ಮತ್ತು ಬಾಡಿಗೆದಾರರು.",
+      "hi": "भूमि स्वामी, कानूनी उत्तराधिकारी, घर खरीदार और किरायेदार।"
+    },
+    "when_relevant": {
+      "en": "Checking RTC/Pahani & mutation status, boundary disputes, delayed inheritance transfers, or women's joint titling awareness.",
+      "kn": "RTC/ಪಹಣಿ ಮತ್ತು ಮ್ಯುಟೇಷನ್ ಪರಿಶೀಲನೆ, ಗಡಿ ವಿವಾದ, ಪಿತ್ರಾರ್ಜಿತ ಆಸ್ತಿ ಹಕ್ಕು ಅಥವಾ ಮಹಿಳೆಯರ ಜಂಟಿ ಮಾಲೀಕತ್ವ ಅರಿವು.",
+      "hi": "RTC/म्यूटेशन जांच, सीमा विवाद, उत्तराधिकार हस्तांतरण में देरी या संयुक्त मालिकाना हक के विषय में।"
+    },
+    "examples": {
+      "en": [
+        "Verifying agricultural land records directly on Karnataka's official Bhoomi portal.",
+        "Seeking legal aid guidance when a family inheritance partition or mutation entry is disputed."
+      ],
+      "kn": [
+        "ಕರ್ನಾಟಕದ ಅಧಿಕೃತ ಭೂಮಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕೃಷಿ ಭೂ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು.",
+        "ಕುಟುಂಬದ ಆಸ್ತಿ ಹಂಚಿಕೆ ಅಥವಾ ಮ್ಯುಟೇಷನ್ ವಿವಾದಕ್ಕೆ ಕಾನೂನು ನೆರವು ಪಡೆಯುವುದು."
+      ],
+      "hi": [
+        "कर्नाटक के आधिकारिक भूमि पोर्टल पर कृषि भूमि रिकॉर्ड सत्यापित करना।",
+        "पारिवारिक संपत्ति विभाजन या म्यूटेशन विवाद पर विधिक सहायता लेना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Check official agricultural land records (RTC, mutation) directly on landrecords.karnataka.gov.in (Bhoomi).",
+        "Never rely solely on photocopies or verbal promises in property transactions — verify registered deeds and Encumbrance Certificates officially.",
+        "For boundary, title, or partition disputes, consult a qualified property advocate or approach DLSA/TLSC (15100) to check legal aid eligibility."
+      ],
+      "kn": [
+        "landrecords.karnataka.gov.in (ಭೂಮಿ ಪೋರ್ಟಲ್) ನಲ್ಲಿ ಅಧಿಕೃತ RTC/ಮ್ಯುಟೇಷನ್ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "ಕೇವಲ ಜೆರಾಕ್ಸ್ ಪ್ರತಿ ಅಥವಾ ಮೌಖಿಕ ಮಾತನ್ನು ನಂಬದೆ ನೋಂದಾಯಿತ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "ವಿವಾದಗಳಿದ್ದರೆ ಅರ್ಹ ವಕೀಲರನ್ನು ಅಥವಾ DLSA/TLSC (15100) ಅನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      ],
+      "hi": [
+        "landrecords.karnataka.gov.in (भूमि पोर्टल) पर आधिकारिक RTC व म्यूटेशन रिकॉर्ड जांचें।",
+        "केवल फोटोकॉपी या मौखिक आश्वासन पर भरोसा न करें — पंजीकृत दस्तावेज़ सत्यापित करें।",
+        "विवाद की स्थिति में योग्य अधिवक्ता या DLSA/TLSC (15100) से संपर्क करें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Registered sale deed / gift deed / partition deed (if applicable)",
+        "RTC / Pahani & Mutation Register extract (for agricultural land)",
+        "Khata / Tax paid receipts (for urban properties)",
+        "Encumbrance Certificate (EC) & family tree / death certificate (for inheritance matters)"
+      ],
+      "kn": [
+        "ನೋಂದಾಯಿತ ಕ್ರಯಪತ್ರ / ದಾನಪತ್ರ / ವಿಭಾಗ ಪತ್ರ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        "RTC / ಪಹಣಿ ಮತ್ತು ಮ್ಯುಟೇಷನ್ ಪ್ರತಿ",
+        "ಖಾತಾ / ತೆರಿಗೆ ಪಾವತಿ ರಸೀದಿ",
+        "EC (ಭಾರಮುಕ್ತ ಪ್ರಮಾಣಪತ್ರ) ಮತ್ತು ವಂಶವೃಕ್ಷ/ಮರಣ ಪ್ರಮಾಣಪತ್ರ (ವಾರಸುದಾರಿಕೆ ಪ್ರಕರಣಕ್ಕೆ)"
+      ],
+      "hi": [
+        "पंजीकृत विक्रय पत्र / दान पत्र / विभाजन विलेख",
+        "RTC / पहनी और म्यूटेशन प्रति (कृषि भूमि हेतु)",
+        "खाता / कर भुगतान रसीद (शहरी संपत्ति हेतु)",
+        "भारमुक्त प्रमाणपत्र (EC) और वंशावली / मृत्यु प्रमाणपत्र"
+      ]
+    }
+  },
+  {
+    "slug": "fundamental-rights",
+    "number": "06",
+    "act_reference": "Constitution of India — Part III (Articles 12 to 35)",
+    "provisions": [
+      "Article 14 (Equality before law)",
+      "Article 19 (Fundamental freedoms, subject to reasonable restrictions)",
+      "Article 21 (Protection of life and personal liberty) & Article 21A (Right to education, ages 6–14)",
+      "Article 32 (Supreme Court) & Article 226 (High Court) writ remedies"
+    ],
+    "source_ids": ["src-indiacode", "src-nalsa", "src-ecourts"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["constitution", "fundamental rights", "article 14", "article 21", "equality", "writ", "ಮೂಲಭೂತ ಹಕ್ಕು", "ಸಂವಿಧಾನ", "मौलिक अधिकार", "संविधान"],
+    "title": {
+      "en": "Fundamental Rights & Constitutional Protections",
+      "kn": "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು ಮತ್ತು ಸಾಂವಿಧಾನಿಕ ರಕ್ಷಣೆಗಳು",
+      "hi": "मौलिक अधिकार एवं संवैधानिक संरक्षण"
+    },
+    "summary": {
+      "en": "Core constitutional guarantees protecting equality, dignity, personal liberty, free speech (subject to lawful restrictions), and remedies against unlawful State action.",
+      "kn": "ಸಮಾನತೆ, ಗೌರವ, ವೈಯಕ್ತಿಕ ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಅನ್ಯಾಯದ ಸರ್ಕಾರಿ ಕ್ರಮಗಳ ವಿರುದ್ಧ ರಕ್ಷಣೆ ನೀಡುವ ಭಾರತದ ಸಂವಿಧಾನದ ಮೂಲಭೂತ ಖಾತರಿಗಳು.",
+      "hi": "समानता, गरिमा, व्यक्तिगत स्वतंत्रता और अनुचित राज्य कार्रवाई के विरुद्ध संवैधानिक सुरक्षा प्रदान करने वाले मूल अधिकार।"
+    },
+    "applies_to": {
+      "en": "All persons for certain rights (such as Articles 14 and 21) and citizens of India for rights like Article 19, enforceable primarily against the State under Article 12.",
+      "kn": "ಕೆಲವು ಹಕ್ಕುಗಳು (ಅನುಚ್ಛೇದ 14, 21) ಎಲ್ಲರಿಗೂ ಮತ್ತು ಅನುಚ್ಛೇದ 19ರಂತಹ ಹಕ್ಕುಗಳು ಭಾರತೀಯ ನಾಗರಿಕರಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
+      "hi": "अनुच्छेद 14 और 21 जैसे अधिकार सभी व्यक्तियों को तथा अनुच्छेद 19 जैसे अधिकार भारतीय नागरिकों को प्राप्त हैं।"
+    },
+    "when_relevant": {
+      "en": "Discrimination by public authorities, arbitrary detention, denial of free education to eligible children, or violation of procedural fairness.",
+      "kn": "ಸಾರ್ವಜನಿಕ ಪ್ರಾಧಿಕಾರಗಳಿಂದ ತಾರತಮ್ಯ, ಅನಧಿಕೃತ ಬಂಧನ ಅಥವಾ ಮಕ್ಕಳಿಗೆ ಶಿಕ್ಷಣದ ಹಕ್ಕು ನಿರಾಕರಣೆ.",
+      "hi": "सरकारी संस्थाओं द्वारा भेदभाव, मनमानी गिरफ्तारी या शिक्षा के अधिकार का उल्लंघन होने पर।"
+    },
+    "examples": {
+      "en": [
+        "Right to be informed of grounds of arrest and access legal representation.",
+        "Free and compulsory elementary education for children aged 6 to 14 under Article 21A."
+      ],
+      "kn": [
+        "ಬಂಧನದ ಕಾರಣವನ್ನು ತಿಳಿದುಕೊಳ್ಳುವ ಮತ್ತು ವಕೀಲರ ನೆರವು ಪಡೆಯುವ ಹಕ್ಕು.",
+        "6 ರಿಂದ 14 ವರ್ಷದ ಮಕ್ಕಳಿಗೆ ಅನುಚ್ಛೇದ 21A ಅಡಿ ಉಚಿತ ಮತ್ತು ಕಡ್ಡಾಯ ಶಿಕ್ಷಣ."
+      ],
+      "hi": [
+        "गिरफ्तारी का कारण जानने और कानूनी सहायता प्राप्त करने का अधिकार।",
+        "अनुच्छेद 21A के तहत 6 से 14 वर्ष के बच्चों को निःशुल्क एवं अनिवार्य शिक्षा।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Document the official order, notice, or incident chronologically.",
+        "Approach the relevant statutory grievance body or Legal Services Authority (DLSA / KSLSA / NALSA).",
+        "Constitutional writ remedies (Article 226 before the High Court or Article 32 before the Supreme Court) require qualified legal counsel."
+      ],
+      "kn": [
+        "ಅಧಿಕೃತ ಆದೇಶ, ನೋಟಿಸ್ ಅಥವಾ ಘಟನೆಯ ವಿವರಗಳನ್ನು ದಿನಾಂಕದ ಕ್ರಮದಲ್ಲಿ ಇಟ್ಟುಕೊಳ್ಳಿ.",
+        "ಸಂಬಂಧಿತ ದೂರು ಪರಿಹಾರ ಸಂಸ್ಥೆ ಅಥವಾ DLSA/KSLSA/NALSA ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "ಸಾಂವಿಧಾನಿಕ ರಿಟ್ ಪರಿಹಾರಗಳಿಗೆ (ಅನುಚ್ಛೇದ 226 / 32) ಅರ್ಹ ವಕೀಲರ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ."
+      ],
+      "hi": [
+        "आधिकारिक आदेश, नोटिस या घटनाक्रम को क्रमबद्ध रूप में सुरक्षित रखें।",
+        "संबंधित शिकायत निवारण निकाय या DLSA/KSLSA/NALSA से संपर्क करें।",
+        "संवैधानिक रिट (अनुच्छेद 226/32) हेतु योग्य अधिवक्ता से परामर्श आवश्यक है।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Copies of official notices, orders, or written rejections",
+        "Timeline summary of events",
+        "Proof of prior representations/complaints submitted"
+      ],
+      "kn": [
+        "ಅಧಿಕೃತ ನೋಟಿಸ್/ಆದೇಶಗಳ ಪ್ರತಿ",
+        "ಘಟನೆಗಳ ದಿನಾಂಕವಾರು ಸಂಕ್ಷಿಪ್ತ ಟಿಪ್ಪಣಿ",
+        "ಮೊದಲು ಸಲ್ಲಿಸಿದ ಮನವಿ/ದೂರಿನ ಪ್ರತಿ"
+      ],
+      "hi": [
+        "आधिकारिक नोटिस या आदेशों की प्रति",
+        "घटनाओं का तिथिवार विवरण",
+        "पूर्व में भेजे गए आवेदनों/शिकायतों की प्रति"
+      ]
+    }
+  },
+  {
+    "slug": "free-legal-aid",
+    "number": "07",
+    "act_reference": "Constitution Article 39A & Legal Services Authorities Act, 1987 (Act No. 39 of 1987)",
+    "provisions": [
+      "Article 39A (Equal justice and free legal aid)",
+      "Section 4(e) & 4(l) (Legal aid camps and legal literacy)",
+      "Section 12 (Criteria for giving legal services — verify current income thresholds with KSLSA/DLSA)"
+    ],
+    "source_ids": ["src-nalsa", "src-kslsa", "src-indiacode"],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-26",
+    "keywords": ["free legal aid", "nalsa", "kslsa", "dlsa", "tlsc", "15100", "lok adalat", "article 39a", "ಉಚಿತ ಕಾನೂನು ನೆರವು", "निःशुल्क विधिक सहायता"],
+    "title": {
+      "en": "Free Legal Aid Rights",
+      "kn": "ಉಚಿತ ಕಾನೂನು ನೆರವು ಹಕ್ಕು",
+      "hi": "निःशुल्क विधिक सहायता का अधिकार"
+    },
+    "summary": {
+      "en": "Directs the State to ensure that opportunities for securing justice are not denied to any citizen due to economic or other disabilities, delivered through NALSA, KSLSA, DLSA, and TLSC.",
+      "kn": "ಆರ್ಥಿಕ ಅಥವಾ ಇತರ ಅಸಾಮರ್ಥ್ಯದಿಂದ ಯಾವುದೇ ನಾಗರಿಕರಿಗೆ ನ್ಯಾಯ ನಿರಾಕರಿಸಲ್ಪಡಬಾರದು ಎಂಬುದನ್ನು NALSA, KSLSA, DLSA ಮತ್ತು TLSC ಮೂಲಕ ಖಚಿತಪಡಿಸುತ್ತದೆ.",
+      "hi": "यह सुनिश्चित करता है कि आर्थिक या अन्य अक्षमता के कारण किसी भी नागरिक को न्याय से वंचित न रहना पड़े; सेवा NALSA, KSLSA, DLSA और TLSC द्वारा दी जाती है।"
+    },
+    "applies_to": {
+      "en": "Eligible categories listed under Section 12 of the LSA Act, 1987 (such as women, children, SC/ST members, persons with disabilities, trafficking/disaster victims, persons in custody, and citizens meeting the state's notified income ceiling — verify exact current eligibility directly with DLSA/KSLSA).",
+      "kn": "LSA ಕಾಯ್ದೆ 1987ರ ಕಲಂ 12ರಡಿ ಅರ್ಹ ವರ್ಗಗಳು (ಮಹಿಳೆಯರು, ಮಕ್ಕಳು, SC/ST, ಅಂಗವಿಕಲರು, ಕಸ್ಟಡಿಯಲ್ಲಿರುವವರು ಮತ್ತು ರಾಜ್ಯ ಆದಾಯ ಮಿತಿಯೊಳಗಿನ ನಾಗರಿಕರು — ಪ್ರಸ್ತುತ ಅರ್ಹತೆಯನ್ನು DLSA/KSLSA ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ).",
+      "hi": "LSA अधिनियम 1987 की धारा 12 के तहत पात्र श्रेणियाँ (महिलाएँ, बच्चे, SC/ST, दिव्यांगजन, हिरासत में व्यक्ति और राज्य आय सीमा के भीतर नागरिक — सटीक पात्रता DLSA/KSLSA से सत्यापित करें)।"
+    },
+    "when_relevant": {
+      "en": "When you need legal advice, help drafting complaints/replies, advocate representation in court, or settlement through Lok Adalat without paying private lawyer fees.",
+      "kn": "ವಕೀಲರ ಶುಲ್ಕ ಭರಿಸಲು ಸಾಧ್ಯವಾಗದೆ ಕಾನೂನು ಸಲಹೆ, ಅರ್ಜಿ ಬರವಣಿಗೆ, ನ್ಯಾಯಾಲಯ ಪ್ರಾತಿನಿಧ್ಯ ಅಥವಾ ಲೋಕ್ ಅದಾಲತ್ ಪರಿಹಾರ ಬೇಕಾದಾಗ.",
+      "hi": "निजी वकील की फ़ीस न दे पाने की स्थिति में कानूनी सलाह, आवेदन लेखन, कोर्ट प्रतिनिधित्व या लोक अदालत निपटारे हेतु।"
+    },
+    "examples": {
+      "en": [
+        "Applying at a DLSA or TLSC front office for a panel legal aid advocate.",
+        "Settling eligible pending disputes amicably through a Lok Adalat sitting."
+      ],
+      "kn": [
+        "DLSA ಅಥವಾ TLSC ಮುಂಭಾಗದ ಕಚೇರಿಯಲ್ಲಿ ಉಚಿತ ಕಾನೂನು ನೆರವು ವಕೀಲರಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು.",
+        "ಲೋಕ್ ಅದಾಲತ್ ಮೂಲಕ ಅರ್ಹ ವಿವಾದಗಳನ್ನು ಪರಸ್ಪರ ಒಪ್ಪಿಗೆಯಿಂದ ಬಗೆಹರಿಸುವುದು."
+      ],
+      "hi": [
+        "DLSA या TLSC कार्यालय में पैनल अधिवक्ता हेतु आवेदन करना।",
+        "लोक अदालत के माध्यम से पात्र विवादों का आपसी सहमति से निपटारा करना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Call the NALSA toll-free helpline (15100) or check nalsa.gov.in / kslsa.kar.nic.in for current process and office locations.",
+        "Visit the nearest DLSA / TLSC front office with basic identity and case-related papers.",
+        "Note: NyayaSetu cannot officially certify eligibility — only the competent Legal Services Authority confirms it."
+      ],
+      "kn": [
+        "NALSA ಉಚಿತ ಸಹಾಯವಾಣಿ (15100) ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ nalsa.gov.in / kslsa.kar.nic.in ಪರಿಶೀಲಿಸಿ.",
+        "ಮೂಲ ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಪ್ರಕರಣದ ದಾಖಲೆಗಳೊಂದಿಗೆ ಸಮೀಪದ DLSA / TLSC ಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+        "ಗಮನಿಸಿ: ನ್ಯಾಯಸೇತು ಅಧಿಕೃತ ಅರ್ಹತೆಯನ್ನು ಘೋಷಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ — DLSA/KSLSA ಅದನ್ನು ದೃಢಪಡಿಸುತ್ತದೆ."
+      ],
+      "hi": [
+        "NALSA टोल-फ्री हेल्पलाइन (15100) पर कॉल करें या nalsa.gov.in / kslsa.kar.nic.in देखें।",
+        "मूल पहचान पत्र और मामले के दस्तावेज़ों के साथ निकटतम DLSA/TLSC कार्यालय जाएँ।",
+        "नोट: न्यायसेतु पात्रता प्रमाणित नहीं कर सकता — अंतिम निर्णय संबंधित विधिक सेवा प्राधिकरण करता है।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Basic identity proof (Aadhaar/Voter ID/other accepted ID — do not share unnecessarily online)",
+        "Category or income certificate (only if applying under a category requiring proof — confirm with DLSA)",
+        "Copies of any existing notices, orders, or dispute documents",
+        "Brief written summary of the issue"
+      ],
+      "kn": [
+        "ಮೂಲ ಗುರುತಿನ ಚೀಟಿ (ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅನಗತ್ಯವಾಗಿ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ)",
+        "ವರ್ಗ ಅಥವಾ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (ಅಗತ್ಯವಿರುವ ವರ್ಗಗಳಿಗೆ ಮಾತ್ರ — DLSA ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ)",
+        "ಲಭ್ಯವಿರುವ ನೋಟಿಸ್/ಆದೇಶ/ವಿವಾದ ದಾಖಲೆಗಳ ಪ್ರತಿ",
+        "ಸಮಸ್ಯೆಯ ಸಂಕ್ಷಿಪ್ತ ಲಿಖಿತ ವಿವರ"
+      ],
+      "hi": [
+        "मूल पहचान प्रमाण (ऑनलाइन अनावश्यक रूप से साझा न करें)",
+        "श्रेणी या आय प्रमाणपत्र (केवल जहाँ आवश्यक हो — DLSA से पुष्टि करें)",
+        "मौजूदा नोटिस, आदेश या विवाद दस्तावेज़ों की प्रतियाँ",
+        "समस्या का संक्षिप्त लिखित विवरण"
+      ]
+    }
+  }
+]

@@ -25,7 +25,7 @@
   },
   "notice": {
     "tag": "Public Awareness Notice",
-    "text": "NyayaSetu provides legal awareness and informational guidance only — it does not provide professional legal advice or replace a qualified advocate. This build is Phase 1 (Foundation & Design System)."
+    "text": "NyayaSetu provides legal awareness and informational guidance only — it does not provide professional legal advice or replace a qualified advocate. This build includes Phase 2 (Rights Centre, Legal Aid Directory & Guided Navigator)."
   },
   "hero": {
     "eyebrow": "Article 39A · Constitution of India",
@@ -72,7 +72,7 @@
     "title": "Explore Your Fundamental & Legal Rights",
     "subtitle": "Every rights page is structured to present plain-language explanations, relevant statutory provisions, practical steps, document checklists, official links, and last verification dates.",
     "viewAll": "View full Rights Centre",
-    "statusScope": "Phase 2 Content Slot",
+    "statusScope": "Source-Linked Guide",
     "sourceLabel": "Official Reference",
     "readMore": "Open overview",
     "items": {
@@ -179,7 +179,7 @@
     "legalNoticeTitle": "Disclaimer & Privacy Notice",
     "legalNoticeText": "NyayaSetu is an informational community-impact project (RNSIT Dept. of CSE — Cyber Security, Course 25BCBPR308). It is not an official government website, does not use the State Emblem of India, and does not provide professional legal advice.",
     "copyright": "NyayaSetu Project · Community Impact Initiative · Bengaluru, Karnataka",
-    "updated": "Phase 1 Foundation Build · Content Verification Scheduled in Phase 2"
+    "updated": "Phase 2 Legal Awareness Build · Backend & AI Connect in Phases 3–4"
   },
   "stub": {
     "phaseBadge": "Planned Milestone",
