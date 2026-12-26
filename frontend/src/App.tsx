@@ -6,6 +6,7 @@ import { RightDetailPage } from './features/rights/RightDetailPage';
 import { LegalAidDirectoryPage } from './features/legal-aid/LegalAidDirectoryPage';
 import { GuidedNavigatorPage } from './features/navigator/GuidedNavigatorPage';
 import { AssistantPage } from './features/assistant/AssistantPage';
+import { VaultPage } from './features/vault/VaultPage';
 import { AdminDashboardPage } from './features/admin/AdminDashboardPage';
 import { MilestoneStubPage } from './components/common/MilestoneStubPage';
 
@@ -22,25 +23,7 @@ export function App() {
           <Route path="/navigator" element={<GuidedNavigatorPage />} />
           <Route path="/admin" element={<AdminDashboardPage />} />
           <Route path="/assistant" element={<AssistantPage />} />
-
-          <Route
-            path="/vault"
-            element={
-              <MilestoneStubPage
-                title="Optional Zero-Trust Document Vault"
-                phaseLabel="Phase 5 — Zero-Trust Storage & Sharing"
-                summary="Optional, opt-in encrypted document storage and short-lived sharing for citizens who choose to organize documents. Public legal awareness always works without an account."
-                officialUrl="https://www.meity.gov.in/"
-                officialLabel="MeitY — Data Protection & Cybersecurity"
-                plannedFeatures={[
-                  'Argon2id auth + MFA + RBAC/ABAC least-privilege access',
-                  'AES-256-GCM envelope encryption in private object storage',
-                  'Magic-byte MIME validation + ClamAV malware scanning & quarantine',
-                  'Expiring, revocable sharing links & append-only audit logs',
-                ]}
-              />
-            }
-          />
+          <Route path="/vault" element={<VaultPage />} />
 
           <Route
             path="/privacy"

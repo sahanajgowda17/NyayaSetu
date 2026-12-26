@@ -11,6 +11,7 @@ import {
 import { publicRouter } from './routes/public.js';
 import { authRouter } from './routes/auth.js';
 import { adminRouter } from './routes/admin.js';
+import { vaultRouter } from './routes/vault.js';
 
 export function createApp() {
   const app = express();
@@ -49,6 +50,7 @@ export function createApp() {
   app.use('/api/v1', publicRouter);
   app.use('/api/v1/auth', authRouter);
   app.use('/api/v1/admin', adminRouter);
+  app.use('/api/v1/vault', vaultRouter);
 
   app.use((_req, res) => {
     res.status(404).json({ error: 'API endpoint not found' });

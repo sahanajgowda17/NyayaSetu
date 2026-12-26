@@ -18,11 +18,12 @@ NyayaSetu provides **legal awareness and informational guidance only**. It does 
 
 | Folder | Purpose | Status |
 | --- | --- | --- |
-| `frontend/` | React 18 + Vite + TypeScript + Tailwind CSS + i18next (EN, KN, HI) | Phase 1 (Active) |
-| `backend/` | Node.js + Express + TypeScript REST API + MongoDB Atlas + RBAC | Phase 3 (Planned) |
-| `ai-service/` | Python + FastAPI + Qdrant RAG + AI Privacy Firewall + NLP/Training | Phase 4 & 6 (Planned) |
-| `data/verified-seed/` | Source-verified legal rights, districts, and office records (no fake data) | Phase 2 (Planned) |
-| `docs/` | Architecture records, threat model, data dictionary, NLP training plan | Active |
+| `frontend/` | React 18 + Vite + TypeScript + Tailwind CSS + i18next (EN, KN, HI) | Complete (Phases 1–5) |
+| `backend/` | Node.js + Express + TypeScript REST API + MongoDB Atlas + RBAC + Vault Crypto | Complete (Phases 3 & 5) |
+| `ai-service/` | Python + FastAPI + Qdrant RAG + AI Privacy Firewall + NLP/QLoRA Training | Built (run after Python 3.12 install) |
+| `data/verified-seed/` | Source-verified legal rights, districts, and office records (no fake data) | Complete (Phase 2) |
+| `docs/` | Architecture, Threat Model, Deployment Guide, NLP Training Plan | Complete (Phases 1–7) |
+| `.github/workflows/ci.yml` | Automated CI pipeline (frontend, backend, AI firewall tests) | Complete (Phase 7) |
 
 ---
 
