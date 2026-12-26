@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Environment & Secrets (NEVER commit real keys)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+
+# ML Models & Local Datasets (large binaries / caches)
+ai-service/models/
+ai-service/data/raw/
+ai-service/data/private/
+*.pt
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+.cache/
+huggingface_cache/
+
+# Storage & Temp
+uploads/
+quarantine/
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
