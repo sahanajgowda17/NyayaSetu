@@ -5,6 +5,7 @@ import { RightsCentrePage } from './features/rights/RightsCentrePage';
 import { RightDetailPage } from './features/rights/RightDetailPage';
 import { LegalAidDirectoryPage } from './features/legal-aid/LegalAidDirectoryPage';
 import { GuidedNavigatorPage } from './features/navigator/GuidedNavigatorPage';
+import { AssistantPage } from './features/assistant/AssistantPage';
 import { AdminDashboardPage } from './features/admin/AdminDashboardPage';
 import { MilestoneStubPage } from './components/common/MilestoneStubPage';
 
@@ -20,25 +21,7 @@ export function App() {
           <Route path="/legal-aid" element={<LegalAidDirectoryPage />} />
           <Route path="/navigator" element={<GuidedNavigatorPage />} />
           <Route path="/admin" element={<AdminDashboardPage />} />
-
-          <Route
-            path="/assistant"
-            element={
-              <MilestoneStubPage
-                title="AI Legal Assistant & Privacy Firewall"
-                phaseLabel="Phase 4 (RAG + NLP Training) & Phase 6 (Firewall)"
-                summary="Multilingual (English, Kannada, Hindi) RAG assistant powered by verified legal chunks in Qdrant, custom NLP topic classification, Indian PII NER redaction, and safe abstention."
-                officialUrl="https://nalsa.gov.in/"
-                officialLabel="NALSA Official Portal (15100)"
-                plannedFeatures={[
-                  'Custom multilingual legal topic/intent classifier (Macro-F1 evaluated)',
-                  'Indian PII NER detector (Aadhaar, PAN, phone, address redaction)',
-                  'Source-grounded RAG with mandatory citations & last-verified dates',
-                  'Optional QLoRA fine-tuning evaluated against un-tuned baseline',
-                ]}
-              />
-            }
-          />
+          <Route path="/assistant" element={<AssistantPage />} />
 
           <Route
             path="/vault"
