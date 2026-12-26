@@ -13,7 +13,7 @@ import type {
  * public portal stays online even during backend maintenance.
  */
 const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? '';
-const STATIC_BASE = '/data';
+const STATIC_BASE = `${import.meta.env.BASE_URL}data`;
 
 async function fetchStaticJson<T>(fileName: string): Promise<T> {
   const response = await fetch(`${STATIC_BASE}/${fileName}`, {

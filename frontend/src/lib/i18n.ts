@@ -47,7 +47,7 @@ void i18n
     ns: ['common'],
     defaultNS: 'common',
     backend: {
-      loadPath: '/locales/{{lng}}/{{ns}}.json',
+      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json`,
     },
     interpolation: {
       // React already escapes output; keep false to avoid double-escaping
