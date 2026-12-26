@@ -7,6 +7,7 @@ import {
   FileSearch,
   Share2,
 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 const VAULT_CATEGORIES = [
   { id: 'identity', label: 'Identity Documents', desc: 'Keep copies off public chats.' },
@@ -34,6 +35,7 @@ interface LocalCheckResult {
 }
 
 export function VaultPage() {
+  const { t } = useTranslation();
   const [checkResult, setCheckResult] = useState<LocalCheckResult | null>(null);
 
   async function handleLocalInspect(e: ChangeEvent<HTMLInputElement>) {
@@ -90,15 +92,13 @@ export function VaultPage() {
         <div className="civic-container py-10">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-gold-200">
             <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Optional · Zero-Trust · Encrypted Storage</span>
+            <span>{t('vaultPage.eyebrow')}</span>
           </div>
           <h1 className="mt-2 font-serif text-3xl font-bold sm:text-4xl">
-            Zero-Trust Document Vault
+            {t('vaultPage.title')}
           </h1>
           <p className="mt-2 max-w-3xl text-sm text-ivory-200">
-            You <strong>never</strong> need an account to explore legal rights or find
-            free legal aid. This optional module lets citizens organize personal records
-            privately with AES-256-GCM envelope encryption and revocable sharing.
+            {t('vaultPage.subtitle')}
           </p>
         </div>
       </section>
@@ -110,20 +110,18 @@ export function VaultPage() {
             <div className="max-w-2xl">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-700">
                 <FileSearch className="h-4 w-4" aria-hidden="true" />
-                <span>Interactive Security Check (100% Local in Browser)</span>
+                <span>{t('vaultPage.checkerEyebrow')}</span>
               </div>
               <h2 className="mt-1 font-serif text-xl font-bold text-navy-900">
-                Test File Signature &amp; Size Validation
+                {t('vaultPage.checkerTitle')}
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-ink-600">
-                Select any file to verify how NyayaSetu inspects leading magic bytes
-                (PDF, PNG, JPEG) and enforces the 5 MB cap before allowing upload. Your
-                file is <strong>not uploaded or transmitted</strong> anywhere.
+                {t('vaultPage.checkerDesc')}
               </p>
             </div>
 
             <label className="btn-primary cursor-pointer text-xs">
-              <span>Inspect Local File</span>
+              <span>{t('vaultPage.inspectBtn')}</span>
               <input
                 type="file"
                 className="sr-only"
@@ -158,7 +156,7 @@ export function VaultPage() {
         <div className="grid gap-8 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <h2 className="font-serif text-xl font-bold text-navy-900">
-              Supported Private Document Categories
+              {t('vaultPage.categoriesTitle')}
             </h2>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               {VAULT_CATEGORIES.map((cat) => (
@@ -174,7 +172,9 @@ export function VaultPage() {
             <div className="civic-card p-5">
               <div className="flex items-center gap-2 text-navy-900">
                 <ShieldCheck className="h-5 w-5 text-gold-700" aria-hidden="true" />
-                <h2 className="font-serif text-base font-bold">Zero-Trust Safeguards</h2>
+                <h2 className="font-serif text-base font-bold">
+                  {t('vaultPage.safeguardsTitle')}
+                </h2>
               </div>
               <ul className="mt-3 space-y-2 text-xs text-ink-700">
                 <li>• AES-256-GCM envelope encryption (unique DEK per file)</li>
@@ -189,13 +189,9 @@ export function VaultPage() {
             <div className="rounded-md border border-gold-200 bg-civic-amber-soft p-5 text-xs leading-relaxed text-civic-amber">
               <div className="flex items-center gap-1.5 font-bold">
                 <Share2 className="h-4 w-4" aria-hidden="true" />
-                <span>Important Sharing Limitation</span>
+                <span>{t('vaultPage.shareLimitTitle')}</span>
               </div>
-              <p className="mt-2">
-                Short-lived share links (max 7 days) store only a SHA-256 token hash and
-                can be revoked anytime. However, <strong>revocation cannot erase copies
-                already downloaded, saved, or photographed by a recipient</strong>.
-              </p>
+              <p className="mt-2">{t('vaultPage.shareLimitBody')}</p>
             </div>
           </aside>
         </div>

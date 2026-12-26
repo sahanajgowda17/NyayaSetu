@@ -1,4 +1,5 @@
 import { CheckCircle2, AlertTriangle, Loader2 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 interface VerificationBadgeProps {
   status: string;
@@ -6,13 +7,14 @@ interface VerificationBadgeProps {
 }
 
 export function VerificationBadge({ status, lastVerified }: VerificationBadgeProps) {
+  const { t } = useTranslation();
   const isNeedsVerification = status === 'needs_verification';
 
   if (isNeedsVerification) {
     return (
       <span className="inline-flex items-center gap-1 rounded-sm border border-gold-200 bg-civic-amber-soft px-2 py-0.5 text-[11px] font-semibold text-civic-amber">
         <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />
-        <span>Needs Verification</span>
+        <span>{t('badges.needsVerification')}</span>
       </span>
     );
   }
@@ -21,7 +23,9 @@ export function VerificationBadge({ status, lastVerified }: VerificationBadgePro
     <span className="inline-flex items-center gap-1 rounded-sm border border-civic-green/25 bg-civic-green-soft px-2 py-0.5 text-[11px] font-semibold text-civic-green-text">
       <CheckCircle2 className="h-3 w-3 shrink-0" aria-hidden="true" />
       <span>
-        {status === 'verified_portal_root' ? 'Official Portal Source' : 'Source-Linked Baseline'}
+        {status === 'verified_portal_root'
+          ? t('badges.officialPortal')
+          : t('badges.sourceBaseline')}
         {lastVerified ? ` · ${lastVerified}` : ''}
       </span>
     </span>

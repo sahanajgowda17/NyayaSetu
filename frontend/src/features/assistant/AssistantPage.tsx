@@ -36,7 +36,7 @@ const AI_API_BASE =
   'http://127.0.0.1:8000';
 
 export function AssistantPage() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = (['en', 'kn', 'hi'].includes(i18n.resolvedLanguage ?? 'en')
     ? i18n.resolvedLanguage
     : 'en') as 'en' | 'kn' | 'hi';
@@ -87,15 +87,13 @@ export function AssistantPage() {
         <div className="civic-container py-10">
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-gold-200">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>RAG-Grounded · AI Privacy Firewall · EN / ಕನ್ನಡ / हिन्दी</span>
+            <span>{t('assistantPage.eyebrow')}</span>
           </div>
           <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight sm:text-4xl">
-            AI Legal Assistant
+            {t('assistantPage.title')}
           </h1>
           <p className="mt-2 max-w-3xl text-sm text-ivory-200">
-            Retrieves verified legal sources only, redacts sensitive IDs before
-            processing, blocks prompt injection, and refuses to guess when evidence is
-            insufficient.
+            {t('assistantPage.subtitle')}
           </p>
         </div>
       </section>
@@ -107,11 +105,7 @@ export function AssistantPage() {
             <div className="rounded-md border-t-4 border-t-navy-900 bg-white p-6 shadow-civic">
               <div className="mb-4 flex items-start gap-2.5 rounded-md border border-gold-200 bg-civic-amber-soft p-3 text-xs text-civic-amber">
                 <Lock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-                <p>
-                  <strong>Privacy rule:</strong> Do <strong>not</strong> enter Aadhaar
-                  numbers, PAN, bank account numbers, mobile numbers, or real names. Our
-                  AI Privacy Firewall automatically redacts common IDs before retrieval.
-                </p>
+                <p>{t('assistantPage.privacyRule')}</p>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-4">
@@ -120,7 +114,7 @@ export function AssistantPage() {
                     htmlFor="ai-question"
                     className="block text-xs font-bold uppercase tracking-wider text-ink-600"
                   >
-                    Ask a general legal awareness question ({lang.toUpperCase()})
+                    {t('assistantPage.questionLabel')} ({lang.toUpperCase()})
                   </label>
                   <textarea
                     id="ai-question"
@@ -130,7 +124,7 @@ export function AssistantPage() {
                     maxLength={1500}
                     value={question}
                     onChange={(e) => setQuestion(e.target.value)}
-                    placeholder="Example: How do I file an RTI if a government office hasn't replied to my application?"
+                    placeholder={t('assistantPage.placeholder')}
                     className="mt-1.5 w-full rounded-md border border-ivory-300 bg-ivory-50 p-3 text-sm text-ink-900 placeholder:text-ink-500"
                   />
                 </div>
@@ -142,10 +136,7 @@ export function AssistantPage() {
                     onChange={(e) => setConsent(e.target.checked)}
                     className="mt-0.5 h-4 w-4 rounded border-ivory-400 text-navy-900"
                   />
-                  <span>
-                    I understand this is informational guidance (not legal advice) and
-                    consent to sending my redacted question to the NyayaSetu AI service.
-                  </span>
+                  <span>{t('assistantPage.consentText')}</span>
                 </label>
 
                 <button
@@ -154,7 +145,11 @@ export function AssistantPage() {
                   className="btn-primary disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <Send className="h-4 w-4" aria-hidden="true" />
-                  <span>{loading ? 'Checking verified sources…' : 'Ask Assistant'}</span>
+                  <span>
+                    {loading
+                      ? t('assistantPage.submitting')
+                      : t('assistantPage.submit')}
+                  </span>
                 </button>
               </form>
             </div>
@@ -167,13 +162,13 @@ export function AssistantPage() {
                 <div className="flex items-start gap-2.5">
                   <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                   <div>
-                    <strong className="font-bold">AI Service Offline</strong>
+                    <strong className="font-bold">{t('assistantPage.offlineTitle')}</strong>
                     <p className="mt-1 text-xs leading-relaxed">{error}</p>
                     <Link
                       to="/rights"
                       className="mt-3 inline-block text-xs font-semibold text-navy-900 underline"
                     >
-                      Open Rights Awareness Centre instead →
+                      {t('assistantPage.openRightsInstead')}
                     </Link>
                   </div>
                 </div>
@@ -262,7 +257,7 @@ export function AssistantPage() {
           <aside className="space-y-4">
             <div className="civic-card p-5">
               <h2 className="font-serif text-base font-bold text-navy-900">
-                Pipeline Safeguards
+                {t('assistantPage.safeguardsTitle')}
               </h2>
               <ol className="mt-3 list-decimal space-y-2 pl-4 text-xs leading-relaxed text-ink-700">
                 <li>Explicit consent gate before sending query.</li>
@@ -275,7 +270,7 @@ export function AssistantPage() {
 
             <div className="civic-card p-5 text-xs leading-relaxed text-ink-600">
               <h2 className="font-bold uppercase tracking-wider text-navy-900">
-                NLP &amp; Model Training
+                {t('assistantPage.nlpTitle')}
               </h2>
               <p className="mt-2">
                 Includes reproducible training scripts for our multilingual topic

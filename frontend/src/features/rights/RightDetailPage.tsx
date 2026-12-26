@@ -20,7 +20,7 @@ import {
 
 export function RightDetailPage() {
   const { slug } = useParams();
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? 'en';
   const { data, loading, error } = useLegalKnowledge();
   const [checkedDocs, setCheckedDocs] = useState<Record<number, boolean>>({});
@@ -58,13 +58,11 @@ export function RightDetailPage() {
       <section className="civic-container py-16">
         <div className="civic-card mx-auto max-w-2xl p-8 text-center">
           <h1 className="font-serif text-2xl font-bold text-navy-900">
-            Legal topic not found
+            {t('rightDetail.notFoundTitle')}
           </h1>
-          <p className="mt-2 text-sm text-ink-600">
-            This rights guide does not exist in the current verified catalogue.
-          </p>
+          <p className="mt-2 text-sm text-ink-600">{t('rightDetail.notFoundBody')}</p>
           <Link to="/rights" className="btn-primary mt-5">
-            Back to Rights Centre
+            {t('rightDetail.back')}
           </Link>
         </div>
       </section>
@@ -84,7 +82,7 @@ export function RightDetailPage() {
             className="inline-flex items-center gap-1.5 text-sm font-medium text-navy-900 hover:text-gold-700 hover:underline"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            <span>Back to Rights Centre</span>
+            <span>{t('rightDetail.back')}</span>
           </Link>
 
           <button
@@ -93,7 +91,7 @@ export function RightDetailPage() {
             className="btn-secondary px-3.5 py-2 text-xs"
           >
             <Printer className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Print guide &amp; checklist</span>
+            <span>{t('rightDetail.print')}</span>
           </button>
         </div>
 
@@ -101,7 +99,7 @@ export function RightDetailPage() {
         <header className="mt-5 rounded-md border-t-4 border-t-navy-900 bg-white p-6 shadow-civic sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="font-serif text-base font-bold text-gold-700">
-              RIGHT {right.number}
+              {t('rightDetail.rightLabel')} {right.number}
             </span>
             <VerificationBadge
               status={right.verification_status}
@@ -126,11 +124,7 @@ export function RightDetailPage() {
               className="mt-5 flex items-start gap-2.5 rounded-md border border-civic-red/30 bg-civic-red-soft p-4 text-sm text-civic-red"
             >
               <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              <p>
-                <strong>Immediate safety first:</strong> If anyone is in physical danger
-                right now, call Emergency <strong>112</strong> or Women Helpline{' '}
-                <strong>181</strong> immediately.
-              </p>
+              <p>{t('rightDetail.dvAlert')}</p>
             </div>
           )}
         </header>
@@ -141,7 +135,7 @@ export function RightDetailPage() {
             {/* Key Provisions */}
             <section className="civic-card p-6">
               <h2 className="font-serif text-lg font-bold text-navy-900">
-                Relevant Law &amp; Constitutional Provisions
+                {t('rightDetail.provisions')}
               </h2>
               <ul className="mt-3 space-y-2 text-sm text-ink-700">
                 {right.provisions.map((prov) => (
@@ -160,7 +154,7 @@ export function RightDetailPage() {
             <section className="civic-card grid gap-6 p-6 sm:grid-cols-2">
               <div>
                 <h2 className="text-xs font-bold uppercase tracking-widest text-gold-700">
-                  Who It Applies To
+                  {t('rightDetail.appliesTo')}
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-ink-700">
                   {pickLang(right.applies_to, lang)}
@@ -168,7 +162,7 @@ export function RightDetailPage() {
               </div>
               <div>
                 <h2 className="text-xs font-bold uppercase tracking-widest text-gold-700">
-                  When It May Be Relevant
+                  {t('rightDetail.whenRelevant')}
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-ink-700">
                   {pickLang(right.when_relevant, lang)}
@@ -179,7 +173,7 @@ export function RightDetailPage() {
             {/* Practical Examples */}
             <section className="civic-card p-6">
               <h2 className="font-serif text-lg font-bold text-navy-900">
-                Practical Everyday Examples
+                {t('rightDetail.examples')}
               </h2>
               <ul className="mt-3 space-y-2.5 text-sm text-ink-700">
                 {examples.map((ex) => (
@@ -196,7 +190,7 @@ export function RightDetailPage() {
             {/* Next Steps */}
             <section className="civic-card p-6">
               <h2 className="font-serif text-lg font-bold text-navy-900">
-                Possible Official Next Steps
+                {t('rightDetail.nextSteps')}
               </h2>
               <ol className="mt-4 space-y-3 text-sm text-ink-700">
                 {steps.map((step, i) => (
@@ -215,10 +209,10 @@ export function RightDetailPage() {
           <aside className="space-y-6">
             <section className="civic-card border-t-2 border-t-gold-600 p-5">
               <h2 className="font-serif text-base font-bold text-navy-900">
-                Useful Document Checklist
+                {t('rightDetail.checklistTitle')}
               </h2>
               <p className="mt-1 text-xs text-ink-500">
-                Checkboxes stay strictly in your browser — nothing is uploaded or saved.
+                {t('rightDetail.checklistNote')}
               </p>
               <ul className="mt-4 space-y-2.5">
                 {docs.map((doc, idx) => {
@@ -256,7 +250,7 @@ export function RightDetailPage() {
 
             <section className="civic-card p-5">
               <h2 className="text-xs font-bold uppercase tracking-widest text-ink-600">
-                Official Government Sources
+                {t('rightDetail.sourcesTitle')}
               </h2>
               <ul className="mt-3 space-y-3 text-xs">
                 {sources.map((src) => (
@@ -272,7 +266,7 @@ export function RightDetailPage() {
                       <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
                     </a>
                     <div className="mt-0.5 text-[11px] text-ink-500">
-                      Portal checked: {src.last_verified_at}
+                      {t('rightDetail.portalChecked')}: {src.last_verified_at}
                     </div>
                   </li>
                 ))}
@@ -280,14 +274,15 @@ export function RightDetailPage() {
             </section>
 
             <section className="rounded-md border border-navy-900/15 bg-navy-50 p-5">
-              <h2 className="text-sm font-bold text-navy-900">Need Human Legal Support?</h2>
+              <h2 className="text-sm font-bold text-navy-900">
+                {t('rightDetail.needHelpTitle')}
+              </h2>
               <p className="mt-1 text-xs leading-relaxed text-ink-700">
-                This guide provides general awareness only, not legal advice. Contact a
-                qualified advocate or check official free legal aid authorities.
+                {t('rightDetail.needHelpBody')}
               </p>
               <Link to="/legal-aid" className="btn-primary mt-4 w-full text-xs">
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Find Free Legal Aid</span>
+                <span>{t('rightDetail.findAidBtn')}</span>
               </Link>
             </section>
           </aside>

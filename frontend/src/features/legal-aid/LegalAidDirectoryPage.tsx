@@ -12,7 +12,7 @@ import {
 const INSTITUTION_TYPES = ['ALL', 'NALSA', 'KSLSA', 'DLSA', 'TLSC', 'LOK_ADALAT'] as const;
 
 export function LegalAidDirectoryPage() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? 'en';
   const { data, loading, error } = useLegalKnowledge();
 
@@ -58,14 +58,13 @@ export function LegalAidDirectoryPage() {
       <section className="border-b border-ivory-300 bg-navy-900 text-white">
         <div className="civic-container py-10 sm:py-12">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gold-200">
-            Legal Services Authorities Act, 1987 · Karnataka Focus
+            {t('legalAidPage.eyebrow')}
           </p>
           <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight sm:text-4xl">
-            Find Free Legal Aid Directory
+            {t('legalAidPage.title')}
           </h1>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ivory-200">
-            Statutory network of NALSA, KSLSA, District Legal Services Authorities
-            (Bengaluru Urban &amp; Bengaluru Rural), Taluk Committees, and Lok Adalats.
+            {t('legalAidPage.subtitle')}
           </p>
         </div>
       </section>
@@ -75,11 +74,7 @@ export function LegalAidDirectoryPage() {
         <div className="mb-8 flex items-start gap-3 rounded-md border border-gold-200 bg-civic-amber-soft p-4 text-xs leading-relaxed text-civic-amber sm:text-sm">
           <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
           <p>
-            <strong>Strict Verification Policy:</strong> NyayaSetu never publishes
-            fictional street addresses, landlines, or GPS pins. Entries awaiting live
-            manual verification against official KSLSA/NALSA records are explicitly marked{' '}
-            <strong>&ldquo;Needs Verification&rdquo;</strong> with direct links to the
-            official government portal.
+            <strong>{t('legalAidPage.policyPrefix')}</strong> {t('legalAidPage.policyBody')}
           </p>
         </div>
 
@@ -90,7 +85,7 @@ export function LegalAidDirectoryPage() {
               htmlFor="state-filter"
               className="block text-xs font-semibold uppercase tracking-wider text-ink-600"
             >
-              State
+              {t('legalAidPage.stateLabel')}
             </label>
             <select
               id="state-filter"
@@ -98,7 +93,7 @@ export function LegalAidDirectoryPage() {
               disabled
               className="mt-1.5 w-full rounded-md border border-ivory-300 bg-ivory-100 px-3 py-2 text-sm text-ink-700"
             >
-              <option value="KA">Karnataka (Initial Focus)</option>
+              <option value="KA">{t('legalAidPage.stateKarnataka')}</option>
             </select>
           </div>
 
@@ -107,7 +102,7 @@ export function LegalAidDirectoryPage() {
               htmlFor="district-filter"
               className="block text-xs font-semibold uppercase tracking-wider text-ink-600"
             >
-              District
+              {t('legalAidPage.districtLabel')}
             </label>
             <select
               id="district-filter"
@@ -115,7 +110,7 @@ export function LegalAidDirectoryPage() {
               onChange={(e) => setSelectedDistrict(e.target.value)}
               className="mt-1.5 w-full rounded-md border border-ivory-300 bg-white px-3 py-2 text-sm text-ink-900"
             >
-              <option value="ALL">All Focus Areas (+ National/State)</option>
+              <option value="ALL">{t('legalAidPage.districtAll')}</option>
               {data?.districts.map((dist) => (
                 <option key={dist.code} value={dist.code}>
                   {pickLang(dist.name, lang)}
@@ -129,7 +124,7 @@ export function LegalAidDirectoryPage() {
               htmlFor="type-filter"
               className="block text-xs font-semibold uppercase tracking-wider text-ink-600"
             >
-              Authority Type
+              {t('legalAidPage.typeLabel')}
             </label>
             <select
               id="type-filter"
@@ -139,7 +134,7 @@ export function LegalAidDirectoryPage() {
             >
               {INSTITUTION_TYPES.map((type) => (
                 <option key={type} value={type}>
-                  {type === 'ALL' ? 'All Authorities' : type.replace('_', ' ')}
+                  {type === 'ALL' ? t('legalAidPage.typeAll') : type.replace('_', ' ')}
                 </option>
               ))}
             </select>
@@ -150,7 +145,7 @@ export function LegalAidDirectoryPage() {
               htmlFor="office-search"
               className="block text-xs font-semibold uppercase tracking-wider text-ink-600"
             >
-              Search
+              {t('legalAidPage.searchLabel')}
             </label>
             <div className="relative mt-1.5">
               <Search
@@ -162,7 +157,7 @@ export function LegalAidDirectoryPage() {
                 type="search"
                 value={searchText}
                 onChange={(e) => setSearchText(e.target.value)}
-                placeholder="DLSA, Lok Adalat, taluk..."
+                placeholder={t('legalAidPage.searchPlaceholder')}
                 className="w-full rounded-md border border-ivory-300 bg-white py-2 pl-9 pr-3 text-sm text-ink-900 placeholder:text-ink-500"
               />
             </div>
@@ -176,8 +171,7 @@ export function LegalAidDirectoryPage() {
           <div className="grid gap-6 md:grid-cols-2">
             {filteredOffices.length === 0 ? (
               <div className="civic-card col-span-full p-8 text-center text-sm text-ink-600">
-                No legal aid records match your filters. Try resetting filters to view
-                National and State authorities.
+                {t('legalAidPage.empty')}
               </div>
             ) : (
               filteredOffices.map((office) => {
@@ -207,34 +201,42 @@ export function LegalAidDirectoryPage() {
 
                       <dl className="mt-4 space-y-2 rounded-md border border-ivory-200 bg-ivory-50 p-3.5 text-xs">
                         <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">Helpline Reference</dt>
+                          <dt className="font-semibold text-ink-600">
+                            {t('legalAidPage.helplineRef')}
+                          </dt>
                           <dd className="inline-flex items-center gap-1 font-bold text-navy-900">
                             <PhoneCall className="h-3 w-3 text-gold-700" aria-hidden="true" />
                             <a href="tel:15100" className="hover:underline">
-                              {office.helpline ?? 'Needs verification'}
+                              {office.helpline ?? t('badges.needsVerification')}
                             </a>
                           </dd>
                         </div>
                         <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">Street Address</dt>
+                          <dt className="font-semibold text-ink-600">
+                            {t('legalAidPage.address')}
+                          </dt>
                           <dd className="text-right text-ink-600">
-                            {office.address ?? 'Needs Verification (see official portal)'}
+                            {office.address ?? t('legalAidPage.needsVerifyPortal')}
                           </dd>
                         </div>
                         <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">Direct Phone / Email</dt>
+                          <dt className="font-semibold text-ink-600">
+                            {t('legalAidPage.phoneEmail')}
+                          </dt>
                           <dd className="text-right text-ink-600">
-                            {office.phone ?? 'Needs Verification'}
+                            {office.phone ?? t('badges.needsVerification')}
                           </dd>
                         </div>
                         <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">Map Pin (OpenStreetMap)</dt>
+                          <dt className="font-semibold text-ink-600">
+                            {t('legalAidPage.mapPin')}
+                          </dt>
                           <dd className="inline-flex items-center gap-1 text-right text-ink-600">
                             <MapPin className="h-3 w-3" aria-hidden="true" />
                             <span>
                               {office.lat !== null && office.lng !== null
                                 ? `${office.lat}, ${office.lng}`
-                                : 'Pending coordinate verification'}
+                                : t('legalAidPage.pendingCoord')}
                             </span>
                           </dd>
                         </div>
@@ -253,7 +255,9 @@ export function LegalAidDirectoryPage() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-1.5 text-xs font-semibold text-navy-900 hover:text-gold-700 hover:underline"
                         >
-                          <span>Verify at {src.authority}</span>
+                          <span>
+                            {t('legalAidPage.verifyAt')} {src.authority}
+                          </span>
                           <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                         </a>
                       </div>

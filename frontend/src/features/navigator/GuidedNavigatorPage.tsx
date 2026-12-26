@@ -28,7 +28,7 @@ const STEP_LABELS = [
 ];
 
 export function GuidedNavigatorPage() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? 'en';
   const { data, loading, error } = useLegalKnowledge();
 
@@ -82,15 +82,13 @@ export function GuidedNavigatorPage() {
       <section className="border-b border-ivory-300 bg-navy-900 text-white">
         <div className="civic-container py-10">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gold-200">
-            Anonymous · Zero-Login · Non-Binding Guidance
+            {t('navigatorPage.eyebrow')}
           </p>
           <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight sm:text-4xl">
-            Guided Legal Help Navigator
+            {t('navigatorPage.title')}
           </h1>
           <p className="mt-2 max-w-3xl text-sm text-ivory-200">
-            Walk through 8 simple steps to see potentially relevant rights, general
-            documents, and official legal aid offices — without entering your name,
-            phone number, or private case details.
+            {t('navigatorPage.subtitle')}
           </p>
         </div>
       </section>
@@ -119,7 +117,9 @@ export function GuidedNavigatorPage() {
                           : 'border-ivory-300 bg-white text-ink-500'
                       }`}
                     >
-                      <div className="text-[10px] opacity-80">Step {num}</div>
+                      <div className="text-[10px] opacity-80">
+                        {t('navigatorPage.stepPrefix')} {num}
+                      </div>
                       <div className="truncate">{label}</div>
                     </li>
                   );
@@ -136,11 +136,9 @@ export function GuidedNavigatorPage() {
                 <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                 <div>
                   <strong className="block font-bold">
-                    Immediate Safety Priority
+                    {t('navigatorPage.dangerTitle')}
                   </strong>
-                  If anyone is in physical danger right now, please step away from this
-                  website and call Emergency <strong>112</strong> or Women Helpline{' '}
-                  <strong>181</strong> immediately.
+                  {t('navigatorPage.dangerBody')}
                 </div>
               </div>
             )}
@@ -151,11 +149,9 @@ export function GuidedNavigatorPage() {
               {step === 1 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    1. What general issue would you like to understand?
+                    {t('navigatorPage.s1Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    Select one broad category. Do not type personal details or names.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s1Hint')}</p>
                   <div className="mt-5 grid gap-3 sm:grid-cols-2">
                     {data.categories.map((cat) => {
                       const selected = selectedCategoryId === cat.id;
@@ -183,11 +179,9 @@ export function GuidedNavigatorPage() {
               {step === 2 && category && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    2. A few general context questions
+                    {t('navigatorPage.s2Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    These answers remain only in your browser tab to tailor your checklist.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s2Hint')}</p>
                   <div className="mt-5 space-y-5">
                     {category.questions.map((q) => (
                       <div
@@ -214,7 +208,7 @@ export function GuidedNavigatorPage() {
                                     : 'border-ivory-300 bg-white text-ink-700 hover:bg-ivory-100'
                                 }`}
                               >
-                                {opt}
+                                {t(`navigatorPage.${opt}`)}
                               </button>
                             );
                           })}
@@ -229,12 +223,9 @@ export function GuidedNavigatorPage() {
               {step === 3 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    3. Potentially Relevant Rights &amp; Laws
+                    {t('navigatorPage.s3Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    Based on your broad topic, the following areas <em>may</em> be relevant.
-                    Confirm applicability with a qualified legal aid authority.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s3Hint')}</p>
                   <div className="mt-5 space-y-4">
                     {matchedRights.map((r) => (
                       <div
@@ -251,7 +242,7 @@ export function GuidedNavigatorPage() {
                           to={`/rights/${r.slug}`}
                           className="mt-2 inline-flex items-center gap-1 text-xs font-semibold text-navy-900 hover:underline"
                         >
-                          <span>Open full rights page</span>
+                          <span>{t('navigatorPage.openFullRight')}</span>
                           <ExternalLink className="h-3 w-3" aria-hidden="true" />
                         </Link>
                       </div>
@@ -264,7 +255,7 @@ export function GuidedNavigatorPage() {
               {step === 4 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    4. Simple-Language Explanation
+                    {t('navigatorPage.s4Title')}
                   </h2>
                   <div className="mt-5 space-y-5">
                     {matchedRights.map((r) => (
@@ -276,7 +267,8 @@ export function GuidedNavigatorPage() {
                           {pickLang(r.summary, lang)}
                         </p>
                         <p className="mt-2 text-xs text-ink-600">
-                          <strong>When it applies:</strong> {pickLang(r.when_relevant, lang)}
+                          <strong>{t('navigatorPage.whenApplies')}</strong>{' '}
+                          {pickLang(r.when_relevant, lang)}
                         </p>
                       </div>
                     ))}
@@ -288,12 +280,9 @@ export function GuidedNavigatorPage() {
               {step === 5 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    5. General Document Checklist
+                    {t('navigatorPage.s5Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    Documents that are commonly useful when seeking official guidance. Do
-                    not upload them here.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s5Hint')}</p>
                   <ul className="mt-5 space-y-2.5">
                     {checklistItems.map((doc) => {
                       const checked = Boolean(checkedDocs[doc]);
@@ -333,11 +322,9 @@ export function GuidedNavigatorPage() {
               {step === 6 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    6. Select Your District (Karnataka)
+                    {t('navigatorPage.s6Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    Used solely to filter matching statutory legal aid authorities.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s6Hint')}</p>
                   <div className="mt-5 grid gap-3 sm:grid-cols-2">
                     {data.districts.map((dist) => {
                       const active = selectedDistrict === dist.code;
@@ -368,12 +355,9 @@ export function GuidedNavigatorPage() {
               {step === 7 && (
                 <div>
                   <h2 className="font-serif text-xl font-bold text-navy-900">
-                    7. Relevant Legal Aid Authorities
+                    {t('navigatorPage.s7Title')}
                   </h2>
-                  <p className="mt-1 text-sm text-ink-600">
-                    Office addresses and phone lines awaiting verification are clearly
-                    flagged below.
-                  </p>
+                  <p className="mt-1 text-sm text-ink-600">{t('navigatorPage.s7Hint')}</p>
                   <div className="mt-5 space-y-3">
                     {matchingOffices.map((office) => {
                       const src = data.sources.find((s) => s.id === office.source_id);
@@ -417,7 +401,7 @@ export function GuidedNavigatorPage() {
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <h2 className="font-serif text-xl font-bold text-navy-900">
-                      8. Official Next-Step Summary
+                      {t('navigatorPage.s8Title')}
                     </h2>
                     <button
                       type="button"
@@ -425,7 +409,7 @@ export function GuidedNavigatorPage() {
                       className="btn-secondary px-3.5 py-2 text-xs print:hidden"
                     >
                       <Printer className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Print summary</span>
+                      <span>{t('navigatorPage.printBtn')}</span>
                     </button>
                   </div>
 
@@ -445,11 +429,7 @@ export function GuidedNavigatorPage() {
                   </div>
 
                   <div className="mt-6 rounded-md border border-gold-200 bg-civic-amber-soft p-4 text-xs leading-relaxed text-civic-amber">
-                    <strong>Important Disclaimer:</strong> This navigator offers
-                    informational guidance only. It does <strong>not</strong> declare you
-                    legally eligible for free legal aid, does <strong>not</strong> promise
-                    any legal outcome, and does <strong>not</strong> replace a qualified
-                    advocate or competent Legal Services Authority.
+                    {t('navigatorPage.disclaimer')}
                   </div>
                 </div>
               )}
@@ -464,7 +444,7 @@ export function GuidedNavigatorPage() {
                     className="btn-secondary disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-                    <span>Previous</span>
+                    <span>{t('navigatorPage.prev')}</span>
                   </button>
                   <button
                     type="button"
@@ -472,7 +452,7 @@ export function GuidedNavigatorPage() {
                     className="inline-flex items-center gap-1 rounded px-3 py-2 text-xs font-semibold text-ink-600 hover:bg-ivory-200 hover:text-ink-900"
                   >
                     <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Start Over</span>
+                    <span>{t('navigatorPage.reset')}</span>
                   </button>
                 </div>
 
@@ -483,12 +463,12 @@ export function GuidedNavigatorPage() {
                     onClick={() => setStep((s) => Math.min(8, s + 1))}
                     className="btn-primary disabled:cursor-not-allowed disabled:opacity-50"
                   >
-                    <span>Next Step</span>
+                    <span>{t('navigatorPage.next')}</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </button>
                 ) : (
                   <Link to="/legal-aid" className="btn-gold">
-                    <span>Open Full Directory</span>
+                    <span>{t('navigatorPage.openDirectory')}</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 )}

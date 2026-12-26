@@ -11,7 +11,7 @@ import {
 } from '../../components/common/StatusUI';
 
 export function RightsCentrePage() {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? 'en';
   const [searchParams, setSearchParams] = useSearchParams();
   const query = searchParams.get('q') ?? '';
@@ -58,15 +58,13 @@ export function RightsCentrePage() {
       <section className="border-b border-ivory-300 bg-navy-900 text-white">
         <div className="civic-container py-10 sm:py-12">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gold-200">
-            NyayaSetu · Externalized Verified Knowledge Base
+            {t('rightsPage.eyebrow')}
           </p>
           <h1 className="mt-2 font-serif text-3xl font-bold tracking-tight sm:text-4xl">
-            Rights Awareness Centre
+            {t('rightsPage.title')}
           </h1>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ivory-200">
-            Simple-language explanations of core legal and constitutional rights in
-            India, loaded from structured source-linked records. Always confirm current
-            statutory amendments directly on India Code or the linked official portal.
+            {t('rightsPage.subtitle')}
           </p>
 
           {/* Search bar */}
@@ -81,7 +79,7 @@ export function RightsCentrePage() {
                 type="search"
                 value={query}
                 onChange={(e) => updateQuery(e.target.value)}
-                placeholder="Search by topic, Act, or keyword (e.g., RTI, salary, consumer, ಪಹಣಿ, घरेलू हिंसा)..."
+                placeholder={t('rightsPage.searchPlaceholder')}
                 className="w-full bg-transparent px-3 py-3 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none"
               />
               {query && (
@@ -101,35 +99,34 @@ export function RightsCentrePage() {
 
       {/* Main Content */}
       <section className="civic-container py-10 sm:py-12">
-        {loading && <LoadingPanel label="Loading verified legal rights…" />}
+        {loading && <LoadingPanel label={t('rightsPage.loading')} />}
         {error && <ErrorPanel message={error} />}
 
         {data && (
           <>
             <div className="mb-6 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-600">
               <span>
-                Showing <strong className="text-navy-900">{filteredRights.length}</strong> of{' '}
-                {data.rights.length} core legal topics
-                {query ? ` for “${query}”` : ''}
+                {t('rightsPage.showing', {
+                  count: filteredRights.length,
+                  total: data.rights.length,
+                })}
+                {query ? ` — “${query}”` : ''}
               </span>
-              <span>Content loaded externally from verified JSON seed layer</span>
+              <span>{t('rightsPage.externalNote')}</span>
             </div>
 
             {filteredRights.length === 0 ? (
               <div className="civic-card p-10 text-center">
                 <p className="text-base font-semibold text-navy-900">
-                  No matching legal rights found for “{query}”.
+                  {t('rightsPage.emptyTitle', { query })}
                 </p>
-                <p className="mt-1 text-sm text-ink-600">
-                  Try broader terms like RTI, wages, domestic violence, consumer, land,
-                  Constitution, or legal aid.
-                </p>
+                <p className="mt-1 text-sm text-ink-600">{t('rightsPage.emptyHint')}</p>
                 <button
                   type="button"
                   onClick={() => updateQuery('')}
                   className="btn-secondary mt-4"
                 >
-                  Clear filter
+                  {t('rightsPage.clearFilter')}
                 </button>
               </div>
             ) : (
@@ -171,7 +168,7 @@ export function RightsCentrePage() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1 text-ink-600 hover:text-navy-900 hover:underline"
                           >
-                            <span>Official Source</span>
+                            <span>{t('rightsPage.officialSource')}</span>
                             <ExternalLink className="h-3 w-3" aria-hidden="true" />
                           </a>
                         ) : (
@@ -182,7 +179,7 @@ export function RightsCentrePage() {
                           to={`/rights/${right.slug}`}
                           className="inline-flex items-center gap-1.5 font-semibold text-navy-900 hover:text-gold-700 hover:underline"
                         >
-                          <span>Read guide &amp; checklist</span>
+                          <span>{t('rightsPage.readGuide')}</span>
                           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                         </Link>
                       </div>
