@@ -5,6 +5,7 @@ import { RightsCentrePage } from './features/rights/RightsCentrePage';
 import { RightDetailPage } from './features/rights/RightDetailPage';
 import { LegalAidDirectoryPage } from './features/legal-aid/LegalAidDirectoryPage';
 import { GuidedNavigatorPage } from './features/navigator/GuidedNavigatorPage';
+import { AdminDashboardPage } from './features/admin/AdminDashboardPage';
 import { MilestoneStubPage } from './components/common/MilestoneStubPage';
 
 export function App() {
@@ -18,6 +19,7 @@ export function App() {
           <Route path="/rights/:slug" element={<RightDetailPage />} />
           <Route path="/legal-aid" element={<LegalAidDirectoryPage />} />
           <Route path="/navigator" element={<GuidedNavigatorPage />} />
+          <Route path="/admin" element={<AdminDashboardPage />} />
 
           <Route
             path="/assistant"

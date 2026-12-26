@@ -8,20 +8,32 @@ import type {
 
 /**
  * Externalized data loader.
- * Phase 2 loads from /data/*.json (synced from data/verified-seed/).
- * Phase 3 simply swaps BASE_PATH to the Express REST API (/api/v1/*)
- * without rewriting UI components.
+ * Uses the Express REST API (/api/v1/*) when VITE_API_BASE_URL is configured
+ * and reachable; falls back gracefully to static verified /data/*.json so the
+ * public portal stays online even during backend maintenance.
  */
-const BASE_PATH = '/data';
+const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? '';
+const STATIC_BASE = '/data';
 
-async function fetchJson<T>(fileName: string): Promise<T> {
-  const response = await fetch(`${BASE_PATH}/${fileName}`, {
+async function fetchStaticJson<T>(fileName: string): Promise<T> {
+  const response = await fetch(`${STATIC_BASE}/${fileName}`, {
     headers: { Accept: 'application/json' },
   });
   if (!response.ok) {
     throw new Error(`Unable to load verified dataset (${fileName}): HTTP ${response.status}`);
   }
   return (await response.json()) as T;
+}
+
+async function fetchApiList<T>(endpoint: string): Promise<T> {
+  const response = await fetch(`${API_BASE}/api/v1${endpoint}`, {
+    headers: { Accept: 'application/json' },
+  });
+  if (!response.ok) {
+    throw new Error(`API HTTP ${response.status}`);
+  }
+  const body = (await response.json()) as { data: T };
+  return body.data;
 }
 
 export interface LegalKnowledgeBundle {
@@ -36,12 +48,29 @@ let cachedBundle: LegalKnowledgeBundle | null = null;
 
 export async function loadLegalKnowledge(): Promise<LegalKnowledgeBundle> {
   if (cachedBundle) return cachedBundle;
+
+  if (API_BASE) {
+    try {
+      const [rights, sources, districts, offices, categories] = await Promise.all([
+        fetchApiList<LegalRight[]>('/rights'),
+        fetchApiList<LegalSource[]>('/sources'),
+        fetchApiList<District[]>('/districts'),
+        fetchApiList<LegalAidOffice[]>('/legal-aid'),
+        fetchApiList<ProblemCategory[]>('/navigator/categories'),
+      ]);
+      cachedBundle = { rights, sources, districts, offices, categories };
+      return cachedBundle;
+    } catch {
+      // Gracefully fall back to static verified JSON snapshot
+    }
+  }
+
   const [rights, sources, districts, offices, categories] = await Promise.all([
-    fetchJson<LegalRight[]>('legal-rights.json'),
-    fetchJson<LegalSource[]>('legal-sources.json'),
-    fetchJson<District[]>('districts.karnataka.json'),
-    fetchJson<LegalAidOffice[]>('legal-aid-offices.json'),
-    fetchJson<ProblemCategory[]>('problem-categories.json'),
+    fetchStaticJson<LegalRight[]>('legal-rights.json'),
+    fetchStaticJson<LegalSource[]>('legal-sources.json'),
+    fetchStaticJson<District[]>('districts.karnataka.json'),
+    fetchStaticJson<LegalAidOffice[]>('legal-aid-offices.json'),
+    fetchStaticJson<ProblemCategory[]>('problem-categories.json'),
   ]);
   cachedBundle = { rights, sources, districts, offices, categories };
   return cachedBundle;

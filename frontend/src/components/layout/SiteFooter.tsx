@@ -103,6 +103,9 @@ export function SiteFooter() {
               <Link to="/disclaimer" className="text-gold-200 hover:text-white hover:underline">
                 Legal Disclaimer
               </Link>
+              <Link to="/admin" className="text-gold-200 hover:text-white hover:underline">
+                Admin Console
+              </Link>
             </div>
           </div>
         </div>
