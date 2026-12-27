@@ -44,7 +44,7 @@ def validate_citations(
     Strip or flag any URL invented by the LLM that was NOT in the retrieved verified Qdrant chunks.
     Returns (cleaned_text, dropped_urls, has_warning).
     """
-    found_urls = URL_PATTERN.findall(generated_text)
+    found_urls = [u.rstrip(".,;:!?") for u in URL_PATTERN.findall(generated_text)]
     dropped: List[str] = []
     cleaned = generated_text
 
