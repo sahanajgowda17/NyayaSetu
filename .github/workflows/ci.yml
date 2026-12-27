@@ -54,6 +54,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pytest
-      - run: python -m pytest tests/test_firewall.py
+      - run: pip install pytest httpx pydantic fastapi
+      - run: python -m pytest tests/test_firewall.py tests/test_ai_pipeline.py
       - run: python -m evaluation.evaluate_rag_and_firewall
