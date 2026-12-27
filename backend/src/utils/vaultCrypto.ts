@@ -36,11 +36,11 @@ export function validateFileSignature(
 }
 
 /**
- * Strip path traversal characters and control bytes from display filenames.
+ * Strip path traversal characters, quotes, and control bytes from display filenames.
  */
 export function sanitizeDisplayFilename(name: string): string {
   const base = name.split(/[/\\]/).pop() ?? 'document';
-  const cleaned = base.replace(/[^a-zA-Z0-9._ -]/g, '_').trim();
+  const cleaned = base.replace(/[^a-zA-Z0-9._ -]/g, '_').replace(/\.{2,}/g, '.').trim();
   return cleaned.slice(0, 120) || 'document';
 }
 
@@ -58,11 +58,19 @@ export function generateShareToken(): { rawToken: string; tokenHash: string } {
 }
 
 /**
- * Derive a 32-byte master key (KEK) from environment configuration.
- * In production, replace with a managed KMS (AWS KMS / GCP Cloud KMS / Vault).
+ * Derive a 32-byte master key (KEK) from dedicated VAULT_MASTER_KEY.
+ * Strictly separated from JWT_SECRET (fails closed in production if missing).
+ * In production, prefer wrapping DEKs through a managed KMS (AWS KMS / Cloud KMS / Vault).
  */
 function deriveMasterKek(overrideSecret?: string): Buffer {
-  const material = overrideSecret ?? process.env.VAULT_MASTER_KEY ?? env.JWT_SECRET;
+  const material = overrideSecret ?? process.env.VAULT_MASTER_KEY ?? env.VAULT_MASTER_KEY;
+  if (!material || material.length < 16) {
+    if (env.NODE_ENV === 'production') {
+      throw new Error('VAULT_MASTER_KEY is not configured for production encryption.');
+    }
+    // Explicit dev/test fallback — never reuses JWT_SECRET.
+    return crypto.createHash('sha256').update('nyayasetu-dev-only-vault-kek-do-not-use-in-prod').digest();
+  }
   return crypto.createHash('sha256').update(`nyayasetu-kek:${material}`).digest();
 }
 
@@ -77,7 +85,7 @@ export interface EnvelopeEncryptedBlob {
 
 /**
  * AES-256-GCM envelope encryption: each document uses a unique random DEK,
- * which is itself encrypted by the master KEK.
+ * which is itself encrypted by the dedicated master KEK.
  */
 export function encryptEnvelope(
   plaintext: Buffer,
@@ -86,24 +94,29 @@ export function encryptEnvelope(
   const kek = deriveMasterKek(masterSecretOverride);
   const dek = crypto.randomBytes(32);
 
-  const contentIv = crypto.randomBytes(12);
-  const contentCipher = crypto.createCipheriv('aes-256-gcm', dek, contentIv);
-  const ciphertext = Buffer.concat([contentCipher.update(plaintext), contentCipher.final()]);
-  const contentTag = contentCipher.getAuthTag();
+  try {
+    const contentIv = crypto.randomBytes(12);
+    const contentCipher = crypto.createCipheriv('aes-256-gcm', dek, contentIv);
+    const ciphertext = Buffer.concat([contentCipher.update(plaintext), contentCipher.final()]);
+    const contentTag = contentCipher.getAuthTag();
 
-  const dekIv = crypto.randomBytes(12);
-  const dekCipher = crypto.createCipheriv('aes-256-gcm', kek, dekIv);
-  const wrappedDek = Buffer.concat([dekCipher.update(dek), dekCipher.final()]);
-  const dekTag = dekCipher.getAuthTag();
+    const dekIv = crypto.randomBytes(12);
+    const dekCipher = crypto.createCipheriv('aes-256-gcm', kek, dekIv);
+    const wrappedDek = Buffer.concat([dekCipher.update(dek), dekCipher.final()]);
+    const dekTag = dekCipher.getAuthTag();
 
-  return {
-    ciphertext,
-    contentIv: contentIv.toString('base64'),
-    contentTag: contentTag.toString('base64'),
-    wrappedDek: wrappedDek.toString('base64'),
-    dekIv: dekIv.toString('base64'),
-    dekTag: dekTag.toString('base64'),
-  };
+    return {
+      ciphertext,
+      contentIv: contentIv.toString('base64'),
+      contentTag: contentTag.toString('base64'),
+      wrappedDek: wrappedDek.toString('base64'),
+      dekIv: dekIv.toString('base64'),
+      dekTag: dekTag.toString('base64'),
+    };
+  } finally {
+    // Zero plaintext DEK bytes in memory as soon as encryption completes
+    dek.fill(0);
+  }
 }
 
 export function decryptEnvelope(
@@ -123,11 +136,15 @@ export function decryptEnvelope(
     dekDecipher.final(),
   ]);
 
-  const contentDecipher = crypto.createDecipheriv(
-    'aes-256-gcm',
-    dek,
-    Buffer.from(blob.contentIv, 'base64')
-  );
-  contentDecipher.setAuthTag(Buffer.from(blob.contentTag, 'base64'));
-  return Buffer.concat([contentDecipher.update(blob.ciphertext), contentDecipher.final()]);
+  try {
+    const contentDecipher = crypto.createDecipheriv(
+      'aes-256-gcm',
+      dek,
+      Buffer.from(blob.contentIv, 'base64')
+    );
+    contentDecipher.setAuthTag(Buffer.from(blob.contentTag, 'base64'));
+    return Buffer.concat([contentDecipher.update(blob.ciphertext), contentDecipher.final()]);
+  } finally {
+    dek.fill(0);
+  }
 }
