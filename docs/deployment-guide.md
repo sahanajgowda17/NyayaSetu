@@ -1,21 +1,24 @@
-# NyayaSetu — Free / Low-Cost Deployment Guide (Phase 7)
+# NyayaSetu — Production Deployment & Operations Guide
 
-## Recommended Stack (Student & Community-Impact Budget)
+## 1. Current Live Static Deployment
+- **Live URL:** https://sahanajgowda17.github.io/NyayaSetu/
+- **Hosting:** GitHub Pages via `.github/workflows/pages.yml` (`VITE_BASE_PATH=/NyayaSetu/`)
+- **Safety behavior:** Without `VITE_API_BASE_URL` or `VITE_AI_API_BASE_URL`, `/vault`, `/admin`, and `/assistant` cleanly display **Static Deployment Mode** and never attempt to contact a visitor's `localhost`.
 
-| Component | Recommended Free Tier | Folder / Root Directory |
-| --- | --- | --- |
-| **Frontend SPA** | Vercel or Cloudflare Pages | `frontend/` (`npm run build` → `dist/`) |
-| **Main Backend API** | Render Web Service (free tier) | `backend/` (`npm run build` → `npm start`) |
-| **Database** | MongoDB Atlas M0 (free 512 MB) | Cloud connection string in `MONGODB_URI` |
-| **Vector DB** | Qdrant Cloud Free Tier (1 GB) | `QDRANT_URL` + `QDRANT_API_KEY` |
-| **AI Service (FastAPI)** | Render / Railway / Hugging Face Spaces | `ai-service/` (`uvicorn app.main:app`) |
-| **Private Vault Storage** | Cloudflare R2 (10 GB free) / MinIO locally | Private bucket only (public access OFF) |
+## 2. Full-Stack Production Architecture (Free / Low-Cost Tiers)
 
-## Pre-Deployment Checklist
+| Service | Host | Root Dir | Required Secrets |
+| --- | --- | --- | --- |
+| **Frontend SPA** | GitHub Pages or Vercel | `frontend/` | Optional `VITE_API_BASE_URL`, `VITE_AI_API_BASE_URL` |
+| **Main Backend API** | Render (`render.yaml`) | `backend/` | `MONGODB_URI`, `JWT_SECRET`, `VAULT_MASTER_KEY`, `CORS_ORIGIN`, `S3_*`, `CLAMAV_HOST` |
+| **AI Service (RAG)** | Render (`render.yaml`) | `ai-service/` | `CORS_ORIGINS`, `QDRANT_URL`, `QDRANT_API_KEY`, `LLM_API_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL_NAME` |
+| **Database** | MongoDB Atlas M0 | Cloud | Enable TLS & least-privilege DB user |
+| **Vector DB** | Qdrant Cloud Free | Cloud | Collection: `nyayasetu_verified_legal_chunks` |
+| **Vault Storage** | Cloudflare R2 / AWS S3 | Private bucket | **Block all public access!** |
+| **Malware Scanner** | ClamAV container | Internal VPC/Docker | Port `3310` (never exposed publicly) |
 
-1. **Generate strong secrets** (`JWT_SECRET`, `VAULT_MASTER_KEY`) — never reuse dev defaults.
-2. **Restrict `CORS_ORIGIN`** to your exact production HTTPS frontend domain (no `*`).
-3. **Seed MongoDB Atlas** once via `npm run seed` inside `backend/` with `BOOTSTRAP_ADMIN_EMAIL` / `BOOTSTRAP_ADMIN_PASSWORD` set, then clear those bootstrap variables from your host.
-4. **Ingest verified Qdrant chunks** via `python app/ingestion/ingest_verified_seed.py`.
-5. **Run all CI checks** (`npm test`, `npm run typecheck`, `npm run build`, `pytest`, `npm audit --omit=dev`).
-6. **Verify HTTPS / TLS**, security headers (`Helmet`), and that `Needs Verification` legal aid records are manually confirmed before removing their badge.
+## 3. Data Retention & Backup Recommendations
+- `guided_help_sessions`, `user_sessions`, and `password_reset_tokens` auto-expire via MongoDB **TTL indexes**.
+- Enable **MongoDB Atlas automated snapshots** and **S3/R2 bucket versioning** with lifecycle purge for shredded/deleted vault objects.
+- Keep `audit_logs` and `security_events` append-only with restricted read access (`security_admin`).
+- **Pre-launch security checklist:** Rotate distinct `JWT_SECRET` and `VAULT_MASTER_KEY`, enroll **TOTP MFA** on every admin account immediately after `npm run seed`, set `CLAMAV_REQUIRED=true`, restrict `CORS_ORIGIN` strictly to your HTTPS domain, and run an **OWASP ZAP** staging scan.

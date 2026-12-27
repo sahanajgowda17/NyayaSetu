@@ -18,6 +18,7 @@ import { authRateLimiter, validateBody } from '../middleware/security.js';
 import { PasswordResetTokenModel, UserSessionModel } from '../models/auth.js';
 import { AuditLogModel, SecurityEventModel, UserModel } from '../models/index.js';
 import { hashIpForAudit, hashPassword, verifyPassword } from '../utils/security.js';
+import { sendPasswordResetEmail } from '../services/emailService.js';
 import { buildOtpAuthUri, generateTotpSecret, verifyTotpCode } from '../utils/totp.js';
 import {
   decryptEnvelope,
@@ -665,8 +666,8 @@ authRouter.post(
           outcome: 'success',
           ip_hash: hashIpForAudit(req.ip),
         });
-        // NOTE: Never return raw reset tokens in API responses in production.
-        // Deliver via configured SMTP/email provider.
+        // Deliver via configured HTTPS email provider (never return raw token in HTTP response)
+        await sendPasswordResetEmail(user.email, rawToken).catch(() => undefined);
       }
       res.json({
         message:
