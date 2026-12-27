@@ -16,7 +16,8 @@ const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.repl
 const STATIC_BASE = `${import.meta.env.BASE_URL}data`;
 
 async function fetchStaticJson<T>(fileName: string): Promise<T> {
-  const response = await fetch(`${STATIC_BASE}/${fileName}`, {
+  const version = typeof __BUILD_STAMP__ !== 'undefined' ? __BUILD_STAMP__ : 'dev';
+  const response = await fetch(`${STATIC_BASE}/${fileName}?v=${version}`, {
     headers: { Accept: 'application/json' },
   });
   if (!response.ok) {
