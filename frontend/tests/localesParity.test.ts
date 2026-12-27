@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
-const localesDir = resolve(__dirname, '..', 'public', 'locales');
+const localesDir = resolve(__dirname, '..', 'src', 'locales');
 
 function loadLocale(lang: string): Record<string, unknown> {
   return JSON.parse(readFileSync(resolve(localesDir, lang, 'common.json'), 'utf8')) as Record<

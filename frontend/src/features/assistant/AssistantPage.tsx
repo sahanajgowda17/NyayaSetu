@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import {
   Send,
   ShieldCheck,
@@ -6,6 +6,10 @@ import {
   ExternalLink,
   Bot,
   Lock,
+  Mic,
+  MicOff,
+  Volume2,
+  Square,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
@@ -31,6 +35,25 @@ interface AskResponse {
   disclaimer: string;
 }
 
+interface MinimalSpeechRecognition {
+  lang: string;
+  interimResults: boolean;
+  maxAlternatives: number;
+  start: () => void;
+  stop: () => void;
+  onresult: ((event: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
+  onerror: (() => void) | null;
+  onend: (() => void) | null;
+}
+
+type SpeechRecognitionCtor = new () => MinimalSpeechRecognition;
+
+const VOICE_LANG_MAP: Record<'en' | 'kn' | 'hi', string> = {
+  en: 'en-IN',
+  kn: 'kn-IN',
+  hi: 'hi-IN',
+};
+
 const AI_API_BASE =
   (import.meta.env.VITE_AI_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ??
   'http://127.0.0.1:8000';
@@ -46,6 +69,81 @@ export function AssistantPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [response, setResponse] = useState<AskResponse | null>(null);
+
+  const [listening, setListening] = useState(false);
+  const [voiceError, setVoiceError] = useState<string | null>(null);
+  const [speaking, setSpeaking] = useState(false);
+  const recognitionRef = useRef<MinimalSpeechRecognition | null>(null);
+
+  useEffect(() => {
+    return () => {
+      recognitionRef.current?.stop();
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    };
+  }, []);
+
+  function getSpeechCtor(): SpeechRecognitionCtor | null {
+    const win = window as unknown as {
+      SpeechRecognition?: SpeechRecognitionCtor;
+      webkitSpeechRecognition?: SpeechRecognitionCtor;
+    };
+    return win.SpeechRecognition ?? win.webkitSpeechRecognition ?? null;
+  }
+
+  function handleToggleVoiceInput() {
+    setVoiceError(null);
+    if (listening) {
+      recognitionRef.current?.stop();
+      setListening(false);
+      return;
+    }
+
+    const Ctor = getSpeechCtor();
+    if (!Ctor) {
+      setVoiceError(t('assistantPage.voice.unsupported'));
+      return;
+    }
+
+    const recognition = new Ctor();
+    recognition.lang = VOICE_LANG_MAP[lang];
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.onresult = (event) => {
+      const transcript = event.results?.[0]?.[0]?.transcript ?? '';
+      if (transcript.trim()) {
+        setQuestion((prev) => (prev.trim() ? `${prev.trim()} ${transcript.trim()}` : transcript.trim()));
+      }
+    };
+    recognition.onerror = () => {
+      setVoiceError(t('assistantPage.voice.micError'));
+      setListening(false);
+    };
+    recognition.onend = () => {
+      setListening(false);
+    };
+
+    recognitionRef.current = recognition;
+    setListening(true);
+    recognition.start();
+  }
+
+  function handleToggleSpeak(text: string) {
+    if (!('speechSynthesis' in window)) return;
+    if (speaking) {
+      window.speechSynthesis.cancel();
+      setSpeaking(false);
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = VOICE_LANG_MAP[lang];
+    utterance.rate = 0.95;
+    utterance.onend = () => setSpeaking(false);
+    utterance.onerror = () => setSpeaking(false);
+    setSpeaking(true);
+    window.speechSynthesis.speak(utterance);
+  }
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -74,7 +172,7 @@ export function AssistantPage() {
       setResponse(data);
     } catch {
       setError(
-        `AI Legal Assistant service is not reachable at ${AI_API_BASE}. Start Qdrant (docker compose up -d qdrant) and FastAPI (uvicorn app.main:app --port 8000) after installing Python 3.12. In the meantime, browse verified guides directly in the Rights Awareness Centre.`
+        `AI Legal Assistant service is not reachable at ${AI_API_BASE}. Start Qdrant (docker compose up -d qdrant) and FastAPI (uvicorn app.main:app --port 8000) after installing Python 3.12.`
       );
     } finally {
       setLoading(false);
@@ -110,12 +208,56 @@ export function AssistantPage() {
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <label
-                    htmlFor="ai-question"
-                    className="block text-xs font-bold uppercase tracking-wider text-ink-600"
-                  >
-                    {t('assistantPage.questionLabel')} ({lang.toUpperCase()})
-                  </label>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <label
+                      htmlFor="ai-question"
+                      className="block text-xs font-bold uppercase tracking-wider text-ink-600"
+                    >
+                      {t('assistantPage.questionLabel')} ({VOICE_LANG_MAP[lang]})
+                    </label>
+                    <button
+                      type="button"
+                      onClick={handleToggleVoiceInput}
+                      aria-pressed={listening}
+                      className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-xs font-semibold transition-colors ${
+                        listening
+                          ? 'border-civic-red bg-civic-red-soft text-civic-red'
+                          : 'border-navy-900/25 bg-navy-50 text-navy-900 hover:bg-navy-100'
+                      }`}
+                    >
+                      {listening ? (
+                        <>
+                          <MicOff className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>{t('assistantPage.voice.stopListening')}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Mic className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>{t('assistantPage.voice.speakBtn')}</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+
+                  {listening && (
+                    <p
+                      role="status"
+                      aria-live="polite"
+                      className="mt-2 rounded bg-civic-green-soft px-3 py-1.5 text-xs font-medium text-civic-green-text"
+                    >
+                      {t('assistantPage.voice.listening')}
+                    </p>
+                  )}
+
+                  {voiceError && (
+                    <p
+                      role="alert"
+                      className="mt-2 rounded bg-civic-amber-soft px-3 py-1.5 text-xs text-civic-amber"
+                    >
+                      {voiceError}
+                    </p>
+                  )}
+
                   <textarea
                     id="ai-question"
                     rows={4}
@@ -146,9 +288,7 @@ export function AssistantPage() {
                 >
                   <Send className="h-4 w-4" aria-hidden="true" />
                   <span>
-                    {loading
-                      ? t('assistantPage.submitting')
-                      : t('assistantPage.submit')}
+                    {loading ? t('assistantPage.submitting') : t('assistantPage.submit')}
                   </span>
                 </button>
               </form>
@@ -182,9 +322,30 @@ export function AssistantPage() {
                     <Bot className="h-4 w-4 text-gold-700" aria-hidden="true" />
                     <span>Topic: {response.predicted_topic}</span>
                   </div>
-                  <span className="rounded-sm bg-navy-100 px-2 py-0.5 text-[11px] font-semibold uppercase text-navy-900">
-                    Confidence: {response.confidence_level}
-                  </span>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        handleToggleSpeak(`${response.explanation}. ${response.disclaimer}`)
+                      }
+                      className="inline-flex items-center gap-1 rounded border border-ivory-300 bg-ivory-50 px-2.5 py-1 text-xs font-semibold text-navy-900 hover:bg-ivory-200"
+                    >
+                      {speaking ? (
+                        <>
+                          <Square className="h-3 w-3" aria-hidden="true" />
+                          <span>{t('assistantPage.voice.stopSpeaking')}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>{t('assistantPage.voice.readAloud')}</span>
+                        </>
+                      )}
+                    </button>
+                    <span className="rounded-sm bg-navy-100 px-2 py-0.5 text-[11px] font-semibold uppercase text-navy-900">
+                      Confidence: {response.confidence_level}
+                    </span>
+                  </div>
                 </div>
 
                 {response.redacted_pii_types.length > 0 && (
@@ -253,14 +414,15 @@ export function AssistantPage() {
             )}
           </div>
 
-          {/* Right Sidebar: How Privacy & RAG Work */}
+          {/* Right Sidebar */}
           <aside className="space-y-4">
             <div className="civic-card p-5">
               <h2 className="font-serif text-base font-bold text-navy-900">
                 {t('assistantPage.safeguardsTitle')}
               </h2>
               <ol className="mt-3 list-decimal space-y-2 pl-4 text-xs leading-relaxed text-ink-700">
-                <li>Explicit consent gate before sending query.</li>
+                <li>Voice input runs directly in your browser (`{VOICE_LANG_MAP[lang]}`).</li>
+                <li>Explicit consent gate before sending text query.</li>
                 <li>AI Privacy Firewall redacts Aadhaar/PAN/phone/email.</li>
                 <li>Prompt-injection &amp; vault-access attempts are blocked.</li>
                 <li>Qdrant retrieves only verified public legal chunks.</li>

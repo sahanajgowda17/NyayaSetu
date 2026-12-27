@@ -68,7 +68,31 @@
     "authority": "e-Committee, Supreme Court of India",
     "title": "eCourts India Services Portal",
     "url": "https://ecourts.gov.in/",
-    "last_verified_at": "2026-12-26",
+    "last_verified_at": "2026-12-27",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-dcourts-blr",
+    "authority": "District Courts, Bengaluru (eCourts / S3WaaS)",
+    "title": "Bengaluru Urban & Rural District Court Services",
+    "url": "https://bengaluru.dcourts.gov.in/",
+    "last_verified_at": "2026-12-27",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-cyber",
+    "authority": "Ministry of Home Affairs (GoI)",
+    "title": "National Cyber Crime Reporting Portal (Helpline 1930)",
+    "url": "https://cybercrime.gov.in/",
+    "last_verified_at": "2026-12-27",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-senior",
+    "authority": "Ministry of Social Justice & Empowerment (GoI)",
+    "title": "Elder Line / Senior Citizens Welfare Portal (Helpline 14567)",
+    "url": "https://socialjustice.gov.in/",
+    "last_verified_at": "2026-12-27",
     "verification_status": "verified_portal_root"
   }
 ]

@@ -30,8 +30,8 @@ describe('Verified legal seed data integrity', () => {
     }
   });
 
-  it('contains all 7 required core rights with EN/KN/HI content and valid sources', () => {
-    expect(rights).toHaveLength(7);
+  it('contains at least 12 core rights with EN/KN/HI content and valid sources', () => {
+    expect(rights.length).toBeGreaterThanOrEqual(12);
     for (const right of rights) {
       expect(right.title.en.length).toBeGreaterThan(2);
       expect(right.title.kn.length).toBeGreaterThan(2);

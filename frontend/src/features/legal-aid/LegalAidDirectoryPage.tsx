@@ -1,5 +1,13 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, MapPin, PhoneCall, ShieldAlert, Search } from 'lucide-react';
+import {
+  ExternalLink,
+  MapPin,
+  PhoneCall,
+  ShieldCheck,
+  Search,
+  Navigation,
+  Mail,
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useLegalKnowledge } from '../../hooks/useLegalKnowledge';
 import { pickLang } from '../../types/legal';
@@ -8,8 +16,21 @@ import {
   LoadingPanel,
   ErrorPanel,
 } from '../../components/common/StatusUI';
+import { LegalAidMap } from './LegalAidMap';
 
 const INSTITUTION_TYPES = ['ALL', 'NALSA', 'KSLSA', 'DLSA', 'TLSC', 'LOK_ADALAT'] as const;
+
+function haversineKm(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const R = 6371;
+  const dLat = ((lat2 - lat1) * Math.PI) / 180;
+  const dLon = ((lon2 - lon1) * Math.PI) / 180;
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos((lat1 * Math.PI) / 180) *
+      Math.cos((lat2 * Math.PI) / 180) *
+      Math.sin(dLon / 2) ** 2;
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
 
 export function LegalAidDirectoryPage() {
   const { t, i18n } = useTranslation();
@@ -19,6 +40,10 @@ export function LegalAidDirectoryPage() {
   const [selectedDistrict, setSelectedDistrict] = useState<string>('ALL');
   const [selectedType, setSelectedType] = useState<string>('ALL');
   const [searchText, setSearchText] = useState<string>('');
+  const [focusedOfficeId, setFocusedOfficeId] = useState<string | null>(null);
+  const [userCoords, setUserCoords] = useState<{ lat: number; lng: number } | null>(null);
+  const [locating, setLocating] = useState(false);
+  const [locError, setLocError] = useState<string | null>(null);
 
   const sourceMap = useMemo(() => {
     const map = new Map<string, { authority: string; url: string }>();
@@ -29,7 +54,7 @@ export function LegalAidDirectoryPage() {
   const filteredOffices = useMemo(() => {
     if (!data) return [];
     const term = searchText.trim().toLowerCase();
-    return data.offices.filter((office) => {
+    const list = data.offices.filter((office) => {
       const matchesDistrict =
         selectedDistrict === 'ALL' ||
         office.district_code === 'ALL' ||
@@ -43,6 +68,7 @@ export function LegalAidDirectoryPage() {
           office.name.kn,
           office.name.hi,
           office.coverage_note.en,
+          office.address ?? '',
           office.institution_type,
         ]
           .join(' ')
@@ -50,7 +76,41 @@ export function LegalAidDirectoryPage() {
           .includes(term);
       return matchesDistrict && matchesType && matchesSearch;
     });
-  }, [data, selectedDistrict, selectedType, searchText]);
+
+    if (!userCoords) return list;
+    return [...list].sort((a, b) => {
+      const distA =
+        a.lat !== null && a.lng !== null
+          ? haversineKm(userCoords.lat, userCoords.lng, a.lat, a.lng)
+          : Number.POSITIVE_INFINITY;
+      const distB =
+        b.lat !== null && b.lng !== null
+          ? haversineKm(userCoords.lat, userCoords.lng, b.lat, b.lng)
+          : Number.POSITIVE_INFINITY;
+      return distA - distB;
+    });
+  }, [data, selectedDistrict, selectedType, searchText, userCoords]);
+
+  function handleLocateUser() {
+    if (!('geolocation' in navigator)) {
+      setLocError(t('legalAidPage.locationDenied'));
+      return;
+    }
+    setLocating(true);
+    setLocError(null);
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setUserCoords({ lat: pos.coords.latitude, lng: pos.coords.longitude });
+        setFocusedOfficeId(null);
+        setLocating(false);
+      },
+      () => {
+        setLocError(t('legalAidPage.locationDenied'));
+        setLocating(false);
+      },
+      { enableHighAccuracy: false, timeout: 8000 }
+    );
+  }
 
   return (
     <div>
@@ -70,12 +130,57 @@ export function LegalAidDirectoryPage() {
       </section>
 
       <section className="civic-container py-10 sm:py-12">
-        {/* Strict Zero-Fabrication Notice */}
-        <div className="mb-8 flex items-start gap-3 rounded-md border border-gold-200 bg-civic-amber-soft p-4 text-xs leading-relaxed text-civic-amber sm:text-sm">
-          <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+        {/* Verification Standard Notice */}
+        <div className="mb-6 flex items-start gap-3 rounded-md border border-civic-green/25 bg-civic-green-soft p-4 text-xs leading-relaxed text-civic-green-text sm:text-sm">
+          <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
           <p>
             <strong>{t('legalAidPage.policyPrefix')}</strong> {t('legalAidPage.policyBody')}
           </p>
+        </div>
+
+        {/* Interactive OpenStreetMap Section */}
+        <div className="civic-card mb-8 border-t-4 border-t-gold-600 p-5">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="font-serif text-lg font-bold text-navy-900">
+                {t('legalAidPage.mapTitle')}
+              </h2>
+              <p className="text-xs text-ink-600">{t('legalAidPage.mapSubtitle')}</p>
+            </div>
+
+            <div className="flex flex-col items-end gap-1">
+              <button
+                type="button"
+                onClick={handleLocateUser}
+                disabled={locating}
+                className="btn-primary px-4 py-2 text-xs disabled:opacity-60"
+              >
+                <Navigation className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>
+                  {locating ? t('legalAidPage.locating') : t('legalAidPage.useMyLocation')}
+                </span>
+              </button>
+              <span className="text-[11px] text-ink-500">
+                {t('legalAidPage.locationPrivacyNote')}
+              </span>
+            </div>
+          </div>
+
+          {locError && (
+            <p role="alert" className="mb-3 rounded bg-civic-amber-soft px-3 py-2 text-xs text-civic-amber">
+              {locError}
+            </p>
+          )}
+
+          {data && (
+            <LegalAidMap
+              offices={filteredOffices}
+              lang={lang}
+              focusedOfficeId={focusedOfficeId}
+              userCoords={userCoords}
+              onSelectOffice={setFocusedOfficeId}
+            />
+          )}
         </div>
 
         {/* Filter Controls */}
@@ -107,7 +212,10 @@ export function LegalAidDirectoryPage() {
             <select
               id="district-filter"
               value={selectedDistrict}
-              onChange={(e) => setSelectedDistrict(e.target.value)}
+              onChange={(e) => {
+                setSelectedDistrict(e.target.value);
+                setFocusedOfficeId(null);
+              }}
               className="mt-1.5 w-full rounded-md border border-ivory-300 bg-white px-3 py-2 text-sm text-ink-900"
             >
               <option value="ALL">{t('legalAidPage.districtAll')}</option>
@@ -129,7 +237,10 @@ export function LegalAidDirectoryPage() {
             <select
               id="type-filter"
               value={selectedType}
-              onChange={(e) => setSelectedType(e.target.value)}
+              onChange={(e) => {
+                setSelectedType(e.target.value);
+                setFocusedOfficeId(null);
+              }}
               className="mt-1.5 w-full rounded-md border border-ivory-300 bg-white px-3 py-2 text-sm text-ink-900"
             >
               {INSTITUTION_TYPES.map((type) => (
@@ -164,7 +275,7 @@ export function LegalAidDirectoryPage() {
           </div>
         </div>
 
-        {loading && <LoadingPanel label="Loading legal aid directory…" />}
+        {loading && <LoadingPanel label={t('rightsPage.loading')} />}
         {error && <ErrorPanel message={error} />}
 
         {data && (
@@ -176,16 +287,31 @@ export function LegalAidDirectoryPage() {
             ) : (
               filteredOffices.map((office) => {
                 const src = sourceMap.get(office.source_id);
+                const distance =
+                  userCoords && office.lat !== null && office.lng !== null
+                    ? haversineKm(userCoords.lat, userCoords.lng, office.lat, office.lng).toFixed(1)
+                    : null;
+                const isFocused = focusedOfficeId === office.id;
+
                 return (
                   <article
                     key={office.id}
-                    className="civic-card flex flex-col justify-between border-t-2 border-t-navy-900 p-6"
+                    className={`civic-card flex flex-col justify-between border-t-2 p-6 transition-shadow ${
+                      isFocused ? 'border-t-gold-600 ring-1 ring-gold-500' : 'border-t-navy-900'
+                    }`}
                   >
                     <div>
                       <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="rounded-sm bg-navy-100 px-2 py-0.5 text-[11px] font-bold tracking-wider text-navy-900">
-                          {office.institution_type.replace('_', ' ')}
-                        </span>
+                        <div className="flex items-center gap-2">
+                          <span className="rounded-sm bg-navy-100 px-2 py-0.5 text-[11px] font-bold tracking-wider text-navy-900">
+                            {office.institution_type.replace('_', ' ')}
+                          </span>
+                          {distance && (
+                            <span className="rounded-sm bg-gold-100 px-2 py-0.5 text-[11px] font-semibold text-gold-700">
+                              {t('legalAidPage.distanceKm', { km: distance })}
+                            </span>
+                          )}
+                        </div>
                         <VerificationBadge
                           status={office.verification_status}
                           lastVerified={office.last_verified_at}
@@ -200,8 +326,8 @@ export function LegalAidDirectoryPage() {
                       </p>
 
                       <dl className="mt-4 space-y-2 rounded-md border border-ivory-200 bg-ivory-50 p-3.5 text-xs">
-                        <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">
+                        <div className="flex items-start justify-between gap-3">
+                          <dt className="shrink-0 font-semibold text-ink-600">
                             {t('legalAidPage.helplineRef')}
                           </dt>
                           <dd className="inline-flex items-center gap-1 font-bold text-navy-900">
@@ -211,33 +337,31 @@ export function LegalAidDirectoryPage() {
                             </a>
                           </dd>
                         </div>
-                        <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">
+
+                        <div className="flex items-start justify-between gap-3">
+                          <dt className="shrink-0 font-semibold text-ink-600">
                             {t('legalAidPage.address')}
                           </dt>
-                          <dd className="text-right text-ink-600">
+                          <dd className="text-right text-ink-700">
                             {office.address ?? t('legalAidPage.needsVerifyPortal')}
                           </dd>
                         </div>
-                        <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">
+
+                        <div className="flex items-start justify-between gap-3">
+                          <dt className="shrink-0 font-semibold text-ink-600">
                             {t('legalAidPage.phoneEmail')}
                           </dt>
-                          <dd className="text-right text-ink-600">
-                            {office.phone ?? t('badges.needsVerification')}
-                          </dd>
-                        </div>
-                        <div className="flex items-start justify-between gap-2">
-                          <dt className="font-semibold text-ink-600">
-                            {t('legalAidPage.mapPin')}
-                          </dt>
-                          <dd className="inline-flex items-center gap-1 text-right text-ink-600">
-                            <MapPin className="h-3 w-3" aria-hidden="true" />
-                            <span>
-                              {office.lat !== null && office.lng !== null
-                                ? `${office.lat}, ${office.lng}`
-                                : t('legalAidPage.pendingCoord')}
-                            </span>
+                          <dd className="space-y-0.5 text-right text-ink-700">
+                            <div>{office.phone ?? t('badges.needsVerification')}</div>
+                            {office.email && (
+                              <a
+                                href={`mailto:${office.email}`}
+                                className="inline-flex items-center gap-1 text-navy-800 hover:underline"
+                              >
+                                <Mail className="h-3 w-3" aria-hidden="true" />
+                                <span>{office.email}</span>
+                              </a>
+                            )}
                           </dd>
                         </div>
                       </dl>
@@ -247,21 +371,46 @@ export function LegalAidDirectoryPage() {
                       </p>
                     </div>
 
-                    {src && (
-                      <div className="mt-5 border-t border-ivory-200 pt-3">
+                    <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-ivory-200 pt-3">
+                      {src && (
                         <a
                           href={src.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-navy-900 hover:text-gold-700 hover:underline"
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-navy-900 hover:text-gold-700 hover:underline"
                         >
                           <span>
                             {t('legalAidPage.verifyAt')} {src.authority}
                           </span>
-                          <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                          <ExternalLink className="h-3 w-3" aria-hidden="true" />
                         </a>
-                      </div>
-                    )}
+                      )}
+
+                      {office.lat !== null && office.lng !== null && (
+                        <div className="flex items-center gap-3 text-xs">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setFocusedOfficeId(office.id);
+                              window.scrollTo({ top: 180, behavior: 'smooth' });
+                            }}
+                            className="inline-flex items-center gap-1 font-semibold text-navy-900 hover:text-gold-700 hover:underline"
+                          >
+                            <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                            <span>{t('legalAidPage.viewOnMap')}</span>
+                          </button>
+                          <a
+                            href={`https://www.google.com/maps/dir/?api=1&destination=${office.lat},${office.lng}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 font-semibold text-gold-700 hover:underline"
+                          >
+                            <Navigation className="h-3 w-3" aria-hidden="true" />
+                            <span>{t('legalAidPage.directions')}</span>
+                          </a>
+                        </div>
+                      )}
+                    </div>
                   </article>
                 );
               })

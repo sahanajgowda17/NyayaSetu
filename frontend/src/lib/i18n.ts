@@ -1,6 +1,8 @@
 import i18n from 'i18next';
-import HttpBackend from 'i18next-http-backend';
 import { initReactI18next } from 'react-i18next';
+import enCommon from '../locales/en/common.json';
+import knCommon from '../locales/kn/common.json';
+import hiCommon from '../locales/hi/common.json';
 
 export const SUPPORTED_LANGUAGES = [
   { code: 'en', label: 'English', nativeLabel: 'English' },
@@ -37,25 +39,27 @@ export function setPortalLanguage(lang: SupportedLang): void {
 const initialLang = getInitialLanguage();
 document.documentElement.lang = initialLang;
 
-void i18n
-  .use(HttpBackend)
-  .use(initReactI18next)
-  .init({
-    lng: initialLang,
-    fallbackLng: 'en',
-    supportedLngs: ['en', 'kn', 'hi'],
-    ns: ['common'],
-    defaultNS: 'common',
-    backend: {
-      loadPath: `${import.meta.env.BASE_URL}locales/{{lng}}/{{ns}}.json?v=${typeof __BUILD_STAMP__ !== 'undefined' ? __BUILD_STAMP__ : 'dev'}`,
-    },
-    interpolation: {
-      // React already escapes output; keep false to avoid double-escaping
-      escapeValue: false,
-    },
-    react: {
-      useSuspense: false,
-    },
-  });
+/**
+ * Bundled synchronously into the Vite app so raw translation keys (like
+ * "rightsPage.title") can NEVER flash or get stuck from stale HTTP caches.
+ */
+void i18n.use(initReactI18next).init({
+  lng: initialLang,
+  fallbackLng: 'en',
+  supportedLngs: ['en', 'kn', 'hi'],
+  ns: ['common'],
+  defaultNS: 'common',
+  resources: {
+    en: { common: enCommon },
+    kn: { common: knCommon },
+    hi: { common: hiCommon },
+  },
+  interpolation: {
+    escapeValue: false,
+  },
+  react: {
+    useSuspense: false,
+  },
+});
 
 export default i18n;

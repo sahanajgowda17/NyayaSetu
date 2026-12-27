@@ -6,7 +6,10 @@
       "kn": "ಸಂಬಳ / ವೇತನ ಬಾಕಿ ಅಥವಾ ಕಾರ್ಮಿಕ ಸಮಸ್ಯೆ",
       "hi": "वेतन / मजदूरी बकाया या श्रम समस्या"
     },
-    "right_slugs": ["labour", "free-legal-aid"],
+    "right_slugs": [
+      "labour",
+      "free-legal-aid"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -34,7 +37,9 @@
       "kn": "ಸರ್ಕಾರಿ ದಾಖಲೆ ಅಥವಾ ಮಾಹಿತಿ ಬೇಕಿದೆ (RTI)",
       "hi": "सरकारी रिकॉर्ड या जानकारी चाहिए (RTI)"
     },
-    "right_slugs": ["rti"],
+    "right_slugs": [
+      "rti"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -62,7 +67,10 @@
       "kn": "ಗೃಹ ಹಿಂಸೆ / ಸುರಕ್ಷತೆಯ ಕಾಳಜಿ",
       "hi": "घरेलू हिंसा / सुरक्षा चिंता"
     },
-    "right_slugs": ["domestic-violence", "free-legal-aid"],
+    "right_slugs": [
+      "domestic-violence",
+      "free-legal-aid"
+    ],
     "urgent_safety_flag": true,
     "questions": [
       {
@@ -90,7 +98,9 @@
       "kn": "ದೋಷಯುಕ್ತ ವಸ್ತು / ಮರುಪಾವತಿ / ಗ್ರಾಹಕ ವಿವಾದ",
       "hi": "खराब उत्पाद / रिफंड / उपभोक्ता विवाद"
     },
-    "right_slugs": ["consumer"],
+    "right_slugs": [
+      "consumer"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -118,7 +128,10 @@
       "kn": "ಆಸ್ತಿ, ಭೂ ದಾಖಲೆ ಅಥವಾ ಉತ್ತರಾಧಿಕಾರ ಪ್ರಶ್ನೆ",
       "hi": "संपत्ति, भूमि रिकॉर्ड या उत्तराधिकार प्रश्न"
     },
-    "right_slugs": ["property-land", "free-legal-aid"],
+    "right_slugs": [
+      "property-land",
+      "free-legal-aid"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -146,7 +159,10 @@
       "kn": "ಸಮಾನತೆ, ಸ್ವಾತಂತ್ರ್ಯ ಅಥವಾ ಸಾಂವಿಧಾನಿಕ ಹಕ್ಕು",
       "hi": "समानता, स्वतंत्रता या संवैधानिक अधिकार"
     },
-    "right_slugs": ["fundamental-rights", "free-legal-aid"],
+    "right_slugs": [
+      "fundamental-rights",
+      "free-legal-aid"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -174,7 +190,9 @@
       "kn": "ಉಚಿತ ಕಾನೂನು ನೆರವು / ಲೋಕ್ ಅದಾಲತ್ ಮಾಹಿತಿ",
       "hi": "निःशुल्क विधिक सहायता / लोक अदालत जानकारी"
     },
-    "right_slugs": ["free-legal-aid"],
+    "right_slugs": [
+      "free-legal-aid"
+    ],
     "urgent_safety_flag": false,
     "questions": [
       {
@@ -191,6 +209,60 @@
           "en": "Are you interested in peaceful settlement options such as Lok Adalat?",
           "kn": "ಲೋಕ್ ಅದಾಲತ್‌ನಂತಹ ಪರಸ್ಪರ ಒಪ್ಪಿಗೆಯ ಪರಿಹಾರದ ಬಗ್ಗೆ ತಿಳಿಯಲು ಬಯಸುತ್ತೀರಾ?",
           "hi": "क्या आप लोक अदालत जैसे आपसी सहमति समाधान विकल्पों में रुचि रखते हैं?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-cyber",
+    "label": {
+      "en": "Online Fraud / UPI Scam / Cyber Harassment",
+      "kn": "ಆನ್‌ಲೈನ್ ವಂಚನೆ / UPI ಮೋಸ / ಸೈಬರ್ ಕಿರುಕುಳ",
+      "hi": "ऑनलाइन ठगी / UPI धोखाधड़ी / साइबर उत्पीड़न"
+    },
+    "right_slugs": [
+      "cyber-crime",
+      "free-legal-aid"
+    ],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_cyber_money",
+        "prompt": {
+          "en": "Did money leave your bank or UPI account without authorization?",
+          "kn": "ನಿಮ್ಮ ಅನುಮತಿಯಿಲ್ಲದೆ ಬ್ಯಾಂಕ್ ಅಥವಾ UPI ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗಿದೆಯೇ?",
+          "hi": "क्या आपकी अनुमति के बिना बैंक या UPI से पैसे कटे हैं?"
+        }
+      },
+      {
+        "id": "q_cyber_1930",
+        "prompt": {
+          "en": "Have you already reported it on helpline 1930 or cybercrime.gov.in?",
+          "kn": "ನೀವು ಈಗಾಗಲೇ 1930 ಅಥವಾ cybercrime.gov.in ನಲ್ಲಿ ವರದಿ ಮಾಡಿದ್ದೀರಾ?",
+          "hi": "क्या आप 1930 या cybercrime.gov.in पर रिपोर्ट कर चुके हैं?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "cat-senior",
+    "label": {
+      "en": "Senior Citizen Support / Maintenance / Neglect",
+      "kn": "ಹಿರಿಯ ನಾಗರಿಕರ ಬೆಂಬಲ / ಪೋಷಣೆ / ನಿರ್ಲಕ್ಷ್ಯ",
+      "hi": "वरिष्ठ नागरिक सहायता / भरण-पोषण / उपेक्षा"
+    },
+    "right_slugs": [
+      "senior-citizens",
+      "free-legal-aid"
+    ],
+    "urgent_safety_flag": false,
+    "questions": [
+      {
+        "id": "q_senior_60",
+        "prompt": {
+          "en": "Is this concern for a parent or senior citizen aged 60 or above?",
+          "kn": "ಈ ವಿಷಯವು 60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಪೋಷಕರು ಅಥವಾ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಸಂಬಂಧಿಸಿದ್ದೇ?",
+          "hi": "क्या यह विषय 60+ वर्ष के माता-पिता या वरिष्ठ नागरिक से संबंधित है?"
         }
       }
     ]

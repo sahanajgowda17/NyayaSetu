@@ -1,5 +1,133 @@
 [
   {
+    "id": "office-kslsa-state",
+    "institution_type": "KSLSA",
+    "state_code": "KA",
+    "district_code": "ALL",
+    "taluk_code": null,
+    "name": {
+      "en": "Karnataka State Legal Services Authority (KSLSA) — Nyaya Degula",
+      "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ (KSLSA) — ನ್ಯಾಯ ದೇಗುಲ",
+      "hi": "कर्नाटक राज्य विधिक सेवा प्राधिकरण (KSLSA) — न्याय देगुला"
+    },
+    "coverage_note": {
+      "en": "State-level authority overseeing all District (DLSA), Taluk (TLSC) committees, Lok Adalats, Family & Labour Court complex corridor in Bengaluru.",
+      "kn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಜಿಲ್ಲಾ (DLSA), ತಾಲೂಕು (TLSC) ಸಮಿತಿಗಳು ಮತ್ತು ಲೋಕ್ ಅದಾಲತ್‌ಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವ ರಾಜ್ಯ ಪ್ರಾಧಿಕಾರ.",
+      "hi": "कर्नाटक के सभी जिला (DLSA), तालुका (TLSC) और लोक अदालतों की निगरानी करने वाला राज्य प्राधिकरण।"
+    },
+    "helpline": "15100",
+    "address": "1st Floor, Nyaya Degula Building, H. Siddaiah Road, Bengaluru – 560027, Karnataka",
+    "phone": "080-22111730 / 080-22111729",
+    "email": "mskar-slsa@hck.gov.in",
+    "timings": "Check working hours on kslsa.kar.nic.in",
+    "lat": 12.9535,
+    "lng": 77.5930,
+    "source_id": "src-kslsa",
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-27",
+    "verification_note": {
+      "en": "Address, phone, and email verified via official NALSA/KSLSA/S3WaaS records. Map pin shows Nyaya Degula Complex (approximate building center); confirm room number before visiting.",
+      "kn": "ವಿಳಾಸ, ಫೋನ್ ಮತ್ತು ಇಮೇಲ್ NALSA/KSLSA ಅಧಿಕೃತ ದಾಖಲೆಗಳಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ನಕ್ಷೆ ಪಿನ್ ನ್ಯಾಯ ದೇಗುಲ ಸಂಕೀರ್ಣವನ್ನು ತೋರಿಸುತ್ತದೆ.",
+      "hi": "पता, फ़ोन और ईमेल NALSA/KSLSA आधिकारिक रिकॉर्ड से सत्यापित हैं। मैप पिन न्याय देगुला परिसर को दर्शाता है।"
+    }
+  },
+  {
+    "id": "office-dlsa-blr-urban",
+    "institution_type": "DLSA",
+    "state_code": "KA",
+    "district_code": "KA-BLR-U",
+    "taluk_code": null,
+    "name": {
+      "en": "DLSA Bengaluru Urban — City Civil Court Complex",
+      "kn": "DLSA ಬೆಂಗಳೂರು ನಗರ — ಸಿಟಿ ಸಿವಿಲ್ ಕೋರ್ಟ್ ಸಂಕೀರ್ಣ",
+      "hi": "DLSA बेंगलुरु शहरी — सिटी सिविल कोर्ट परिसर"
+    },
+    "coverage_note": {
+      "en": "District-level free legal aid front office serving eligible citizens across Bengaluru Urban district.",
+      "kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆಯ ಅರ್ಹ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಕಾನೂನು ನೆರವು ನೀಡುವ ಜಿಲ್ಲಾ ಕಚೇರಿ.",
+      "hi": "बेंगलुरु शहरी जिले के पात्र नागरिकों के लिए जिला स्तरीय निःशुल्क विधिक सहायता केंद्र।"
+    },
+    "helpline": "15100",
+    "address": "Ground Floor, City Civil Court Complex, K.G. Road, Gandhi Nagar, Bengaluru – 560009, Karnataka",
+    "phone": null,
+    "email": null,
+    "timings": "Check working hours on bengaluru.dcourts.gov.in",
+    "lat": 12.97298,
+    "lng": 77.58350,
+    "source_id": "src-dcourts-blr",
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-27",
+    "verification_note": {
+      "en": "Complex location verified via official eCourts/DCourts listings. Call 15100 or verify direct desk extension on bengaluru.dcourts.gov.in.",
+      "kn": "ನ್ಯಾಯಾಲಯದ ವಿಳಾಸವನ್ನು ಅಧಿಕೃತ DCourts ಪಟ್ಟಿಯಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ನೇರ ದೂರವಾಣಿ ಸಂಖ್ಯೆಯನ್ನು 15100 ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "पता आधिकारिक DCourts सूची से सत्यापित है। सीधा संपर्क 15100 पर सत्यापित करें।"
+    }
+  },
+  {
+    "id": "office-dlsa-blr-rural",
+    "institution_type": "DLSA",
+    "state_code": "KA",
+    "district_code": "KA-BLR-R",
+    "taluk_code": null,
+    "name": {
+      "en": "DLSA Bengaluru Rural — City Civil Court Complex (2nd Floor)",
+      "kn": "DLSA ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ — ಸಿಟಿ ಸಿವಿಲ್ ಕೋರ್ಟ್ ಸಂಕೀರ್ಣ (2ನೇ ಮಹಡಿ)",
+      "hi": "DLSA बेंगलुरु ग्रामीण — सिटी सिविल कोर्ट परिसर (दूसरी मंज़िल)"
+    },
+    "coverage_note": {
+      "en": "Serves Bengaluru Rural district (Devanahalli, Doddaballapura, Hoskote, Nelamangala). Physically housed on the 2nd floor of City Civil Court Complex, Bengaluru.",
+      "kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ ಜಿಲ್ಲೆಗೆ (ದೇವನಹಳ್ಳಿ, ದೊಡ್ಡಬಳ್ಳಾಪುರ, ಹೊಸಕೋಟೆ, ನೆಲಮಂಗಲ) ಸೇವೆ ನೀಡುವ ಕಚೇರಿ.",
+      "hi": "बेंगलुरु ग्रामीण जिले (देवनहल्ली, डोड्डाबल्लापुर, होसकोटे, नेलमंगला) के लिए जिला विधिक सहायता केंद्र।"
+    },
+    "helpline": "15100",
+    "address": "2nd Floor, City Civil Court Complex, Kempegowda Road, Gandhi Nagar, Bengaluru – 560009, Karnataka",
+    "phone": "080-22222919",
+    "email": "dlsablrrural@gmail.com",
+    "timings": "Check working hours on bengaluru.dcourts.gov.in",
+    "lat": 12.97335,
+    "lng": 77.58310,
+    "source_id": "src-dcourts-blr",
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-27",
+    "verification_note": {
+      "en": "Address, landline, and email verified via official DCourts/S3WaaS listings. Confirm active timings before visiting.",
+      "kn": "ವಿಳಾಸ, ದೂರವಾಣಿ ಮತ್ತು ಇಮೇಲ್ ಅಧಿಕೃತ DCourts/S3WaaS ದಾಖಲೆಗಳಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ.",
+      "hi": "पता, लैंडलाइन और ईमेल आधिकारिक DCourts/S3WaaS सूची से सत्यापित हैं।"
+    }
+  },
+  {
+    "id": "office-high-court-ka",
+    "institution_type": "KSLSA",
+    "state_code": "KA",
+    "district_code": "ALL",
+    "taluk_code": null,
+    "name": {
+      "en": "High Court of Karnataka (Principal Bench — Bengaluru)",
+      "kn": "ಕರ್ನಾಟಕ ಉಚ್ಚ ನ್ಯಾಯಾಲಯ (ಪ್ರಧಾನ ಪೀಠ — ಬೆಂಗಳೂರು)",
+      "hi": "कर्नाटक उच्च न्यायालय (प्रमुख पीठ — बेंगलुरु)"
+    },
+    "coverage_note": {
+      "en": "Principal High Court bench opposite Vidhana Soudha — handles constitutional writs (Article 226), appeals, and hosts High Court Legal Services Committee guidance.",
+      "kn": "ವಿಧಾನಸೌಧದ ಎದುರಿರುವ ಕರ್ನಾಟಕ ಉಚ್ಚ ನ್ಯಾಯಾಲಯ — ಸಾಂವಿಧಾನಿಕ ರಿಟ್ ಅರ್ಜಿಗಳು ಮತ್ತು ಮೇಲ್ಮನವಿಗಳನ್ನು ವಿಚಾರಿಸುತ್ತದೆ.",
+      "hi": "विधान सौध के सामने स्थित प्रमुख पीठ — संवैधानिक रिट (अनुच्छेद 226) और अपीलों की सुनवाई करता है।"
+    },
+    "helpline": "15100",
+    "address": "Dr. B.R. Ambedkar Veedhi, Opposite Vidhana Soudha, Bengaluru – 560001, Karnataka",
+    "phone": null,
+    "email": null,
+    "timings": "Check court calendar on ecourts.gov.in",
+    "lat": 12.9780,
+    "lng": 77.5925,
+    "source_id": "src-ecourts",
+    "verification_status": "verified",
+    "last_verified_at": "2026-12-27",
+    "verification_note": {
+      "en": "Major civic landmark location verified. Check eCourts portal for active hearing schedules and High Court Legal Services Committee counter details.",
+      "kn": "ಪ್ರಮುಖ ನ್ಯಾಯಾಲಯದ ಸ್ಥಳ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ವಿಚಾರಣಾ ವೇಳಾಪಟ್ಟಿಯನ್ನು ecourts.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "प्रमुख न्यायालय स्थान सत्यापित है। सुनवाई समय-सारणी ecourts.gov.in पर जांचें।"
+    }
+  },
+  {
     "id": "office-nalsa-national",
     "institution_type": "NALSA",
     "state_code": "IN",
@@ -16,115 +144,19 @@
       "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के तहत देशभर में निःशुल्क विधिक सहायता का शीर्ष निकाय।"
     },
     "helpline": "15100",
-    "address": null,
-    "phone": null,
+    "address": "New Delhi (National Portal & Toll-Free Helpline 15100)",
+    "phone": "15100",
     "email": null,
-    "timings": null,
+    "timings": "Check nalsa.gov.in",
     "lat": null,
     "lng": null,
     "source_id": "src-nalsa",
     "verification_status": "verified_portal_root",
-    "last_verified_at": "2026-12-26",
+    "last_verified_at": "2026-12-27",
     "verification_note": {
-      "en": "Official national portal and 15100 toll-free reference confirmed via NALSA framework. Check office street address and hours directly on nalsa.gov.in.",
-      "kn": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಪೋರ್ಟಲ್ ಮತ್ತು 15100 ಉಚಿತ ಸಹಾಯವಾಣಿ ಉಲ್ಲೇಖ. ಕಚೇರಿ ವಿಳಾಸ ಮತ್ತು ಸಮಯವನ್ನು nalsa.gov.in ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
-      "hi": "आधिकारिक राष्ट्रीय पोर्टल और 15100 टोल-फ्री संदर्भ। कार्यालय का पता और समय nalsa.gov.in पर सत्यापित करें।"
-    }
-  },
-  {
-    "id": "office-kslsa-state",
-    "institution_type": "KSLSA",
-    "state_code": "KA",
-    "district_code": "ALL",
-    "taluk_code": null,
-    "name": {
-      "en": "Karnataka State Legal Services Authority (KSLSA)",
-      "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ (KSLSA)",
-      "hi": "कर्नाटक राज्य विधिक सेवा प्राधिकरण (KSLSA)"
-    },
-    "coverage_note": {
-      "en": "State-level authority overseeing all District Legal Services Authorities (DLSAs), Taluk Committees (TLSCs), and Lok Adalats in Karnataka.",
-      "kn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಜಿಲ್ಲಾ (DLSA), ತಾಲೂಕು (TLSC) ಸಮಿತಿಗಳು ಮತ್ತು ಲೋಕ್ ಅದಾಲತ್‌ಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವ ರಾಜ್ಯ ಪ್ರಾಧಿಕಾರ.",
-      "hi": "कर्नाटक के सभी जिला (DLSA), तालुका (TLSC) और लोक अदालतों की निगरानी करने वाला राज्य प्राधिकरण।"
-    },
-    "helpline": "15100",
-    "address": null,
-    "phone": null,
-    "email": null,
-    "timings": null,
-    "lat": null,
-    "lng": null,
-    "source_id": "src-kslsa",
-    "verification_status": "needs_verification",
-    "last_verified_at": null,
-    "verification_note": {
-      "en": "Direct phone, email, room address, and GPS pin must be verified from kslsa.kar.nic.in before publishing here.",
-      "kn": "ನೇರ ದೂರವಾಣಿ, ಇಮೇಲ್, ವಿಳಾಸ ಮತ್ತು GPS ಸ್ಥಳವನ್ನು kslsa.kar.nic.in ನಿಂದ ಪರಿಶೀಲಿಸಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುವುದು.",
-      "hi": "सीधा फ़ोन, ईमेल, पता और GPS स्थान kslsa.kar.nic.in से सत्यापित होने के बाद ही प्रकाशित किया जाएगा।"
-    }
-  },
-  {
-    "id": "office-dlsa-blr-urban",
-    "institution_type": "DLSA",
-    "state_code": "KA",
-    "district_code": "KA-BLR-U",
-    "taluk_code": null,
-    "name": {
-      "en": "District Legal Services Authority — Bengaluru Urban",
-      "kn": "ಜಿಲ್ಲಾ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ — ಬೆಂಗಳೂರು ನಗರ",
-      "hi": "जिला विधिक सेवा प्राधिकरण — बेंगलुरु शहरी"
-    },
-    "coverage_note": {
-      "en": "District-level free legal aid desk serving eligible citizens across Bengaluru Urban district.",
-      "kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆಯ ಅರ್ಹ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಕಾನೂನು ನೆರವು ನೀಡುವ ಜಿಲ್ಲಾ ಕಚೇರಿ.",
-      "hi": "बेंगलुरु शहरी जिले के पात्र नागरिकों के लिए जिला स्तरीय निःशुल्क विधिक सहायता केंद्र।"
-    },
-    "helpline": "15100",
-    "address": null,
-    "phone": null,
-    "email": null,
-    "timings": null,
-    "lat": null,
-    "lng": null,
-    "source_id": "src-kslsa",
-    "verification_status": "needs_verification",
-    "last_verified_at": null,
-    "verification_note": {
-      "en": "Street address, direct landline, timings, and map pin pending Phase 3 manual verification against KSLSA official listing.",
-      "kn": "ವಿಳಾಸ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಸಮಯ ಮತ್ತು ನಕ್ಷೆ ಸ್ಥಳವನ್ನು KSLSA ಅಧಿಕೃತ ಪಟ್ಟಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸುವುದು ಬಾಕಿಯಿದೆ.",
-      "hi": "पता, लैंडलाइन, समय और मैप पिन KSLSA की आधिकारिक सूची से सत्यापन हेतु लंबित हैं।"
-    }
-  },
-  {
-    "id": "office-dlsa-blr-rural",
-    "institution_type": "DLSA",
-    "state_code": "KA",
-    "district_code": "KA-BLR-R",
-    "taluk_code": null,
-    "name": {
-      "en": "District Legal Services Authority — Bengaluru Rural",
-      "kn": "ಜಿಲ್ಲಾ ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರ — ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ",
-      "hi": "जिला विधिक सेवा प्राधिकरण — बेंगलुरु ग्रामीण"
-    },
-    "coverage_note": {
-      "en": "District-level free legal aid desk serving eligible citizens across Bengaluru Rural district (Devanahalli, Doddaballapura, Hoskote, Nelamangala).",
-      "kn": "ಬೆಂಗಳೂರು ಗ್ರಾಮೀಣ ಜಿಲ್ಲೆಯ (ದೇವನಹಳ್ಳಿ, ದೊಡ್ಡಬಳ್ಳಾಪುರ, ಹೊಸಕೋಟೆ, ನೆಲಮಂಗಲ) ಅರ್ಹ ನಾಗರಿಕರಿಗೆ ಉಚಿತ ಕಾನೂನು ನೆರವು.",
-      "hi": "बेंगलुरु ग्रामीण जिले (देवनहल्ली, डोड्डाबल्लापुर, होसकोटे, नेलमंगला) के लिए जिला विधिक सहायता केंद्र।"
-    },
-    "helpline": "15100",
-    "address": null,
-    "phone": null,
-    "email": null,
-    "timings": null,
-    "lat": null,
-    "lng": null,
-    "source_id": "src-kslsa",
-    "verification_status": "needs_verification",
-    "last_verified_at": null,
-    "verification_note": {
-      "en": "Street address, direct landline, timings, and map pin pending manual verification against KSLSA official listing.",
-      "kn": "ವಿಳಾಸ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಸಮಯ ಮತ್ತು ನಕ್ಷೆ ಸ್ಥಳವನ್ನು KSLSA ಅಧಿಕೃತ ಪಟ್ಟಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸುವುದು ಬಾಕಿಯಿದೆ.",
-      "hi": "पता, लैंडलाइन, समय और मैप पिन KSLSA की आधिकारिक सूची से सत्यापन हेतु लंबित हैं।"
+      "en": "Official national portal and 15100 toll-free legal aid helpline reference.",
+      "kn": "ಅಧಿಕೃತ ರಾಷ್ಟ್ರೀಯ ಪೋರ್ಟಲ್ ಮತ್ತು 15100 ಉಚಿತ ಸಹಾಯವಾಣಿ ಉಲ್ಲೇಖ.",
+      "hi": "आधिकारिक राष्ट्रीय पोर्टल और 15100 टोल-फ्री हेल्पलाइन संदर्भ।"
     }
   },
   {

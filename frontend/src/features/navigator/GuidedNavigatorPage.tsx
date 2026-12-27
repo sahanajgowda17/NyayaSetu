@@ -16,16 +16,16 @@ import { useLegalKnowledge } from '../../hooks/useLegalKnowledge';
 import { pickLang, pickLangList } from '../../types/legal';
 import { LoadingPanel, ErrorPanel } from '../../components/common/StatusUI';
 
-const STEP_LABELS = [
-  'Category',
-  'Context',
-  'Relevant Rights',
-  'Explanation',
-  'Checklist',
-  'District',
-  'Legal Aid',
-  'Next Steps',
-];
+const STEP_KEYS = [
+  'category',
+  'context',
+  'rights',
+  'explanation',
+  'checklist',
+  'district',
+  'aid',
+  'next',
+] as const;
 
 export function GuidedNavigatorPage() {
   const { t, i18n } = useTranslation();
@@ -102,13 +102,13 @@ export function GuidedNavigatorPage() {
             {/* Step Progress Indicator */}
             <nav aria-label="Navigator progress" className="mb-6 print:hidden">
               <ol className="grid grid-cols-4 gap-2 sm:grid-cols-8">
-                {STEP_LABELS.map((label, idx) => {
+                {STEP_KEYS.map((key, idx) => {
                   const num = idx + 1;
                   const active = step === num;
                   const done = step > num;
                   return (
                     <li
-                      key={label}
+                      key={key}
                       className={`rounded-sm border px-2 py-1.5 text-center text-[11px] font-semibold ${
                         active
                           ? 'border-navy-900 bg-navy-900 text-white'
@@ -120,7 +120,7 @@ export function GuidedNavigatorPage() {
                       <div className="text-[10px] opacity-80">
                         {t('navigatorPage.stepPrefix')} {num}
                       </div>
-                      <div className="truncate">{label}</div>
+                      <div className="truncate">{t(`navigatorPage.steps.${key}`)}</div>
                     </li>
                   );
                 })}

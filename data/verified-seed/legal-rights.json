@@ -8,10 +8,21 @@
       "Section 7 (Disposal of request — generally within 30 days; 48 hours where life or liberty is involved)",
       "Section 19 (First & Second Appeal to Information Commission)"
     ],
-    "source_ids": ["src-indiacode", "src-rtionline"],
+    "source_ids": [
+      "src-indiacode",
+      "src-rtionline"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["rti", "information", "public record", "government department", "appeal", "ಮಾಹಿತಿ ಹಕ್ಕು", "सूचना का अधिकार"],
+    "keywords": [
+      "rti",
+      "information",
+      "public record",
+      "government department",
+      "appeal",
+      "ಮಾಹಿತಿ ಹಕ್ಕು",
+      "सूचना का अधिकार"
+    ],
     "title": {
       "en": "Right to Information (RTI)",
       "kn": "ಮಾಹಿತಿ ಹಕ್ಕು (RTI)",
@@ -98,10 +109,26 @@
       "Payment of Wages Act, 1936 & Minimum Wages Act, 1948 (check Labour Codes commencement updates on India Code / labour.gov.in)",
       "Industrial Disputes Act, 1947 (unfair termination & dispute conciliation)"
     ],
-    "source_ids": ["src-labour", "src-indiacode", "src-kslsa"],
+    "source_ids": [
+      "src-labour",
+      "src-indiacode",
+      "src-kslsa"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["labour", "salary", "unpaid wages", "daily wage", "worker", "termination", "ಕಾರ್ಮಿಕ", "ಸಂಬಳ", "ವೇತನ", "मजदूरी", "वेतन"],
+    "keywords": [
+      "labour",
+      "salary",
+      "unpaid wages",
+      "daily wage",
+      "worker",
+      "termination",
+      "ಕಾರ್ಮಿಕ",
+      "ಸಂಬಳ",
+      "ವೇತನ",
+      "मजदूरी",
+      "वेतन"
+    ],
     "title": {
       "en": "Labour & Wage Rights",
       "kn": "ಕಾರ್ಮಿಕ ಮತ್ತು ವೇತನ ಹಕ್ಕುಗಳು",
@@ -187,10 +214,25 @@
       "Section 19 (Residence Orders)",
       "Section 20 (Monetary Reliefs) & Section 21 (Custody Orders)"
     ],
-    "source_ids": ["src-indiacode", "src-wcd", "src-nalsa"],
+    "source_ids": [
+      "src-indiacode",
+      "src-wcd",
+      "src-nalsa"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["domestic violence", "women", "abuse", "protection order", "pwdva", "181", "ಗೃಹ ಹಿಂಸೆ", "ಮಹಿಳಾ ರಕ್ಷಣೆ", "घरेलू हिंसा", "महिला सुरक्षा"],
+    "keywords": [
+      "domestic violence",
+      "women",
+      "abuse",
+      "protection order",
+      "pwdva",
+      "181",
+      "ಗೃಹ ಹಿಂಸೆ",
+      "ಮಹಿಳಾ ರಕ್ಷಣೆ",
+      "घरेलू हिंसा",
+      "महिला सुरक्षा"
+    ],
     "title": {
       "en": "Protection of Women from Domestic Violence",
       "kn": "ಗೃಹ ಹಿಂಸೆಯಿಂದ ಮಹಿಳೆಯರ ರಕ್ಷಣೆ",
@@ -274,10 +316,24 @@
       "District, State & National Consumer Disputes Redressal Commissions",
       "Right to be informed, choose, be heard, and seek redressal against unfair trade practices & defective goods/services"
     ],
-    "source_ids": ["src-consumer", "src-indiacode"],
+    "source_ids": [
+      "src-consumer",
+      "src-indiacode"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["consumer", "refund", "defective", "online shopping", "warranty", "fraud", "ಗ್ರಾಹಕ", "ದೂರು", "उपभोक्ता", "शिकायत"],
+    "keywords": [
+      "consumer",
+      "refund",
+      "defective",
+      "online shopping",
+      "warranty",
+      "fraud",
+      "ಗ್ರಾಹಕ",
+      "ದೂರು",
+      "उपभोक्ता",
+      "शिकायत"
+    ],
     "title": {
       "en": "Consumer Rights",
       "kn": "ಗ್ರಾಹಕ ಹಕ್ಕುಗಳು",
@@ -362,10 +418,27 @@
       "Hindu Succession (Amendment) Act, 2005 (equal coparcenary rights for daughters in ancestral property where applicable)",
       "Karnataka Land Revenue Act, 1964 (official record verification via Bhoomi portal)"
     ],
-    "source_ids": ["src-bhoomi", "src-kslsa", "src-indiacode"],
+    "source_ids": [
+      "src-bhoomi",
+      "src-kslsa",
+      "src-indiacode"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["property", "land", "rtc", "pahani", "mutation", "khata", "inheritance", "ಆಸ್ತಿ", "ಭೂಮಿ", "ಪಹಣಿ", "संपत्ति", "भूमि"],
+    "keywords": [
+      "property",
+      "land",
+      "rtc",
+      "pahani",
+      "mutation",
+      "khata",
+      "inheritance",
+      "ಆಸ್ತಿ",
+      "ಭೂಮಿ",
+      "ಪಹಣಿ",
+      "संपत्ति",
+      "भूमि"
+    ],
     "title": {
       "en": "Property & Land Rights",
       "kn": "ಆಸ್ತಿ ಮತ್ತು ಭೂಮಿ ಹಕ್ಕುಗಳು",
@@ -448,10 +521,25 @@
       "Article 21 (Protection of life and personal liberty) & Article 21A (Right to education, ages 6–14)",
       "Article 32 (Supreme Court) & Article 226 (High Court) writ remedies"
     ],
-    "source_ids": ["src-indiacode", "src-nalsa", "src-ecourts"],
+    "source_ids": [
+      "src-indiacode",
+      "src-nalsa",
+      "src-ecourts"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["constitution", "fundamental rights", "article 14", "article 21", "equality", "writ", "ಮೂಲಭೂತ ಹಕ್ಕು", "ಸಂವಿಧಾನ", "मौलिक अधिकार", "संविधान"],
+    "keywords": [
+      "constitution",
+      "fundamental rights",
+      "article 14",
+      "article 21",
+      "equality",
+      "writ",
+      "ಮೂಲಭೂತ ಹಕ್ಕು",
+      "ಸಂವಿಧಾನ",
+      "मौलिक अधिकार",
+      "संविधान"
+    ],
     "title": {
       "en": "Fundamental Rights & Constitutional Protections",
       "kn": "ಮೂಲಭೂತ ಹಕ್ಕುಗಳು ಮತ್ತು ಸಾಂವಿಧಾನಿಕ ರಕ್ಷಣೆಗಳು",
@@ -530,10 +618,25 @@
       "Section 4(e) & 4(l) (Legal aid camps and legal literacy)",
       "Section 12 (Criteria for giving legal services — verify current income thresholds with KSLSA/DLSA)"
     ],
-    "source_ids": ["src-nalsa", "src-kslsa", "src-indiacode"],
+    "source_ids": [
+      "src-nalsa",
+      "src-kslsa",
+      "src-indiacode"
+    ],
     "verification_status": "verified_baseline",
     "last_verified_at": "2026-12-26",
-    "keywords": ["free legal aid", "nalsa", "kslsa", "dlsa", "tlsc", "15100", "lok adalat", "article 39a", "ಉಚಿತ ಕಾನೂನು ನೆರವು", "निःशुल्क विधिक सहायता"],
+    "keywords": [
+      "free legal aid",
+      "nalsa",
+      "kslsa",
+      "dlsa",
+      "tlsc",
+      "15100",
+      "lok adalat",
+      "article 39a",
+      "ಉಚಿತ ಕಾನೂನು ನೆರವು",
+      "निःशुल्क विधिक सहायता"
+    ],
     "title": {
       "en": "Free Legal Aid Rights",
       "kn": "ಉಚಿತ ಕಾನೂನು ನೆರವು ಹಕ್ಕು",
@@ -603,6 +706,490 @@
         "श्रेणी या आय प्रमाणपत्र (केवल जहाँ आवश्यक हो — DLSA से पुष्टि करें)",
         "मौजूदा नोटिस, आदेश या विवाद दस्तावेज़ों की प्रतियाँ",
         "समस्या का संक्षिप्त लिखित विवरण"
+      ]
+    }
+  },
+  {
+    "slug": "cyber-crime",
+    "number": "08",
+    "act_reference": "Information Technology Act, 2000 (Amended 2008)",
+    "provisions": [
+      "National Cyber Crime Reporting Portal (cybercrime.gov.in) & Financial Fraud Helpline 1930",
+      "Check applicable cyber/fraud provisions under current Indian criminal statutes on India Code"
+    ],
+    "source_ids": [
+      "src-cyber",
+      "src-indiacode"
+    ],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-27",
+    "keywords": [
+      "cyber",
+      "fraud",
+      "upi",
+      "scam",
+      "otp",
+      "phishing",
+      "online",
+      "1930",
+      "ಸೈಬರ್",
+      "ವಂಚನೆ",
+      "साइबर",
+      "धोखाधड़ी"
+    ],
+    "title": {
+      "en": "Cyber Crime & Online Fraud Rights",
+      "kn": "ಸೈಬರ್ ಅಪರಾಧ & ಆನ್‌ಲೈನ್ ವಂಚನೆ ಹಕ್ಕುಗಳು",
+      "hi": "साइबर अपराध एवं ऑनलाइन धोखाधड़ी अधिकार"
+    },
+    "summary": {
+      "en": "Protects citizens against UPI/banking scams, phishing links, identity theft, OTP fraud, online impersonation, and non-consensual sharing of private images.",
+      "kn": "UPI/ಬ್ಯಾಂಕ್ ವಂಚನೆ, ಫಿಶಿಂಗ್ ಲಿಂಕ್, ಗುರುತಿನ ಕಳ್ಳತನ, OTP ವಂಚನೆ ಮತ್ತು ಆನ್‌ಲೈನ್ ಕಿರುಕುಳದ ವಿರುದ್ಧ ನಾಗರಿಕರಿಗೆ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ.",
+      "hi": "UPI/बैंक धोखाधड़ी, फ़िशिंग लिंक, पहचान चोरी, OTP ठगी और ऑनलाइन उत्पीड़न से नागरिकों की सुरक्षा करता है।"
+    },
+    "applies_to": {
+      "en": "Any internet, mobile, or digital-banking user facing online fraud, impersonation, hacking, or harassment.",
+      "kn": "ಆನ್‌ಲೈನ್ ವಂಚನೆ, ಹ್ಯಾಕಿಂಗ್ ಅಥವಾ ಕಿರುಕುಳ ಎದುರಿಸುತ್ತಿರುವ ಯಾವುದೇ ಇಂಟರ್ನೆಟ್/ಮೊಬೈಲ್ ಬಳಕೆದಾರ.",
+      "hi": "ऑनलाइन ठगी, हैकिंग या उत्पीड़न से प्रभावित कोई भी इंटरनेट या डिजिटल बैंकिंग उपयोगकर्ता।"
+    },
+    "when_relevant": {
+      "en": "Unauthorized UPI/bank debit, fake job or loan app extortion, hacked social media account, or blackmail.",
+      "kn": "ಅನಧಿಕೃತ UPI/ಬ್ಯಾಂಕ್ ಹಣ ಕಡಿತ, ನಕಲಿ ಉದ್ಯೋಗ/ಸಾಲದ ಆ್ಯಪ್ ಕಿರುಕುಳ ಅಥವಾ ಖಾತೆ ಹ್ಯಾಕ್ ಆದಾಗ.",
+      "hi": "अनधिकृत UPI/बैंक निकासी, फ़र्ज़ी लोन/नौकरी ऐप वसूली या सोशल मीडिया खाता हैक होने पर।"
+    },
+    "examples": {
+      "en": [
+        "Calling 1930 immediately after an unauthorized UPI payment to attempt freezing suspect accounts.",
+        "Reporting online impersonation or financial scams at cybercrime.gov.in with transaction IDs."
+      ],
+      "kn": [
+        "ಅನಧಿಕೃತ UPI ಪಾವತಿ ನಡೆದ ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ ದೂರು ದಾಖಲಿಸುವುದು.",
+        "ವ್ಯವಹಾರ ಸಂಖ್ಯೆ (UTR) ಯೊಂದಿಗೆ cybercrime.gov.in ನಲ್ಲಿ ವಂಚನೆ ವರದಿ ಮಾಡುವುದು."
+      ],
+      "hi": [
+        "अनधिकृत UPI भुगतान के तुरंत बाद 1930 पर कॉल करके खाते को फ्रीज़ कराने का प्रयास करना।",
+        "लेनदेन ID (UTR) के साथ cybercrime.gov.in पर शिकायत दर्ज करना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "For financial cyber fraud, immediately call Helpline 1930 (speed improves chances of holding funds) and file on cybercrime.gov.in.",
+        "Inform your bank promptly to block compromised cards/UPI and obtain a written complaint reference.",
+        "Preserve screenshots, UTR numbers, suspicious phone numbers, URLs, and SMS alerts — do NOT share OTPs or PINs with anyone claiming to reverse the fraud."
+      ],
+      "kn": [
+        "ಹಣಕಾಸಿನ ಸೈಬರ್ ವಂಚನೆಗೆ ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ ಮತ್ತು cybercrime.gov.in ನಲ್ಲಿ ದೂರು ಸಲ್ಲಿಸಿ.",
+        "ಕಾರ್ಡ್/UPI ಬ್ಲಾಕ್ ಮಾಡಲು ತಕ್ಷಣ ಬ್ಯಾಂಕಿಗೆ ತಿಳಿಸಿ ದೂರಿನ ಸಂಖ್ಯೆ ಪಡೆಯಿರಿ.",
+        "ಸ್ಕ್ರೀನ್‌ಶಾಟ್, UTR ಸಂಖ್ಯೆ ಮತ್ತು ಅನುಮಾನಾಸ್ಪದ ಫೋನ್ ಸಂಖ್ಯೆಗಳನ್ನು ಜೋಪಾನವಾಗಿಡಿ."
+      ],
+      "hi": [
+        "वित्तीय साइबर ठगी होने पर तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर रिपोर्ट दर्ज करें।",
+        "कार्ड/UPI ब्लॉक करने के लिए अपने बैंक को तुरंत सूचित करें और शिकायत संदर्भ लें।",
+        "स्क्रीनशॉट, UTR नंबर, संदिग्ध नंबर और SMS अलर्ट सहेज कर रखें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Bank/UPI statement showing UTR/transaction ID",
+        "Screenshots of scam SMS, chats, emails, or URLs",
+        "Suspect phone number/account/UPI ID",
+        "Complaint acknowledgment number from 1930/portal"
+      ],
+      "kn": [
+        "UTR/ವ್ಯವಹಾರ ಸಂಖ್ಯೆ ಇರುವ ಬ್ಯಾಂಕ್/UPI ಸ್ಟೇಟ್‌ಮೆಂಟ್",
+        "ವಂಚನೆ SMS/ಚಾಟ್/URL ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು",
+        "ಅನುಮಾನಾಸ್ಪದ ಫೋನ್/UPI ID",
+        "1930 ದೂರಿನ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ"
+      ],
+      "hi": [
+        "UTR/लेनदेन ID वाला बैंक/UPI स्टेटमेंट",
+        "ठगी SMS/चैट/URL के स्क्रीनशॉट",
+        "संदिग्ध नंबर/खाता/UPI ID",
+        "1930/पोर्टल शिकायत संख्या"
+      ]
+    }
+  },
+  {
+    "slug": "senior-citizens",
+    "number": "09",
+    "act_reference": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "provisions": [
+      "Maintenance Tribunal remedies for parents/senior citizens unable to maintain themselves",
+      "Elder Line (Senior Citizen Helpline 14567 — verify state availability on socialjustice.gov.in)"
+    ],
+    "source_ids": [
+      "src-senior",
+      "src-indiacode",
+      "src-nalsa"
+    ],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-27",
+    "keywords": [
+      "senior citizen",
+      "elderly",
+      "parents",
+      "maintenance",
+      "14567",
+      "ಹಿರಿಯ ನಾಗರಿಕರು",
+      "ಪೋಷಕರು",
+      "वरिष्ठ नागरिक",
+      "माता-पिता"
+    ],
+    "title": {
+      "en": "Senior Citizens’ Rights & Maintenance",
+      "kn": "ಹಿರಿಯ ನಾಗರಿಕರ ಹಕ್ಕುಗಳು & ಪೋಷಣೆ",
+      "hi": "वरिष्ठ नागरिकों के अधिकार एवं भरण-पोषण"
+    },
+    "summary": {
+      "en": "Provides a legal mechanism for parents and senior citizens (aged 60+) to seek maintenance, basic care, dignity, and protection against neglect or abandonment.",
+      "kn": "60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಹಿರಿಯ ನಾಗರಿಕರು ಮತ್ತು ಪೋಷಕರು ಪೋಷಣೆ, ಆರೈಕೆ ಮತ್ತು ಗೌರವಯುತ ಜೀವನಕ್ಕಾಗಿ ಕಾನೂನು ಪರಿಹಾರ ಪಡೆಯಲು ಈ ಕಾಯ್ದೆ ನೆರವಾಗುತ್ತದೆ.",
+      "hi": "60+ वर्ष के वरिष्ठ नागरिकों और माता-पिता को भरण-पोषण, देखभाल, गरिमा और उपेक्षा से सुरक्षा हेतु कानूनी उपाय प्रदान करता है।"
+    },
+    "applies_to": {
+      "en": "Parents (biological, adoptive, or step-parents) and senior citizens aged 60 or above who are unable to maintain themselves from their own earnings/property.",
+      "kn": "ತಮ್ಮದೇ ಆದಾಯ/ಆಸ್ತಿಯಿಂದ ಜೀವನ ನಡೆಸಲು ಅಸಮರ್ಥರಾಗಿರುವ ಪೋಷಕರು ಮತ್ತು 60+ ವಯಸ್ಸಿನ ಹಿರಿಯ ನಾಗರಿಕರು.",
+      "hi": "स्वयं का भरण-पोषण करने में असमर्थ माता-पिता और 60 वर्ष या अधिक आयु के वरिष्ठ नागरिक।"
+    },
+    "when_relevant": {
+      "en": "Refusal of financial/medical support by adult children/heirs, neglect, or dispute over property transferred on condition of care.",
+      "kn": "ಮಕ್ಕಳು ಆರ್ಥಿಕ/ವೈದ್ಯಕೀಯ ಬೆಂಬಲ ನೀಡದಿರುವುದು, ನಿರ್ಲಕ್ಷ್ಯ ಅಥವಾ ಆರೈಕೆಯ ಷರತ್ತಿನ ಮೇಲೆ ಆಸ್ತಿ ವರ್ಗಾವಣೆಯಾದಾಗ.",
+      "hi": "बच्चों द्वारा आर्थिक/चिकित्सीय सहयोग न देना, उपेक्षा या देखभाल की शर्त पर संपत्ति हस्तांतरण विवाद।"
+    },
+    "examples": {
+      "en": [
+        "Applying to the Maintenance Tribunal for monthly support and medical expenses.",
+        "Seeking free guidance through Elder Line 14567 or district DLSA (15100)."
+      ],
+      "kn": [
+        "ಮಾಸಿಕ ಪೋಷಣೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ವೆಚ್ಚಕ್ಕಾಗಿ Maintenance Tribunal ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು.",
+        "Elder Line 14567 ಅಥವಾ ಜಿಲ್ಲಾ DLSA (15100) ಮೂಲಕ ಉಚಿತ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯುವುದು."
+      ],
+      "hi": [
+        "मासिक भरण-पोषण हेतु मेंटेनेंस ट्रिब्यूनल में आवेदन करना।",
+        "एल्डर लाइन 14567 या जिला DLSA (15100) से मार्गदर्शन लेना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Contact Elder Line 14567 (verify active timings) or your District DLSA/TLSC (15100).",
+        "Approach the Sub-Divisional Officer / Maintenance Tribunal for your district for formal applications.",
+        "Verify current Karnataka tribunal procedures and asset details directly with the authority."
+      ],
+      "kn": [
+        "Elder Line 14567 ಅಥವಾ ನಿಮ್ಮ ಜಿಲ್ಲೆಯ DLSA/TLSC (15100) ಸಂಪರ್ಕಿಸಿ.",
+        "ಔಪಚಾರಿಕ ಅರ್ಜಿಗೆ ಉಪ-ವಿಭಾಗಾಧಿಕಾರಿ / Maintenance Tribunal ಅನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      ],
+      "hi": [
+        "एल्डर लाइन 14567 या जिला DLSA/TLSC (15100) से संपर्क करें।",
+        "औपचारिक आवेदन हेतु उप-विभागीय अधिकारी / मेंटेनेंस ट्रिब्यूनल जाएँ।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Age/identity proof (Aadhaar/Voter ID/Senior Card)",
+        "Medical expense bills or prescriptions (if applicable)",
+        "Property/transfer deed copies (if claiming conditional transfer relief)",
+        "Brief written summary of support sought"
+      ],
+      "kn": [
+        "ವಯಸ್ಸು/ಗುರುತಿನ ಚೀಟಿ",
+        "ವೈದ್ಯಕೀಯ ವೆಚ್ಚದ ಬಿಲ್‌ಗಳು (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        "ಆಸ್ತಿ/ವರ್ಗಾವಣೆ ಪತ್ರಗಳ ಪ್ರತಿ (ಇದ್ದಲ್ಲಿ)",
+        "ಬಯಸಿದ ಸಹಾಯದ ಸಂಕ್ಷಿಪ್ತ ಟಿಪ್ಪಣಿ"
+      ],
+      "hi": [
+        "आयु/पहचान प्रमाण",
+        "चिकित्सा खर्च बिल (यदि लागू हो)",
+        "संपत्ति/हस्तांतरण विलेख की प्रति (यदि लागू हो)",
+        "अपेक्षित सहायता का संक्षिप्त विवरण"
+      ]
+    }
+  },
+  {
+    "slug": "right-to-education",
+    "number": "10",
+    "act_reference": "Constitution Article 21A & RTE Act, 2009",
+    "provisions": [
+      "Article 21A (Free and compulsory education for children aged 6 to 14 years)",
+      "Right of Children to Free and Compulsory Education Act, 2009 (Act No. 35 of 2009)"
+    ],
+    "source_ids": [
+      "src-indiacode",
+      "src-nalsa"
+    ],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-27",
+    "keywords": [
+      "rte",
+      "education",
+      "school",
+      "child",
+      "admission",
+      "article 21a",
+      "ಶಿಕ್ಷಣ ಹಕ್ಕು",
+      "ಶಾಲೆ",
+      "शिक्षा का अधिकार",
+      "स्कूल"
+    ],
+    "title": {
+      "en": "Right to Education (RTE)",
+      "kn": "ಶಿಕ್ಷಣದ ಹಕ್ಕು (RTE)",
+      "hi": "शिक्षा का अधिकार (RTE)"
+    },
+    "summary": {
+      "en": "Guarantees free and compulsory elementary education (ages 6–14) and prohibits capitation fees or screening tests during admission.",
+      "kn": "6 ರಿಂದ 14 ವರ್ಷದ ಮಕ್ಕಳಿಗೆ ಉಚಿತ ಮತ್ತು ಕಡ್ಡಾಯ ಪ್ರಾಥಮಿಕ ಶಿಕ್ಷಣದ ಹಕ್ಕನ್ನು ಖಾತರಿಪಡಿಸುತ್ತದೆ.",
+      "hi": "6 से 14 वर्ष के बच्चों को निःशुल्क एवं अनिवार्य प्रारंभिक शिक्षा का अधिकार प्रदान करता है।"
+    },
+    "applies_to": {
+      "en": "Children aged 6 to 14 years residing in India; state-specific private school RTE reservation rules vary — verify current Karnataka Education Department notifications.",
+      "kn": "ಭಾರತದಲ್ಲಿರುವ 6 ರಿಂದ 14 ವರ್ಷದ ಮಕ್ಕಳು (ಖಾಸಗಿ ಶಾಲಾ RTE ಮೀಸಲಾತಿ ನಿಯಮಗಳನ್ನು ಕರ್ನಾಟಕ ಶಿಕ್ಷಣ ಇಲಾಖೆಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ).",
+      "hi": "6 से 14 वर्ष के सभी बच्चे (राज्यवार RTE आरक्षण नियमों की पुष्टि शिक्षा विभाग से करें)।"
+    },
+    "when_relevant": {
+      "en": "Denial of school admission for missing birth certificate, unlawful capitation fees, or school-level discrimination.",
+      "kn": "ದಾಖಲೆ ಕೊರತೆಯಿಂದ ಪ್ರವೇಶ ನಿರಾಕರಣೆ, ಅನಧಿಕೃತ ಶುಲ್ಕ ಅಥವಾ ಶಾಲೆಯಲ್ಲಿ ತಾರತಮ್ಯ.",
+      "hi": "दस्तावेज़ की कमी से प्रवेश से इनकार, अनुचित शुल्क या विद्यालय स्तर पर भेदभाव।"
+    },
+    "examples": {
+      "en": [
+        "Enrolling a child aged 6–14 in a nearby government school without admission fees.",
+        "Reporting unlawful capitation fee demands to the Block Education Officer (BEO)."
+      ],
+      "kn": [
+        "ಸರ್ಕಾರಿ ಶಾಲೆಯಲ್ಲಿ ಶುಲ್ಕವಿಲ್ಲದೆ 6–14 ವರ್ಷದ ಮಗುವಿನ ಪ್ರವೇಶ ಪಡೆಯುವುದು.",
+        "ಅನಧಿಕೃತ ಶುಲ್ಕ ಬೇಡಿಕೆಯನ್ನು ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿ (BEO) ಅವರಿಗೆ ವರದಿ ಮಾಡುವುದು."
+      ],
+      "hi": [
+        "सरकारी विद्यालय में बिना शुल्क 6–14 वर्ष के बच्चे का प्रवेश कराना।",
+        "अनुचित शुल्क मांगने की शिकायत ब्लॉक शिक्षा अधिकारी (BEO) को करना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Approach the local Block Education Officer (BEO) or District Education Officer for unresolved admission complaints.",
+        "Check current Karnataka RTE admission timelines only on official state education portals.",
+        "Seek legal aid guidance via DLSA/15100 if fundamental education rights are denied."
+      ],
+      "kn": [
+        "ಪ್ರವೇಶ ಸಮಸ್ಯೆಗೆ ಸ್ಥಳೀಯ ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿ (BEO) ಅಥವಾ ಜಿಲ್ಲಾ ಶಿಕ್ಷಣಾಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "ಅಧಿಕೃತ ರಾಜ್ಯ ಶಿಕ್ಷಣ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ RTE ವೇಳಾಪಟ್ಟಿ ಪರಿಶೀಲಿಸಿ."
+      ],
+      "hi": [
+        "प्रवेश समस्या हेतु ब्लॉक शिक्षा अधिकारी (BEO) या जिला शिक्षा अधिकारी से संपर्क करें।",
+        "राज्य के आधिकारिक शिक्षा पोर्टल पर RTE तिथियाँ जांचें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Child’s birth certificate or age proof (schools cannot deny elementary admission solely for lack of age proof)",
+        "Residence/income/category proof (if applying under reserved state quota)",
+        "Written copy of school refusal or fee demand (if complaining)"
+      ],
+      "kn": [
+        "ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ (ದಾಖಲೆ ಇಲ್ಲವೆಂದು ಪ್ರಾಥಮಿಕ ಪ್ರವೇಶ ನಿರಾಕರಿಸುವಂತಿಲ್ಲ)",
+        "ನಿವಾಸ/ಆದಾಯ/ವರ್ಗ ಪ್ರಮಾಣಪತ್ರ (ಮೀಸಲು ಕೋಟಾಕ್ಕೆ)",
+        "ಶಾಲೆಯ ಲಿಖಿತ ನಿರಾಕರಣೆ/ಶುಲ್ಕ ರಸೀದಿ"
+      ],
+      "hi": [
+        "बच्चे का जन्म प्रमाणपत्र (केवल इसकी कमी पर प्रवेश नहीं रोका जा सकता)",
+        "निवास/आय/श्रेणी प्रमाणपत्र (आरक्षित कोटा हेतु)",
+        "विद्यालय के लिखित इनकार या शुल्क की प्रति"
+      ]
+    }
+  },
+  {
+    "slug": "arrest-fir-rights",
+    "number": "11",
+    "act_reference": "Constitution Article 22 & Criminal Procedure Framework",
+    "provisions": [
+      "Article 22 (Right to be informed of grounds of arrest, consult a lawyer, and production before a Magistrate within 24 hours)",
+      "Verify current FIR, Zero FIR & arrest-procedure sections under the Bharatiya Nagarik Suraksha Sanhita (BNSS) directly on India Code"
+    ],
+    "source_ids": [
+      "src-indiacode",
+      "src-nalsa",
+      "src-ecourts"
+    ],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-27",
+    "keywords": [
+      "police",
+      "fir",
+      "zero fir",
+      "arrest",
+      "bail",
+      "article 22",
+      "ಪೊಲೀಸ್",
+      "ಬಂಧನ",
+      "पुलिस",
+      "गिरफ्तारी"
+    ],
+    "title": {
+      "en": "Police Interaction, FIR & Arrest Rights",
+      "kn": "ಪೊಲೀಸ್, FIR & ಬಂಧನ ಹಕ್ಕುಗಳು",
+      "hi": "पुलिस, FIR और गिरफ्तारी अधिकार"
+    },
+    "summary": {
+      "en": "Explains basic constitutional safeguards during arrest or filing a police complaint (FIR/Zero FIR), including access to free legal representation.",
+      "kn": "ಪೊಲೀಸ್ ದೂರು (FIR/Zero FIR) ಸಲ್ಲಿಸುವಾಗ ಮತ್ತು ಬಂಧನದ ಸಂದರ್ಭದಲ್ಲಿ ಸಂವಿಧಾನ ನೀಡುವ ಮೂಲಭೂತ ರಕ್ಷಣೆಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ.",
+      "hi": "FIR/Zero FIR दर्ज कराने और गिरफ्तारी के दौरान संविधान द्वारा दिए गए मौलिक अधिकारों की जानकारी।"
+    },
+    "applies_to": {
+      "en": "Every person interacting with police authorities, filing a complaint, or taken into custody in India.",
+      "kn": "ಭಾರತದಲ್ಲಿ ಪೊಲೀಸ್ ದೂರು ನೀಡುವ ಅಥವಾ ವಶಕ್ಕೆ ಪಡೆಯಲ್ಪಟ್ಟ ಪ್ರತಿಯೊಬ್ಬ ವ್ಯಕ್ತಿ.",
+      "hi": "भारत में पुलिस से शिकायत दर्ज कराने या हिरासत में लिए गए प्रत्येक व्यक्ति।"
+    },
+    "when_relevant": {
+      "en": "Filing a cognizable complaint, refusal to register an FIR, arrest of a family member, or needing legal aid during custody.",
+      "kn": "ದೂರು ದಾಖಲಿಸಲು ನಿರಾಕರಣೆ, ಕುಟುಂಬ ಸದಸ್ಯರ ಬಂಧನ ಅಥವಾ ಕಸ್ಟಡಿಯಲ್ಲಿ ವಕೀಲರ ನೆರವು ಬೇಕಾದಾಗ.",
+      "hi": "FIR दर्ज करने से इनकार, परिजन की गिरफ्तारी या हिरासत के दौरान वकील की आवश्यकता।"
+    },
+    "examples": {
+      "en": [
+        "Being informed of the grounds of arrest and having a relative/friend notified.",
+        "Requesting a free copy of the registered FIR and consulting a legal aid advocate if in custody."
+      ],
+      "kn": [
+        "ಬಂಧನದ ಕಾರಣ ತಿಳಿದುಕೊಳ್ಳುವುದು ಮತ್ತು ಕುಟುಂಬದವರಿಗೆ ಮಾಹಿತಿ ನೀಡುವ ಹಕ್ಕು.",
+        "ದಾಖಲಾದ FIR ನ ಉಚಿತ ಪ್ರತಿ ಪಡೆಯುವುದು ಮತ್ತು DLSA ವಕೀಲರ ನೆರವು ಕೋರುವುದು."
+      ],
+      "hi": [
+        "गिरफ्तारी का कारण जानने और परिवार को सूचना दिलाने का अधिकार।",
+        "दर्ज FIR की निःशुल्क प्रति प्राप्त करना और DLSA से वकील मांगना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "In emergencies, dial 112. Request a written copy/acknowledgment whenever submitting a police complaint.",
+        "Persons in custody qualify for free legal services under Section 12 of the LSA Act, 1987 — contact DLSA or dial 15100.",
+        "If police refuse to register a cognizable offence FIR, escalate in writing to senior police officers or consult an advocate/DLSA regarding Magistrate remedies."
+      ],
+      "kn": [
+        "ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ 112 ಗೆ ಕರೆ ಮಾಡಿ. ದೂರು ಸಲ್ಲಿಸಿದಾಗ ಸ್ವೀಕೃತಿ ಪತ್ರ ಪಡೆಯಿರಿ.",
+        "ಕಸ್ಟಡಿಯಲ್ಲಿರುವವರು LSA ಕಾಯ್ದೆ ಕಲಂ 12ರಡಿ ಉಚಿತ ಕಾನೂನು ನೆರವಿಗೆ ಅರ್ಹರು — DLSA / 15100 ಸಂಪರ್ಕಿಸಿ."
+      ],
+      "hi": [
+        "आपातकाल में 112 पर कॉल करें। शिकायत देने पर लिखित पावती लें।",
+        "हिरासत में व्यक्ति LSA अधिनियम धारा 12 के तहत निःशुल्क विधिक सहायता के पात्र हैं — DLSA / 15100 से संपर्क करें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Written complaint summary with dates, place, and facts",
+        "FIR copy / Police acknowledgment receipt (NCR/e-acknowledgment)",
+        "Basic identity proof",
+        "Medical exam report (if injury occurred)"
+      ],
+      "kn": [
+        "ದಿನಾಂಕ, ಸ್ಥಳ ಸಹಿತ ಲಿಖಿತ ದೂರು",
+        "FIR / ಪೊಲೀಸ್ ಸ್ವೀಕೃತಿ ರಸೀದಿ",
+        "ಗುರುತಿನ ಚೀಟಿ",
+        "ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷಾ ವರದಿ (ಗಾಯವಾಗಿದ್ದಲ್ಲಿ)"
+      ],
+      "hi": [
+        "तिथि व स्थान सहित लिखित शिकायत",
+        "FIR / पुलिस पावती रसीद",
+        "पहचान प्रमाण",
+        "मेडिकल रिपोर्ट (चोट लगने पर)"
+      ]
+    }
+  },
+  {
+    "slug": "tenancy-rental",
+    "number": "12",
+    "act_reference": "Rental Agreements, Contract Principles & State Rent Laws",
+    "provisions": [
+      "Written lease/rental agreement terms govern deposit, notice period, rent revision, and repairs",
+      "Verify applicable Karnataka rent control rules & stamp/registration requirements on official state portals"
+    ],
+    "source_ids": [
+      "src-indiacode",
+      "src-kslsa"
+    ],
+    "verification_status": "verified_baseline",
+    "last_verified_at": "2026-12-27",
+    "keywords": [
+      "rent",
+      "tenant",
+      "landlord",
+      "deposit",
+      "eviction",
+      "agreement",
+      "ಬಾಡಿಗೆ",
+      "ಮನೆ ಮಾಲೀಕ",
+      "किराया",
+      "किरायेदार"
+    ],
+    "title": {
+      "en": "Tenancy & Rental Agreement Basics",
+      "kn": "ಬಾಡಿಗೆ & ಒಪ್ಪಂದದ ಮೂಲಭೂತ ಹಕ್ಕುಗಳು",
+      "hi": "किरायेदारी और किराया समझौते की मूल जानकारी"
+    },
+    "summary": {
+      "en": "Practical awareness on written rental agreements, security deposits, notice periods, rent receipts, and lawful eviction procedures for tenants and landlords.",
+      "kn": "ಬಾಡಿಗೆ ಒಪ್ಪಂದ, ಭದ್ರತಾ ಠೇವಣಿ, ನೋಟಿಸ್ ಅವಧಿ, ರಸೀದಿಗಳು ಮತ್ತು ಕಾನೂನುಬದ್ಧ ಮನೆ ಖಾಲಿ ಪ್ರಕ್ರಿಯೆಯ ಮೂಲಭೂತ ಅರಿವು.",
+      "hi": "किराया समझौते, सिक्योरिटी डिपॉज़िट, नोटिस अवधि, रसीदों और वैध निष्कासन प्रक्रिया की व्यावहारिक जानकारी।"
+    },
+    "applies_to": {
+      "en": "Residential tenants, paying guests, and landlords entering into rental arrangements in Bengaluru and across Karnataka.",
+      "kn": "ಬೆಂಗಳೂರು ಮತ್ತು ಕರ್ನಾಟಕದಲ್ಲಿ ಬಾಡಿಗೆ ಒಪ್ಪಂದ ಮಾಡಿಕೊಳ್ಳುವ ಬಾಡಿಗೆದಾರರು ಮತ್ತು ಮನೆ ಮಾಲೀಕರು.",
+      "hi": "बेंगलुरु व कर्नाटक में किराया समझौता करने वाले किरायेदार और मकान मालिक।"
+    },
+    "when_relevant": {
+      "en": "Withheld security deposit after vacating, abrupt eviction threats, missing rent receipts, or sudden utility disconnection.",
+      "kn": "ಮನೆ ಖಾಲಿ ಮಾಡಿದ ನಂತರ ಠೇವಣಿ (Deposit) ಹಿಂತಿರುಗಿಸದಿರುವುದು, ತಕ್ಷಣ ಖಾಲಿ ಮಾಡುವ ಬೆದರಿಕೆ ಅಥವಾ ರಸೀದಿ ನೀಡದಿರುವುದು.",
+      "hi": "मकान खाली करने पर डिपॉज़िट न लौटाना, अचानक खाली करने की धमकी या रसीद न मिलना।"
+    },
+    "examples": {
+      "en": [
+        "Taking dated move-in/move-out photos to prevent unfair repair deductions from security deposits.",
+        "Paying rent via bank transfer/UPI so a verifiable receipt trail always exists."
+      ],
+      "kn": [
+        "ಠೇವಣಿ ಕಡಿತ ತಡೆಯಲು ಮನೆಗೆ ಬರುವಾಗ ಮತ್ತು ಬಿಡುವಾಗ ಫೋಟೋಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದು.",
+        "ದಾಖಲೆಗಾಗಿ ಬ್ಯಾಂಕ್/UPI ಮೂಲಕ ಬಾಡಿಗೆ ಪಾವತಿಸುವುದು."
+      ],
+      "hi": [
+        "डिपॉज़िट कटौती विवाद से बचने हेतु प्रवेश व निकासी के समय तारीख़ सहित फोटो लेना।",
+        "बैंक/UPI से किराया भुगतान कर लिखित प्रमाण रखना।"
+      ]
+    },
+    "next_steps": {
+      "en": [
+        "Always sign a clear written rental agreement specifying deposit refund timeline, notice period, and painting/repair terms.",
+        "Keep digital payment proofs and send written notices (email/registered post) before vacating or raising disputes.",
+        "For unresolved deposit or eviction disputes, seek conciliation/legal aid advice from DLSA (15100) or a civil advocate."
+      ],
+      "kn": [
+        "ಠೇವಣಿ ಮರುಪಾವತಿ, ನೋಟಿಸ್ ಅವಧಿ ಮತ್ತು ದುರಸ್ತಿ ನಿಯಮಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆದ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿ.",
+        "ಬ್ಯಾಂಕ್ ಪಾವತಿ ದಾಖಲೆ ಮತ್ತು ಲಿಖಿತ ನೋಟಿಸ್‌ಗಳನ್ನು ಜೋಪಾನವಾಗಿಡಿ.",
+        "ಪರಿಹಾರವಾಗದ ವಿವಾದಗಳಿಗೆ DLSA (15100) ಅಥವಾ ವಕೀಲರ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      ],
+      "hi": [
+        "डिपॉज़िट वापसी, नोटिस अवधि और मरम्मत शर्तों सहित लिखित किराया समझौता अवश्य करें।",
+        "ऑनलाइन भुगतान प्रमाण और लिखित नोटिस सुरक्षित रखें।",
+        "विवाद न सुलझने पर DLSA (15100) या अधिवक्ता से परामर्श लें।"
+      ]
+    },
+    "documents": {
+      "en": [
+        "Signed rental / lease agreement",
+        "Bank transfer / UPI rent & security deposit receipts",
+        "Move-in / move-out photos & utility meter readings",
+        "Written move-out notice / emails with landlord or tenant"
+      ],
+      "kn": [
+        "ಸಹಿ ಮಾಡಿದ ಬಾಡಿಗೆ ಒಪ್ಪಂದ",
+        "ಬ್ಯಾಂಕ್ / UPI ಬಾಡಿಗೆ & ಠೇವಣಿ ರಸೀದಿಗಳು",
+        "ಮನೆ ಪ್ರವೇಶ/ನಿರ್ಗಮನ ಫೋಟೋಗಳು",
+        "ಲಿಖಿತ ನೋಟಿಸ್/ಇಮೇಲ್ ಪ್ರತಿಗಳು"
+      ],
+      "hi": [
+        "हस्ताक्षरित किराया समझौता",
+        "बैंक / UPI किराया व डिपॉज़िट रसीदें",
+        "प्रवेश व निकासी फोटो",
+        "लिखित नोटिस / ईमेल प्रतियाँ"
       ]
     }
   }

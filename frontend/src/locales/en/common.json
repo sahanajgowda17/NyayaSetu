@@ -1,0 +1,342 @@
+{
+  "utility": {
+    "initiative": "Legal Awareness Initiative · Karnataka Focus (Bengaluru Urban & Rural)",
+    "skipToContent": "Skip to main content",
+    "textSize": "Text size",
+    "language": "Language"
+  },
+  "brand": {
+    "name": "NyayaSetu",
+    "nativeTag": "Bridging Citizens & Justice",
+    "subtitle": "Privacy-First Legal Aid & Rights Awareness Portal",
+    "helplineLabel": "NALSA Legal Aid Helpline",
+    "helplineSub": "Verify active availability locally",
+    "emergencyLabel": "Emergency"
+  },
+  "nav": {
+    "home": "Home",
+    "rights": "Know Your Rights",
+    "legalAid": "Free Legal Aid",
+    "navigator": "Guided Help",
+    "assistant": "AI Assistant",
+    "vault": "Document Vault",
+    "menu": "Menu",
+    "close": "Close menu"
+  },
+  "notice": {
+    "tag": "Public Awareness Notice",
+    "text": "NyayaSetu provides legal awareness and informational guidance only — it does not provide professional legal advice or replace a qualified advocate. Know Your Rights, Legal Aid Map & Directory, Guided Navigator, and Voice-Enabled Assistant are ready."
+  },
+  "hero": {
+    "eyebrow": "Article 39A · Constitution of India",
+    "title": "Making legal rights understandable, accessible, and secure for everyone.",
+    "subtitle": "Find verified rights information, district-wise free legal aid pathways and court locations across Karnataka, document checklists, and voice-enabled guidance in English, Kannada, and Hindi.",
+    "searchLabel": "Search legal rights, topics, or official procedures",
+    "searchPlaceholder": "Search RTI, unpaid salary, cyber fraud, senior citizens, domestic violence...",
+    "searchButton": "Search",
+    "quickTopicsLabel": "Common searches:",
+    "quickTopics": {
+      "rti": "RTI Application",
+      "labour": "Unpaid Wages",
+      "dv": "Domestic Violence",
+      "consumer": "Consumer Complaint",
+      "aid": "Free Legal Aid"
+    },
+    "panelTitle": "Citizen Quick Services",
+    "panelSubtitle": "No login or personal data required",
+    "actions": {
+      "rightsTitle": "Know Your Rights",
+      "rightsDesc": "12 essential legal topics in plain language",
+      "aidTitle": "Find Free Legal Aid & Map",
+      "aidDesc": "KSLSA, DLSA & court locations in Bengaluru",
+      "navigatorTitle": "Guided Help Navigator",
+      "navigatorDesc": "Step-by-step rights & checklist wizard",
+      "assistantTitle": "AI & Voice Assistant",
+      "assistantDesc": "Speak or type in EN, Kannada & Hindi"
+    }
+  },
+  "scope": {
+    "constitutional": "Constitutional Basis",
+    "constitutionalValue": "Article 39A",
+    "coverage": "Initial Geography",
+    "coverageValue": "Bengaluru Urban & Rural",
+    "languages": "Languages & Voice",
+    "languagesValue": "EN · ಕನ್ನಡ · हिन्दी",
+    "privacy": "Citizen Access",
+    "privacyValue": "No Login Required",
+    "accuracy": "Information Standard",
+    "accuracyValue": "Source-Verified"
+  },
+  "rights": {
+    "eyebrow": "Know Your Rights",
+    "title": "Explore Your Fundamental & Legal Rights",
+    "subtitle": "Every rights page presents plain-language explanations, relevant statutory provisions, practical steps, document checklists, official links, and last verification dates.",
+    "viewAll": "View all 12 legal guides",
+    "statusScope": "Source-Linked Guide",
+    "sourceLabel": "Official Reference",
+    "readMore": "Open overview",
+    "items": {
+      "rti": {
+        "title": "Right to Information (RTI)",
+        "desc": "How citizens can request official records and public information from government departments."
+      },
+      "labour": {
+        "title": "Labour & Wage Rights",
+        "desc": "Information on minimum wages, unpaid salaries, workplace safety, and official labour authorities."
+      },
+      "domestic-violence": {
+        "title": "Protection from Domestic Violence",
+        "desc": "Support mechanisms, protection orders, shelter options, and legal remedies under PWDVA, 2005."
+      },
+      "consumer": {
+        "title": "Consumer Rights",
+        "desc": "Remedies for defective goods, unfair trade practices, and service disputes under the 2019 Act."
+      },
+      "property-land": {
+        "title": "Property & Land Rights",
+        "desc": "Awareness on land records, mutation documents, tenancy basics, and joint titling resources."
+      },
+      "fundamental-rights": {
+        "title": "Fundamental Rights",
+        "desc": "Constitutional protections guaranteed under Part III of the Constitution of India."
+      },
+      "free-legal-aid": {
+        "title": "Free Legal Aid Rights",
+        "desc": "Legal Services Authorities Act framework providing free legal assistance to eligible citizens."
+      }
+    }
+  },
+  "aid": {
+    "eyebrow": "Karnataka Focus · Free Legal Services",
+    "title": "Connect with Official Legal Aid Authorities",
+    "subtitle": "Under the Legal Services Authorities Act, 1987, free legal services are delivered through a statutory national-to-taluk network with verified Bengaluru court locations.",
+    "cta": "Open Legal Aid Directory & Map",
+    "verifyPromiseTitle": "Strict Verification Policy",
+    "verifyPromiseText": "Addresses, phone numbers, and map coordinates are published from official NALSA, KSLSA, and eCourts/DCourts sources with last-verified dates. Items awaiting confirmation remain clearly labeled.",
+    "tiers": {
+      "nalsa": "National Legal Services Authority (NALSA)",
+      "kslsa": "Karnataka State Legal Services Authority (KSLSA)",
+      "dlsa": "District Legal Services Authorities — Bengaluru Urban & Rural",
+      "tlsc": "Taluk Legal Services Committees & Lok Adalat"
+    }
+  },
+  "how": {
+    "eyebrow": "How NyayaSetu Works",
+    "title": "From Everyday Problem to Official Next Step",
+    "subtitle": "Designed for simplicity, voice access, low-bandwidth mobile devices, and zero unnecessary data collection.",
+    "steps": {
+      "s1Title": "Select Your Concern",
+      "s1Desc": "Choose a general topic or search in everyday English, Kannada, or Hindi without sharing personal identifiers.",
+      "s2Title": "Read Verified Rights",
+      "s2Desc": "Understand applicable legal provisions in plain language with traceable official source citations.",
+      "s3Title": "Prepare Your Checklist",
+      "s3Desc": "Review the general documents that are commonly helpful before visiting an authority or legal aid desk.",
+      "s4Title": "Reach Official Support",
+      "s4Desc": "Locate your district court / DLSA / KSLSA office on the map or call a verified official helpline."
+    }
+  },
+  "security": {
+    "eyebrow": "AI Assistance & Zero-Trust Privacy",
+    "title": "Built with Privacy & Accountability First",
+    "subtitle": "NyayaSetu separates verified public legal knowledge from optional private citizen tools.",
+    "aiTitle": "Voice & RAG AI Legal Assistant",
+    "aiPoints": [
+      "Supports voice input (speech-to-text) and read-aloud replies in EN, Kannada & Hindi.",
+      "Answers only from verified, source-tagged legal documents — refuses to guess.",
+      "Displays official source links, last-verified dates, and uncertainty notes.",
+      "Protected by an AI Privacy Firewall that redacts sensitive IDs and blocks prompt injection."
+    ],
+    "aiCta": "Open AI & Voice Assistant",
+    "vaultTitle": "Optional Zero-Trust Document Vault",
+    "vaultPoints": [
+      "Public portal requires zero account registration and stores no case narratives.",
+      "Optional encrypted vault isolates private documents using envelope encryption.",
+      "Administrators cannot automatically view citizens' private uploaded files.",
+      "Short-lived, revocable sharing links include full audit logs and consent prompts."
+    ],
+    "vaultCta": "Open Document Vault"
+  },
+  "helplines": {
+    "eyebrow": "Official Public Helplines",
+    "title": "Important Helpline Numbers & Primary Legal Sources",
+    "subtitle": "Always confirm active service hours and regional availability directly on official government portals.",
+    "nalsa": "Legal Aid Helpline",
+    "emergency": "All-in-One Emergency",
+    "women": "Women Helpline",
+    "cyber": "Cyber Crime Helpline",
+    "senior": "Senior Citizen Helpline",
+    "verifyNote": "Verify active status via official portal",
+    "colNumber": "Helpline",
+    "colService": "Service",
+    "colAuthority": "Authority",
+    "colSource": "Official Source",
+    "portalsTitle": "Primary Official Government Portals"
+  },
+  "footer": {
+    "mission": "A privacy-first legal awareness and legal aid navigation platform aligned with Article 39A and SDG 16 (Peace, Justice and Strong Institutions).",
+    "quickLinks": "Portal Navigation",
+    "officialPortals": "Official Sources",
+    "legalNoticeTitle": "Disclaimer & Privacy Notice",
+    "legalNoticeText": "NyayaSetu is an informational community-impact project (RNSIT Dept. of CSE — Cyber Security, Course 25BCBPR308). It is not an official government website, does not use the State Emblem of India, and does not provide professional legal advice.",
+    "copyright": "NyayaSetu Project · Community Impact Initiative · Bengaluru, Karnataka",
+    "updated": "Verified Public-Service Build · EN / ಕನ್ನಡ / हिन्दी"
+  },
+  "stub": {
+    "phaseBadge": "Planned Milestone",
+    "backHome": "Return to Homepage",
+    "disclaimerTitle": "Accuracy First — No Placeholder Legal Data",
+    "disclaimerBody": "To uphold NyayaSetu's strict accuracy rule, this module is intentionally free of fabricated legal sections, fictional office addresses, or fake API responses.",
+    "officialLinkPrompt": "In the meantime, verify official information directly at:"
+  },
+  "badges": {
+    "needsVerification": "Needs Verification",
+    "officialPortal": "Official Portal Source",
+    "sourceBaseline": "Source-Linked Guide"
+  },
+  "rightsPage": {
+    "eyebrow": "Verified Legal Awareness Guide",
+    "title": "Know Your Rights",
+    "subtitle": "Plain-language guides covering 12 essential Indian and Karnataka legal rights — with statutory provisions, examples, document checklists, and official government links.",
+    "searchPlaceholder": "Search RTI, salary, cyber fraud, senior citizens, arrest, ಪಹಣಿ, घरेलू हिंसा...",
+    "showing": "Showing {{count}} of {{total}} legal rights guides",
+    "externalNote": "Always confirm latest amendments on India Code",
+    "emptyTitle": "No matching legal rights found for “{{query}}”.",
+    "emptyHint": "Try terms like RTI, wages, cyber crime, senior citizens, education, FIR, consumer, land, or legal aid.",
+    "clearFilter": "Clear filter",
+    "officialSource": "Official Source",
+    "readGuide": "Read guide & checklist",
+    "loading": "Loading legal rights guides…"
+  },
+  "rightDetail": {
+    "back": "Back to Know Your Rights",
+    "print": "Print guide & checklist",
+    "rightLabel": "GUIDE",
+    "notFoundTitle": "Legal topic not found",
+    "notFoundBody": "This rights guide does not exist in the current verified catalogue.",
+    "dvAlert": "Immediate safety first: If anyone is in physical danger right now, call Emergency 112 or Women Helpline 181 immediately.",
+    "provisions": "Relevant Law & Constitutional Provisions",
+    "appliesTo": "Who It Applies To",
+    "whenRelevant": "When It May Be Relevant",
+    "examples": "Practical Everyday Examples",
+    "nextSteps": "Possible Official Next Steps",
+    "checklistTitle": "Useful Document Checklist",
+    "checklistNote": "Checkboxes stay strictly in your browser — nothing is uploaded or saved.",
+    "sourcesTitle": "Official Government Sources",
+    "portalChecked": "Portal checked",
+    "needHelpTitle": "Need Human Legal Support?",
+    "needHelpBody": "This guide provides general awareness only, not legal advice. Contact a qualified advocate or check official free legal aid authorities.",
+    "findAidBtn": "Find Free Legal Aid & Map"
+  },
+  "legalAidPage": {
+    "eyebrow": "Legal Services Authorities Act, 1987 · Karnataka",
+    "title": "Find Free Legal Aid & Court Locations",
+    "subtitle": "Locate official KSLSA, DLSA Bengaluru Urban & Rural, High Court of Karnataka, and Lok Adalat authorities — with interactive map pins and official contacts.",
+    "policyPrefix": "Verification Standard:",
+    "policyBody": "Published addresses, phone numbers, and map coordinates reference official NALSA, KSLSA, and eCourts/DCourts sources. Confirm office hours and room numbers before visiting.",
+    "stateLabel": "State",
+    "stateKarnataka": "Karnataka (Bengaluru Focus)",
+    "districtLabel": "District",
+    "districtAll": "All Areas (+ State & National)",
+    "typeLabel": "Authority Type",
+    "typeAll": "All Authorities & Courts",
+    "searchLabel": "Search Offices",
+    "searchPlaceholder": "Search KSLSA, DLSA, High Court, Nyaya Degula...",
+    "empty": "No offices match your filters. Reset filters to view all legal aid centers and courts.",
+    "helplineRef": "National Helpline",
+    "address": "Official Address",
+    "phoneEmail": "Phone / Email",
+    "mapPin": "Location & Directions",
+    "needsVerifyPortal": "Verify address on official portal",
+    "pendingCoord": "Pending coordinate verification",
+    "verifyAt": "Official Source:",
+    "mapTitle": "Interactive Legal Aid & Courts Map (Bengaluru)",
+    "mapSubtitle": "Powered by free OpenStreetMap — click any marker for address, phone, and directions.",
+    "useMyLocation": "Find Nearest to Me",
+    "locating": "Finding your location…",
+    "locationPrivacyNote": "Your location stays strictly inside your browser — it is never sent to any server.",
+    "locationDenied": "Location permission denied or unavailable. You can still browse all pins on the map.",
+    "directions": "Directions",
+    "distanceKm": "{{km}} km away",
+    "viewOnMap": "Show on map"
+  },
+  "navigatorPage": {
+    "eyebrow": "Anonymous · No Login Needed · Step-by-Step Guide",
+    "title": "Guided Legal Help Navigator",
+    "subtitle": "Answer simple, non-sensitive questions in 8 quick steps to discover potentially relevant rights, a printable document checklist, and nearby legal aid offices.",
+    "stepPrefix": "Step",
+    "steps": {
+      "category": "Category",
+      "context": "Questions",
+      "rights": "Rights",
+      "explanation": "Summary",
+      "checklist": "Checklist",
+      "district": "District",
+      "aid": "Legal Aid",
+      "next": "Next Steps"
+    },
+    "dangerTitle": "Immediate Safety Priority",
+    "dangerBody": "If anyone is in physical danger right now, please call Emergency 112 or Women Helpline 181 immediately.",
+    "s1Title": "1. What issue would you like guidance on?",
+    "s1Hint": "Select one general topic below. Do not enter names, phone numbers, or private details.",
+    "s2Title": "2. General Context Questions",
+    "s2Hint": "These answers stay inside your browser tab only to organize your checklist.",
+    "s3Title": "3. Potentially Relevant Rights & Laws",
+    "s3Hint": "Based on your topic, these legal areas may apply. Confirm eligibility with a qualified legal aid authority.",
+    "openFullRight": "Open full rights guide",
+    "s4Title": "4. Plain-Language Summary",
+    "whenApplies": "When it applies:",
+    "s5Title": "5. Helpful Document Checklist",
+    "s5Hint": "Commonly useful documents to keep ready. Do not upload private documents here.",
+    "s6Title": "6. Select Your District",
+    "s6Hint": "Used only to show relevant legal aid offices and court locations.",
+    "s7Title": "7. Matching Legal Aid Authorities",
+    "s7Hint": "Includes official verified offices and helpline 15100.",
+    "s8Title": "8. Recommended Official Next Steps",
+    "printBtn": "Print summary",
+    "disclaimer": "Important Disclaimer: This navigator offers general legal awareness only. It cannot certify legal aid eligibility or promise any legal outcome.",
+    "prev": "Previous Step",
+    "reset": "Start Over",
+    "next": "Next Step",
+    "openDirectory": "Open Map & Directory",
+    "yes": "Yes",
+    "no": "No",
+    "unsure": "Unsure"
+  },
+  "assistantPage": {
+    "eyebrow": "Voice & Text · RAG-Grounded · AI Privacy Firewall",
+    "title": "AI Legal & Voice Assistant",
+    "subtitle": "Speak or type your question in English, Kannada, or Hindi. Redacts sensitive IDs before processing, cites verified legal sources, and refuses to guess.",
+    "privacyRule": "Privacy rule: Do not enter Aadhaar numbers, PAN, bank account numbers, mobile numbers, or real names. Our AI Privacy Firewall automatically redacts common IDs before retrieval.",
+    "questionLabel": "Ask a general legal awareness question",
+    "placeholder": "Example: How do I file an RTI if a government office hasn't replied to my application?",
+    "consentText": "I understand this is informational guidance (not legal advice) and consent to sending my redacted question to the NyayaSetu AI service.",
+    "submit": "Ask Assistant",
+    "submitting": "Checking verified sources…",
+    "offlineTitle": "AI Server Currently Offline",
+    "openRightsInstead": "Browse Know Your Rights guides instead →",
+    "safeguardsTitle": "Pipeline Safeguards",
+    "nlpTitle": "NLP & Model Training",
+    "voice": {
+      "speakBtn": "Speak Question",
+      "stopListening": "Stop Listening",
+      "listening": "Listening… speak clearly in your selected language",
+      "unsupported": "Voice input is not supported in this browser. Try Chrome or Edge on desktop/Android.",
+      "readAloud": "Listen to Answer",
+      "stopSpeaking": "Stop Audio",
+      "micError": "Microphone access denied or unavailable. Check browser permissions and try again."
+    }
+  },
+  "vaultPage": {
+    "eyebrow": "Optional · Zero-Trust · Encrypted Storage",
+    "title": "Zero-Trust Document Vault",
+    "subtitle": "You never need an account to explore legal rights or find free legal aid. This optional module lets citizens organize personal records privately with AES-256-GCM envelope encryption and revocable sharing.",
+    "checkerEyebrow": "Interactive Security Check (100% Local in Browser)",
+    "checkerTitle": "Test File Signature & Size Validation",
+    "checkerDesc": "Select any file to verify how NyayaSetu inspects leading magic bytes (PDF, PNG, JPEG) and enforces the 5 MB cap before allowing upload. Your file is not uploaded or transmitted anywhere.",
+    "inspectBtn": "Inspect Local File",
+    "categoriesTitle": "Supported Private Document Categories",
+    "safeguardsTitle": "Zero-Trust Safeguards",
+    "shareLimitTitle": "Important Sharing Limitation",
+    "shareLimitBody": "Short-lived share links (max 7 days) store only a SHA-256 token hash and can be revoked anytime. However, revocation cannot erase copies already downloaded, saved, or photographed by a recipient."
+  }
+}
