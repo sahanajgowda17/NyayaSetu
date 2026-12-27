@@ -1,6 +1,5 @@
-# Render Blueprint for NyayaSetu Main Backend API (Phase 3 & 5)
-# Set secret env vars (MONGODB_URI, JWT_SECRET, CORS_ORIGIN, VAULT_MASTER_KEY)
-# inside the Render Dashboard — NEVER hardcode secrets in this file.
+# Render Blueprint for NyayaSetu Backend API + AI Service
+# Set all secret env vars (sync: false) inside the Render Dashboard — NEVER commit real values.
 services:
   - type: web
     name: nyayasetu-api
@@ -15,6 +14,10 @@ services:
         value: production
       - key: JWT_EXPIRES_IN
         value: 30m
+      - key: JWT_REFRESH_EXPIRES_DAYS
+        value: "7"
+      - key: CLAMAV_REQUIRED
+        value: "true"
       - key: MONGODB_URI
         sync: false
       - key: JWT_SECRET
@@ -22,4 +25,42 @@ services:
       - key: VAULT_MASTER_KEY
         sync: false
       - key: CORS_ORIGIN
+        sync: false
+      - key: S3_ENDPOINT
+        sync: false
+      - key: S3_REGION
+        sync: false
+      - key: S3_BUCKET
+        sync: false
+      - key: S3_ACCESS_KEY
+        sync: false
+      - key: S3_SECRET_KEY
+        sync: false
+      - key: CLAMAV_HOST
+        sync: false
+
+  - type: web
+    name: nyayasetu-ai-service
+    runtime: python
+    rootDir: ai-service
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: CORS_ORIGINS
+        sync: false
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: EMBEDDING_MODEL
+        value: intfloat/multilingual-e5-small
+      - key: LLM_API_BASE_URL
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL_NAME
         sync: false

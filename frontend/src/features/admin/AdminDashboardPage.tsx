@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { ShieldCheck, Lock, LogOut, AlertTriangle, Database } from 'lucide-react';
+import { API_BASE_URL } from '../../lib/runtimeConfig';
 
 interface AdminUser {
   id: string;
@@ -15,11 +16,10 @@ interface AdminMetrics {
   recentSecurityEvents: number;
 }
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? 'http://localhost:5000';
-
 export function AdminDashboardPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [totpCode, setTotpCode] = useState('');
   const [user, setUser] = useState<AdminUser | null>(null);
   const [metrics, setMetrics] = useState<AdminMetrics | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -27,14 +27,21 @@ export function AdminDashboardPage() {
 
   async function handleLogin(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (!API_BASE_URL) {
+      setError('No backend API URL (VITE_API_BASE_URL) is configured for this static deployment.');
+      return;
+    }
     setError(null);
     setSubmitting(true);
     try {
-      const res = await fetch(`${API_BASE}/api/v1/auth/login`, {
+      const payload = totpCode.trim()
+        ? { email, password, totp_code: totpCode.trim() }
+        : { email, password };
+      const res = await fetch(`${API_BASE_URL}/api/v1/auth/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify(payload),
       });
       const body = (await res.json()) as { user?: AdminUser; error?: string };
       if (!res.ok || !body.user) {
@@ -43,8 +50,9 @@ export function AdminDashboardPage() {
       }
       setUser(body.user);
       setPassword('');
+      setTotpCode('');
 
-      const overviewRes = await fetch(`${API_BASE}/api/v1/admin/overview`, {
+      const overviewRes = await fetch(`${API_BASE_URL}/api/v1/admin/overview`, {
         credentials: 'include',
       });
       if (overviewRes.ok) {
@@ -53,7 +61,7 @@ export function AdminDashboardPage() {
       }
     } catch {
       setError(
-        `Cannot reach backend API at ${API_BASE}. Start the Express backend and configure MONGODB_URI in backend/.env first.`
+        `Cannot reach backend API at ${API_BASE_URL}. Start the Express backend and configure MONGODB_URI in backend/.env first.`
       );
     } finally {
       setSubmitting(false);
@@ -62,10 +70,12 @@ export function AdminDashboardPage() {
 
   async function handleLogout() {
     try {
-      await fetch(`${API_BASE}/api/v1/auth/logout`, {
-        method: 'POST',
-        credentials: 'include',
-      });
+      if (API_BASE_URL) {
+        await fetch(`${API_BASE_URL}/api/v1/auth/logout`, {
+          method: 'POST',
+          credentials: 'include',
+        });
+      }
     } finally {
       setUser(null);
       setMetrics(null);
@@ -98,8 +108,14 @@ export function AdminDashboardPage() {
               Staff Sign-In
             </h2>
             <p className="mt-1 text-xs text-ink-600">
-              Authenticates against <code>{API_BASE}/api/v1/auth/login</code> using
-              HttpOnly SameSite=Strict session cookies.
+              {API_BASE_URL ? (
+                <>
+                  Authenticates against <code>{API_BASE_URL}/api/v1/auth/login</code> using
+                  HttpOnly SameSite=Strict session cookies and TOTP MFA.
+                </>
+              ) : (
+                <>Static deployment mode — set <code>VITE_API_BASE_URL</code> to connect to your Express API.</>
+              )}
             </p>
 
             {error && (
@@ -150,9 +166,28 @@ export function AdminDashboardPage() {
                 />
               </div>
 
+              <div>
+                <label
+                  htmlFor="admin-totp"
+                  className="block text-xs font-semibold uppercase tracking-wider text-ink-600"
+                >
+                  Authenticator Code (MFA, if enrolled)
+                </label>
+                <input
+                  id="admin-totp"
+                  type="text"
+                  inputMode="numeric"
+                  maxLength={6}
+                  placeholder="6-digit TOTP code"
+                  value={totpCode}
+                  onChange={(e) => setTotpCode(e.target.value)}
+                  className="mt-1 w-full rounded-md border border-ivory-300 px-3 py-2 text-sm text-ink-900"
+                />
+              </div>
+
               <button
                 type="submit"
-                disabled={submitting}
+                disabled={submitting || !API_BASE_URL}
                 className="btn-primary w-full disabled:opacity-60"
               >
                 {submitting ? 'Verifying…' : 'Sign In Securely'}

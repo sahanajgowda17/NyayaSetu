@@ -1,5 +1,5 @@
 services:
-  # Vector database for verified legal document chunks (Phase 4)
+  # Vector database for verified legal document chunks (Phase 2 AI / RAG)
   qdrant:
     image: qdrant/qdrant:latest
     container_name: nyayasetu-qdrant
@@ -9,9 +9,15 @@ services:
       - "127.0.0.1:6334:6334"
     volumes:
       - qdrant_storage:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nyayasetu_internal
 
-  # Private S3-compatible object storage for optional Document Vault (Phase 5)
-  # Note: Console & API are bound strictly to localhost (127.0.0.1) during local dev.
+  # Private S3-compatible object storage for optional Document Vault (never public ACL)
   minio:
     image: minio/minio:latest
     container_name: nyayasetu-minio
@@ -25,6 +31,33 @@ services:
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-ChangeMeStrongLocalPass!2026}
     volumes:
       - minio_storage:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    networks:
+      - nyayasetu_internal
+
+  # ClamAV malware scanner daemon (TCP INSTREAM on port 3310)
+  clamav:
+    image: clamav/clamav:stable
+    container_name: nyayasetu-clamav
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3310:3310"
+    healthcheck:
+      test: ["CMD", "clamdcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+    networks:
+      - nyayasetu_internal
+
+networks:
+  nyayasetu_internal:
+    driver: bridge
 
 volumes:
   qdrant_storage:

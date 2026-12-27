@@ -178,6 +178,13 @@ export function LegalAidDirectoryPage() {
               lang={lang}
               focusedOfficeId={focusedOfficeId}
               userCoords={userCoords}
+              labels={{
+                verifyAddress: t('legalAidPage.needsVerifyPortal'),
+                openDirections: t('legalAidPage.directions'),
+                telLabel: t('legalAidPage.phoneEmail'),
+                yourLocation: t('legalAidPage.locationPrivacyNote'),
+                ariaLabel: t('legalAidPage.mapTitle'),
+              }}
               onSelectOffice={setFocusedOfficeId}
             />
           )}

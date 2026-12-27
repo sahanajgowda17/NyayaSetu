@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
+import { AI_API_BASE_URL } from '../../lib/runtimeConfig';
 
 interface SourceCitation {
   title: string;
@@ -53,10 +54,6 @@ const VOICE_LANG_MAP: Record<'en' | 'kn' | 'hi', string> = {
   kn: 'kn-IN',
   hi: 'hi-IN',
 };
-
-const AI_API_BASE =
-  (import.meta.env.VITE_AI_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ??
-  'http://127.0.0.1:8000';
 
 export function AssistantPage() {
   const { t, i18n } = useTranslation();
@@ -153,8 +150,16 @@ export function AssistantPage() {
     setError(null);
     setResponse(null);
 
+    if (!AI_API_BASE_URL) {
+      setError(
+        'This static GitHub Pages deployment does not connect to a localhost AI server. Set VITE_AI_API_BASE_URL to your deployed HTTPS FastAPI AI service to enable live RAG answers, or use Know Your Rights and voice input locally.'
+      );
+      setLoading(false);
+      return;
+    }
+
     try {
-      const res = await fetch(`${AI_API_BASE}/v1/ask`, {
+      const res = await fetch(`${AI_API_BASE_URL}/v1/ask`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -172,7 +177,7 @@ export function AssistantPage() {
       setResponse(data);
     } catch {
       setError(
-        `AI Legal Assistant service is not reachable at ${AI_API_BASE}. Start Qdrant (docker compose up -d qdrant) and FastAPI (uvicorn app.main:app --port 8000) after installing Python 3.12.`
+        `AI Legal Assistant service is not reachable at ${AI_API_BASE_URL}. Start Qdrant and FastAPI, or check CORS_ORIGINS.`
       );
     } finally {
       setLoading(false);
@@ -316,11 +321,29 @@ export function AssistantPage() {
             )}
 
             {response && (
-              <article className="mt-6 rounded-md border-t-4 border-t-gold-600 bg-white p-6 shadow-civic">
+              <article
+                className={`mt-6 rounded-md border-t-4 bg-white p-6 shadow-civic ${
+                  response.status === 'urgent_escalation'
+                    ? 'border-t-civic-red ring-1 ring-civic-red/30'
+                    : response.status === 'blocked_injection'
+                    ? 'border-t-civic-red'
+                    : response.status === 'abstained'
+                    ? 'border-t-civic-amber'
+                    : 'border-t-gold-600'
+                }`}
+              >
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-ivory-200 pb-3">
                   <div className="flex items-center gap-2 text-sm font-bold text-navy-900">
                     <Bot className="h-4 w-4 text-gold-700" aria-hidden="true" />
-                    <span>Topic: {response.predicted_topic}</span>
+                    <span>
+                      {response.status === 'urgent_escalation'
+                        ? 'Urgent Safety Escalation (112 / 181 / 15100)'
+                        : response.status === 'blocked_injection'
+                        ? 'Blocked by AI Privacy Firewall'
+                        : response.status === 'abstained'
+                        ? 'Insufficient Verified Evidence (Abstained)'
+                        : `Topic: ${response.predicted_topic}`}
+                    </span>
                   </div>
                   <div className="flex items-center gap-2">
                     <button

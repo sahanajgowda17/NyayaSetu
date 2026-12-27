@@ -4,18 +4,23 @@ import 'leaflet/dist/leaflet.css';
 import type { LegalAidOffice } from '../../types/legal';
 import { pickLang } from '../../types/legal';
 
+interface MapLabels {
+  verifyAddress: string;
+  openDirections: string;
+  telLabel: string;
+  yourLocation: string;
+  ariaLabel: string;
+}
+
 interface LegalAidMapProps {
   offices: LegalAidOffice[];
   lang: string;
   focusedOfficeId: string | null;
   userCoords: { lat: number; lng: number } | null;
+  labels: MapLabels;
   onSelectOffice: (officeId: string) => void;
 }
 
-/**
- * Custom inline SVG marker icon so Leaflet works reliably under any subpath
- * (e.g. GitHub Pages /NyayaSetu/) without broken PNG asset paths.
- */
 function createCivicIcon(active: boolean) {
   const fill = active ? '#9E772C' : '#0B2545';
   const svg = `
@@ -46,6 +51,7 @@ export function LegalAidMap({
   lang,
   focusedOfficeId,
   userCoords,
+  labels,
   onSelectOffice,
 }: LegalAidMapProps) {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -58,7 +64,6 @@ export function LegalAidMap({
       typeof o.lat === 'number' && typeof o.lng === 'number'
   );
 
-  // Initialize map once
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
     const map = L.map(containerRef.current, {
@@ -82,7 +87,6 @@ export function LegalAidMap({
     };
   }, []);
 
-  // Update markers whenever filtered offices, language, or user coords change
   useEffect(() => {
     const map = mapRef.current;
     const group = layerRef.current;
@@ -100,7 +104,7 @@ export function LegalAidMap({
 
       const title = pickLang(office.name, lang);
       const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${office.lat},${office.lng}`;
-      const safeAddress = office.address ?? 'Verify address on official portal';
+      const safeAddress = office.address ?? labels.verifyAddress;
       const safePhone = office.phone ?? office.helpline ?? '15100';
 
       const popupDiv = document.createElement('div');
@@ -123,7 +127,7 @@ export function LegalAidMap({
       phoneEl.style.fontSize = '11px';
       phoneEl.style.marginTop = '4px';
       phoneEl.style.fontWeight = '600';
-      phoneEl.textContent = `Tel: ${safePhone}`;
+      phoneEl.textContent = `${labels.telLabel}: ${safePhone}`;
 
       const linkEl = document.createElement('a');
       linkEl.href = directionsUrl;
@@ -134,7 +138,7 @@ export function LegalAidMap({
       linkEl.style.fontSize = '11px';
       linkEl.style.fontWeight = '700';
       linkEl.style.color = '#9E772C';
-      linkEl.textContent = 'Open Directions ↗';
+      linkEl.textContent = `${labels.openDirections} ↗`;
 
       popupDiv.append(titleEl, addrEl, phoneEl, linkEl);
       marker.bindPopup(popupDiv);
@@ -146,7 +150,7 @@ export function LegalAidMap({
 
     if (userCoords) {
       L.marker([userCoords.lat, userCoords.lng], { icon: createUserIcon() })
-        .bindPopup('Your approximate location (local browser only)')
+        .bindPopup(labels.yourLocation)
         .addTo(group);
       bounds.push([userCoords.lat, userCoords.lng]);
     }
@@ -154,9 +158,8 @@ export function LegalAidMap({
     if (bounds.length > 0 && !focusedOfficeId) {
       map.fitBounds(L.latLngBounds(bounds).pad(0.25), { maxZoom: 14 });
     }
-  }, [mappableOffices, lang, focusedOfficeId, userCoords, onSelectOffice]);
+  }, [mappableOffices, lang, focusedOfficeId, userCoords, labels, onSelectOffice]);
 
-  // Fly to focused office
   useEffect(() => {
     if (!focusedOfficeId || !mapRef.current) return;
     const marker = markerMapRef.current.get(focusedOfficeId);
@@ -171,8 +174,8 @@ export function LegalAidMap({
     <div
       ref={containerRef}
       role="region"
-      aria-label="Interactive OpenStreetMap showing legal aid authorities and courts"
-      className="h-[380px] w-full rounded-md border border-ivory-300 z-0"
+      aria-label={labels.ariaLabel}
+      className="z-0 h-[380px] w-full rounded-md border border-ivory-300"
     />
   );
 }
