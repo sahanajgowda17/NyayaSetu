@@ -4,6 +4,7 @@ import { isDatabaseConnected } from '../config/db.js';
 import {
   type AuthenticatedRequest,
   requireAuth,
+  requireMfaForPrivileged,
   requireRole,
 } from '../middleware/auth.js';
 import { validateBody } from '../middleware/security.js';
@@ -19,8 +20,8 @@ import { hashIpForAudit } from '../utils/security.js';
 
 export const adminRouter = Router();
 
-// Every admin route requires a valid authenticated session (deny-by-default)
-adminRouter.use(requireAuth);
+// Every admin route requires a valid authenticated session + MFA in prod (deny-by-default)
+adminRouter.use(requireAuth, requireMfaForPrivileged);
 
 const VerifyOfficeSchema = z
   .object({

@@ -196,7 +196,7 @@ const RoleSchema = new Schema(
 const UserSchema = new Schema(
   {
     email: { type: String, required: true, unique: true, lowercase: true, trim: true },
-    password_hash: { type: String, required: true },
+    password_hash: { type: String, required: true, select: false },
     roles: {
       type: [String],
       enum: [
@@ -210,6 +210,12 @@ const UserSchema = new Schema(
     },
     is_active: { type: Boolean, default: true },
     mfa_enabled: { type: Boolean, default: false },
+    // Stored envelope-encrypted (JSON string of encrypted TOTP secret), hidden by default
+    mfa_secret_enc: { type: String, default: null, select: false },
+    mfa_pending_secret_enc: { type: String, default: null, select: false },
+    failed_login_count: { type: Number, default: 0 },
+    locked_until: { type: Date, default: null },
+    password_changed_at: { type: Date, default: () => new Date() },
   },
   { timestamps: true, collection: 'users' }
 );
