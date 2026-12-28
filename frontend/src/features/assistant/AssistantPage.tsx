@@ -14,6 +14,8 @@ import {
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { AI_API_BASE_URL } from '../../lib/runtimeConfig';
+import { loadLegalKnowledge } from '../../lib/dataClient';
+import { answerLocallyFromVerifiedGuides } from '../../lib/localAssistant';
 
 interface SourceCitation {
   title: string;
@@ -25,6 +27,7 @@ interface SourceCitation {
 
 interface AskResponse {
   status: 'answered' | 'abstained' | 'urgent_escalation' | 'blocked_injection';
+  generation_mode?: 'llm_grounded' | 'retrieval_fallback' | 'local_verified_lookup' | 'none';
   predicted_topic: string;
   language: string;
   explanation: string;
@@ -151,10 +154,21 @@ export function AssistantPage() {
     setResponse(null);
 
     if (!AI_API_BASE_URL) {
-      setError(
-        'This static GitHub Pages deployment does not connect to a localhost AI server. Set VITE_AI_API_BASE_URL to your deployed HTTPS FastAPI AI service to enable live RAG answers, or use Know Your Rights and voice input locally.'
-      );
-      setLoading(false);
+      // Honest client-side verified-guide lookup (no localhost leak, no fabricated AI text)
+      try {
+        const bundle = await loadLegalKnowledge();
+        const localRes = answerLocallyFromVerifiedGuides(
+          question.trim(),
+          lang,
+          bundle.rights,
+          bundle.sources
+        );
+        setResponse(localRes);
+      } catch {
+        setError('Unable to load verified legal guides for local search.');
+      } finally {
+        setLoading(false);
+      }
       return;
     }
 
@@ -210,6 +224,18 @@ export function AssistantPage() {
                 <Lock className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
                 <p>{t('assistantPage.privacyRule')}</p>
               </div>
+
+              {!AI_API_BASE_URL && (
+                <div className="mb-4 flex items-start gap-2.5 rounded-md border border-navy-200 bg-navy-50 p-3 text-xs text-navy-900">
+                  <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold-700" aria-hidden="true" />
+                  <p>
+                    <strong>Local Verified Guide Mode:</strong> This static deployment runs the
+                    client-side Privacy Firewall and matches your question directly against our 12
+                    verified source-linked legal guides inside your browser — zero data leaves your
+                    device and no external LLM is called.
+                  </p>
+                </div>
+              )}
 
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
@@ -365,6 +391,11 @@ export function AssistantPage() {
                         </>
                       )}
                     </button>
+                    {response.generation_mode === 'local_verified_lookup' && (
+                      <span className="rounded-sm bg-gold-100 px-2 py-0.5 text-[11px] font-semibold uppercase text-navy-900">
+                        Local Verified Guide
+                      </span>
+                    )}
                     <span className="rounded-sm bg-navy-100 px-2 py-0.5 text-[11px] font-semibold uppercase text-navy-900">
                       Confidence: {response.confidence_level}
                     </span>
@@ -444,7 +475,7 @@ export function AssistantPage() {
                 {t('assistantPage.safeguardsTitle')}
               </h2>
               <ol className="mt-3 list-decimal space-y-2 pl-4 text-xs leading-relaxed text-ink-700">
-                <li>Voice input runs directly in your browser (`{VOICE_LANG_MAP[lang]}`).</li>
+                <li>Voice input runs directly in your browser ({VOICE_LANG_MAP[lang]}).</li>
                 <li>Explicit consent gate before sending text query.</li>
                 <li>AI Privacy Firewall redacts Aadhaar/PAN/phone/email.</li>
                 <li>Prompt-injection &amp; vault-access attempts are blocked.</li>
