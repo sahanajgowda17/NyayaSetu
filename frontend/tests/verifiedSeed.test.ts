@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type {
+  AdvocatePathwaysDataset,
   LegalAidOffice,
   LegalRight,
   LegalSource,
@@ -65,6 +66,29 @@ describe('Verified legal seed data integrity', () => {
       expect(cat.questions.length).toBeGreaterThan(0);
       for (const slug of cat.right_slugs) {
         expect(rightSlugs.has(slug)).toBe(true);
+      }
+    }
+  });
+
+  it('validates advocate pathways dataset uses only official HTTPS sources and no fake contacts', () => {
+    const adv = readSeed<AdvocatePathwaysDataset>('advocate-pathways.json');
+    expect(adv.pathways.length).toBeGreaterThanOrEqual(4);
+    expect(adv.issue_mappings.length).toBeGreaterThanOrEqual(8);
+    expect(adv.verification_checklist.length).toBe(7);
+
+    const pathwayIds = new Set(adv.pathways.map((p) => p.id));
+    for (const pw of adv.pathways) {
+      expect(sourceIds.has(pw.source_id)).toBe(true);
+      expect(pw.portal_url.startsWith('https://')).toBe(true);
+      expect(pw.name.en.length).toBeGreaterThan(2);
+      expect(pw.name.kn.length).toBeGreaterThan(2);
+      expect(pw.name.hi.length).toBeGreaterThan(2);
+    }
+    for (const mapping of adv.issue_mappings) {
+      expect(rightSlugs.has(mapping.right_slug)).toBe(true);
+      expect(mapping.official_url.startsWith('https://')).toBe(true);
+      for (const pid of mapping.pathway_ids) {
+        expect(pathwayIds.has(pid)).toBe(true);
       }
     }
   });

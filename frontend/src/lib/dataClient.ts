@@ -1,4 +1,5 @@
 import type {
+  AdvocatePathwaysDataset,
   District,
   LegalAidOffice,
   LegalRight,
@@ -75,4 +76,12 @@ export async function loadLegalKnowledge(): Promise<LegalKnowledgeBundle> {
   ]);
   cachedBundle = { rights, sources, districts, offices, categories };
   return cachedBundle;
+}
+
+let cachedAdvocatePathways: AdvocatePathwaysDataset | null = null;
+
+export async function loadAdvocatePathways(): Promise<AdvocatePathwaysDataset> {
+  if (cachedAdvocatePathways) return cachedAdvocatePathways;
+  cachedAdvocatePathways = await fetchStaticJson<AdvocatePathwaysDataset>('advocate-pathways.json');
+  return cachedAdvocatePathways;
 }

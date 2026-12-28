@@ -98,3 +98,42 @@ export function pickLangList(list: LocalizedList, lang: string): string[] {
   if (lang === 'hi') return list.hi;
   return list.en;
 }
+
+export interface AdvocatePathway {
+  id: string;
+  category: 'free_legal_aid' | 'pro_bono';
+  source_id: string;
+  name: LocalizedText;
+  summary: LocalizedText;
+  vetting_note: LocalizedText;
+  cost_label: LocalizedText;
+  helpline: string | null;
+  portal_url: string;
+}
+
+export interface AdvocateIssueMapping {
+  id: string;
+  label: LocalizedText;
+  forum: LocalizedText;
+  pathway_ids: string[];
+  right_slug: string;
+  official_url: string;
+  official_label: string;
+  helpline: string;
+}
+
+export interface AdvocateChecklistItem {
+  id: string;
+  title: LocalizedText;
+  detail: LocalizedText;
+  link_url: string | null;
+  link_label: string | null;
+}
+
+export interface AdvocatePathwaysDataset {
+  last_verified_at: string;
+  pathways: AdvocatePathway[];
+  issue_mappings: AdvocateIssueMapping[];
+  section12_categories: LocalizedList;
+  verification_checklist: AdvocateChecklistItem[];
+}

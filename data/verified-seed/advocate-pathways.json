@@ -1,0 +1,410 @@
+{
+  "last_verified_at": "2026-12-28",
+  "pathways": [
+    {
+      "id": "kslsa-dlsa-panel",
+      "category": "free_legal_aid",
+      "source_id": "src-kslsa",
+      "name": {
+        "en": "KSLSA / DLSA / TLSC Panel Advocates",
+        "kn": "KSLSA / DLSA / TLSC ಪ್ಯಾನಲ್ ವಕೀಲರು",
+        "hi": "KSLSA / DLSA / TLSC पैनल अधिवक्ता"
+      },
+      "summary": {
+        "en": "Advocates formally empanelled by District and Taluk Legal Services Authorities under the Legal Services Authorities Act, 1987 to represent eligible citizens free of charge.",
+        "kn": "ಕಾನೂನು ಸೇವೆಗಳ ಪ್ರಾಧಿಕಾರಗಳ ಅಧಿನಿಯಮ, 1987 ರ ಅಡಿಯಲ್ಲಿ ಅರ್ಹ ನಾಗರಿಕರ ಪರವಾಗಿ ಉಚಿತವಾಗಿ ವಾದಿಸಲು ಜಿಲ್ಲಾ ಮತ್ತು ತಾಲೂಕು ಪ್ರಾಧಿಕಾರಗಳಿಂದ ಅಧಿಕೃತವಾಗಿ ನೇಮಕಗೊಂಡ ವಕೀಲರು.",
+        "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के तहत पात्र नागरिकों की निःशुल्क पैरवी करने के लिए जिला और तालुका प्राधिकरणों द्वारा औपचारिक रूप से नामित अधिवक्ता।"
+      },
+      "vetting_note": {
+        "en": "Accountable directly to DLSA/KSLSA; appointed after statutory screening, not paid advertising.",
+        "kn": "ನೇರವಾಗಿ DLSA/KSLSA ಗೆ ಉತ್ತರದಾಯಿಗಳು; ಜಾಹೀರಾತಿನ ಮೂಲಕವಲ್ಲ, ಶಾಸನಬದ್ಧ ಪರಿಶೀಲನೆಯ ನಂತರ ನೇಮಕ.",
+        "hi": "सीधे DLSA/KSLSA के प्रति जवाबदेह; भुगतान किए गए विज्ञापन के नहीं, बल्कि वैधानिक जांच के बाद नियुक्त।"
+      },
+      "cost_label": {
+        "en": "Free for eligible applicants (confirmed by DLSA/TLSC)",
+        "kn": "ಅರ್ಹ ಅರ್ಜಿದಾರರಿಗೆ ಉಚಿತ (DLSA/TLSC ದೃಢಪಡಿಸುತ್ತದೆ)",
+        "hi": "पात्र आवेदकों के लिए निःशुल्क (DLSA/TLSC द्वारा पुष्टि)"
+      },
+      "helpline": "15100",
+      "portal_url": "https://kslsa.kar.nic.in/"
+    },
+    {
+      "id": "nyaya-bandhu-probono",
+      "category": "pro_bono",
+      "source_id": "src-nyayabandhu",
+      "name": {
+        "en": "Nyaya Bandhu (DoJ Pro Bono Advocates)",
+        "kn": "ನ್ಯಾಯ ಬಂಧು (ಕಾನೂನು ಇಲಾಖೆಯ ಪ್ರೋ ಬೋನೋ ವಕೀಲರು)",
+        "hi": "न्याय बंधु (न्याय विभाग प्रो बोनो अधिवक्ता)"
+      },
+      "summary": {
+        "en": "Official Government of India programme connecting eligible marginalized applicants with practicing advocates who volunteer free pro bono representation.",
+        "kn": "ಅರ್ಹ ಮತ್ತು ಹಿಂದುಳಿದ ಅರ್ಜಿದಾರರನ್ನು ಉಚಿತ ಪ್ರೋ ಬೋನೋ ಸೇವೆ ನೀಡುವ ವಕೀಲರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುವ ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಯೋಜನೆ.",
+        "hi": "पात्र एवं वंचित आवेदकों को निःशुल्क प्रो बोनो सेवा देने वाले अधिवक्ताओं से जोड़ने वाला भारत सरकार का आधिकारिक कार्यक्रम।"
+      },
+      "vetting_note": {
+        "en": "Advocates must hold a valid practicing license issued by a State Bar Council to register.",
+        "kn": "ನೋಂದಣಿಗಾಗಿ ವಕೀಲರು ರಾಜ್ಯ ಬಾರ್ ಕೌನ್ಸಿಲ್ ನೀಡಿದ ಮಾನ್ಯ ಅಭ್ಯಾಸ ಪರವಾನಗಿ ಹೊಂದಿರಬೇಕು.",
+        "hi": "पंजीकरण के लिए अधिवक्ताओं के पास राज्य बार काउंसिल द्वारा जारी वैध वकालत लाइसेंस होना अनिवार्य है।"
+      },
+      "cost_label": {
+        "en": "Pro bono (no legal fee for registered eligible applicants)",
+        "kn": "ಪ್ರೋ ಬೋನೋ (ನೋಂದಾಯಿತ ಅರ್ಹರಿಗೆ ಶುಲ್ಕವಿಲ್ಲ)",
+        "hi": "प्रो बोनो (पंजीकृत पात्र आवेदकों के लिए कोई शुल्क नहीं)"
+      },
+      "helpline": null,
+      "portal_url": "https://www.probono-doj.in/"
+    },
+    {
+      "id": "tele-law-panel",
+      "category": "pro_bono",
+      "source_id": "src-telelaw",
+      "name": {
+        "en": "Tele-Law Panel Lawyers (Pre-Litigation Advice)",
+        "kn": "ಟೆಲಿ-ಲಾ ಪ್ಯಾನಲ್ ವಕೀಲರು (ಮೊಕದ್ದಮೆ ಪೂರ್ವ ಸಲಹೆ)",
+        "hi": "टेली-लॉ पैनल अधिवक्ता (मुकदमे से पूर्व सलाह)"
+      },
+      "summary": {
+        "en": "Connects citizens—especially in rural areas via Common Service Centres (CSCs) or the citizen app—with panel lawyers for early legal advice before filing a court case.",
+        "kn": "ಗ್ರಾಮೀಣ ಭಾಗದ ನಾಗರಿಕರಿಗೆ ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರಗಳ (CSC) ಅಥವಾ ಆ್ಯಪ್ ಮೂಲಕ ಪ್ರಕರಣ ದಾಖಲಿಸುವ ಮುನ್ನ ಪ್ಯಾನಲ್ ವಕೀಲರ ಸಲಹೆ ಒದಗಿಸುತ್ತದೆ.",
+        "hi": "विशेष रूप से ग्रामीण नागरिकों को कॉमन सर्विस सेंटर (CSC) या ऐप के माध्यम से मुकदमा दर्ज करने से पहले पैनल वकीलों से कानूनी सलाह दिलाता है।"
+      },
+      "vetting_note": {
+        "en": "Operated under the Department of Justice, Ministry of Law & Justice (GoI).",
+        "kn": "ಭಾರತ ಸರ್ಕಾರದ ಕಾನೂನು ಮತ್ತು ನ್ಯಾಯ ಮಂತ್ರಾಲಯದ ಅಡಿಯಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.",
+        "hi": "भारत सरकार के विधि और न्याय मंत्रालय (न्याय विभाग) के अधीन संचालित।"
+      },
+      "cost_label": {
+        "en": "Free consultation for eligible categories via Tele-Law",
+        "kn": "ಅರ್ಹ ವರ್ಗಗಳಿಗೆ ಟೆಲಿ-ಲಾ ಮೂಲಕ ಉಚಿತ ಸಮಾಲೋಚನೆ",
+        "hi": "पात्र श्रेणियों के लिए टेली-लॉ पर निःशुल्क परामर्श"
+      },
+      "helpline": null,
+      "portal_url": "https://www.tele-law.in/"
+    },
+    {
+      "id": "lok-adalat-mediation",
+      "category": "free_legal_aid",
+      "source_id": "src-nalsa",
+      "name": {
+        "en": "Lok Adalat & Court-Annexed Mediation",
+        "kn": "ಲೋಕ ಅದಾಲತ್ ಮತ್ತು ನ್ಯಾಯಾಲಯದ ಮಧ್ಯಸ್ಥಿಕೆ",
+        "hi": "लोक अदालत और न्यायालय मध्यस्थता"
+      },
+      "summary": {
+        "en": "Statutory alternative dispute resolution forums ideal for settling compoundable disputes, utility bills, motor-accident claims, family conciliation, and wage settlements without prolonged litigation.",
+        "kn": "ಸುದೀರ್ಘ ನ್ಯಾಯಾಲಯದ ಪ್ರಕ್ರಿಯೆ ಇಲ್ಲದೆ ವಿವಾದಗಳು, ವೇತನ, ಮೋಟಾರ್ ಅಪಘಾತ ಮತ್ತು ಕೌಟುಂಬಿಕ ವಿಷಯಗಳನ್ನು ಶೀಘ್ರವಾಗಿ ಇತ್ಯರ್ಥಪಡಿಸುವ ಶಾಸನಬದ್ಧ ವೇದಿಕೆ.",
+        "hi": "लंबे मुकदमे के बिना समझौता योग्य विवादों, वेतन, दुर्घटना दावों और पारिवारिक मामलों के त्वरित निपटारे के लिए वैधानिक मंच।"
+      },
+      "vetting_note": {
+        "en": "Chaired by sitting/retired judicial officers or authorised members; no court fee.",
+        "kn": "ಹಾಲಿ/ನಿವೃತ್ತ ನ್ಯಾಯಾಧೀಶರು ಅಥವಾ ಅಧಿಕೃತ ಸದಸ್ಯರ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ; ನ್ಯಾಯಾಲಯ ಶುಲ್ಕವಿಲ್ಲ.",
+        "hi": "वर्तमान/सेवानिवृत्त न्यायिक अधिकारियों या अधिकृत सदस्यों की अध्यक्षता में; कोई कोर्ट फीस नहीं।"
+      },
+      "cost_label": {
+        "en": "No court fee (refund applies if pending case settles)",
+        "kn": "ನ್ಯಾಯಾಲಯ ಶುಲ್ಕವಿಲ್ಲ (ಬಾಕಿ ಪ್ರಕರಣ ಇತ್ಯರ್ಥವಾದರೆ ಶುಲ್ಕ ಮರುಪಾವತಿ)",
+        "hi": "कोई कोर्ट फीस नहीं (लंबित मामला सुलझने पर शुल्क वापसी)"
+      },
+      "helpline": "15100",
+      "portal_url": "https://nalsa.gov.in/"
+    }
+  ],
+  "issue_mappings": [
+    {
+      "id": "labour",
+      "label": {
+        "en": "Unpaid Wages / Labour Dispute",
+        "kn": "ವೇತನ ಬಾಕಿ / ಕಾರ್ಮಿಕ ವಿವಾದ",
+        "hi": "बकाया वेतन / श्रम विवाद"
+      },
+      "forum": {
+        "en": "Labour Commissioner / Authority under Payment of Wages Act + DLSA Panel Advocate",
+        "kn": "ಕಾರ್ಮಿಕ ಆಯುಕ್ತರು / ವೇತನ ಪಾವತಿ ಪ್ರಾಧಿಕಾರ + DLSA ಪ್ಯಾನಲ್ ವಕೀಲರು",
+        "hi": "श्रम आयुक्त / मजदूरी भुगतान प्राधिकरण + DLSA पैनल अधिवक्ता"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "lok-adalat-mediation", "tele-law-panel"],
+      "right_slug": "labour",
+      "official_url": "https://labour.gov.in/",
+      "official_label": "Ministry of Labour & Employment",
+      "helpline": "15100"
+    },
+    {
+      "id": "domestic-violence",
+      "label": {
+        "en": "Domestic Violence / Women Safety",
+        "kn": "ಕೌಟುಂಬಿಕ ಹಿಂಸೆ / ಮಹಿಳಾ ಸುರಕ್ಷತೆ",
+        "hi": "घरेलू हिंसा / महिला सुरक्षा"
+      },
+      "forum": {
+        "en": "Protection Officer (PWDVA) + Magistrate Court + Free DLSA Legal Aid Advocate",
+        "kn": "ರಕ್ಷಣಾ ಅಧಿಕಾರಿ (PWDVA) + ಮ್ಯಾಜಿಸ್ಟ್ರೇಟ್ ನ್ಯಾಯಾಲಯ + ಉಚಿತ DLSA ವಕೀಲರು",
+        "hi": "संरक्षण अधिकारी (PWDVA) + मजिस्ट्रेट न्यायालय + निःशुल्क DLSA अधिवक्ता"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "nyaya-bandhu-probono", "lok-adalat-mediation"],
+      "right_slug": "domestic-violence",
+      "official_url": "https://wcd.nic.in/",
+      "official_label": "Ministry of Women & Child Development",
+      "helpline": "181 / 112"
+    },
+    {
+      "id": "consumer",
+      "label": {
+        "en": "Defective Product / Consumer Fraud",
+        "kn": "ದೋಷಪೂರಿತ ವಸ್ತು / ಗ್ರಾಹಕ ವಂಚನೆ",
+        "hi": "खराब उत्पाद / उपभोक्ता धोखाधड़ी"
+      },
+      "forum": {
+        "en": "District Consumer Disputes Redressal Commission (e-Daakhil / National Consumer Helpline)",
+        "kn": "ಜಿಲ್ಲಾ ಗ್ರಾಹಕ ವಿವಾದಗಳ ಪರಿಹಾರ ಆಯೋಗ (ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿ)",
+        "hi": "जिला उपभोक्ता विवाद प्रतितोष आयोग (राष्ट्रीय उपभोक्ता हेल्पलाइन)"
+      },
+      "pathway_ids": ["tele-law-panel", "kslsa-dlsa-panel", "lok-adalat-mediation"],
+      "right_slug": "consumer",
+      "official_url": "https://consumerhelpline.gov.in/",
+      "official_label": "National Consumer Helpline (1915)",
+      "helpline": "1915"
+    },
+    {
+      "id": "property-land",
+      "label": {
+        "en": "Property, Land Records & Inheritance",
+        "kn": "ಆಸ್ತಿ, ಭೂ ದಾಖಲೆಗಳು ಮತ್ತು ಉತ್ತರಾಧಿಕಾರ",
+        "hi": "संपत्ति, भूमि अभिलेख और उत्तराधिकार"
+      },
+      "forum": {
+        "en": "Revenue Office (Bhoomi / Tahsildar) or Civil Court + DLSA / Nyaya Bandhu Advocate",
+        "kn": "ಕಂದಾಯ ಕಚೇರಿ (ಭೂಮಿ / ತಹಸೀಲ್ದಾರ್) ಅಥವಾ ಸಿವಿಲ್ ನ್ಯಾಯಾಲಯ + DLSA / ನ್ಯಾಯ ಬಂಧು",
+        "hi": "राजस्व कार्यालय (भूमि / तहसीलदार) या सिविल कोर्ट + DLSA / न्याय बंधु"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "nyaya-bandhu-probono", "tele-law-panel", "lok-adalat-mediation"],
+      "right_slug": "property-land",
+      "official_url": "https://landrecords.karnataka.gov.in/",
+      "official_label": "Karnataka Land Records (Bhoomi)",
+      "helpline": "15100"
+    },
+    {
+      "id": "cyber-crime",
+      "label": {
+        "en": "Cyber Crime / Online Financial Fraud",
+        "kn": "ಸೈಬರ್ ಅಪರಾಧ / ಆನ್‌ಲೈನ್ ವಂಚನೆ",
+        "hi": "साइबर अपराध / ऑनलाइन वित्तीय धोखाधड़ी"
+      },
+      "forum": {
+        "en": "National Cyber Crime Reporting Portal (1930) + Cyber Police Station + DLSA Legal Aid",
+        "kn": "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ವರದಿ ಪೋರ್ಟಲ್ (1930) + ಸೈಬರ್ ಠಾಣೆ + DLSA",
+        "hi": "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल (1930) + साइबर थाना + DLSA"
+      },
+      "pathway_ids": ["tele-law-panel", "kslsa-dlsa-panel"],
+      "right_slug": "cyber-crime",
+      "official_url": "https://cybercrime.gov.in/",
+      "official_label": "National Cyber Crime Portal",
+      "helpline": "1930"
+    },
+    {
+      "id": "senior-citizens",
+      "label": {
+        "en": "Senior Citizen Maintenance / Abuse",
+        "kn": "ಹಿರಿಯ ನಾಗರಿಕರ ಪೋಷಣೆ / ಕಿರುಕುಳ",
+        "hi": "वरिष्ठ नागरिक भरण-पोषण / दुर्व्यवहार"
+      },
+      "forum": {
+        "en": "Maintenance Tribunal (Assistant Commissioner) + Elder Line (14567) + DLSA Panel Advocate",
+        "kn": "ಪೋಷಣಾ ನ್ಯಾಯಮಂಡಳಿ (ಸಹಾಯಕ ಆಯುಕ್ತರು) + ಎಲ್ಡರ್ ಲೈನ್ (14567) + DLSA",
+        "hi": "भरण-पोषण अधिकरण + एल्डर लाइन (14567) + DLSA पैनल अधिवक्ता"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "lok-adalat-mediation", "nyaya-bandhu-probono"],
+      "right_slug": "senior-citizens",
+      "official_url": "https://socialjustice.gov.in/",
+      "official_label": "Senior Citizens Welfare Portal",
+      "helpline": "14567"
+    },
+    {
+      "id": "police-arrest",
+      "label": {
+        "en": "Police / FIR / Bail / Custody Rights",
+        "kn": "ಪೊಲೀಸ್ / FIR / ಜಾಮೀನು / ಬಂಧನ ಹಕ್ಕುಗಳು",
+        "hi": "पुलिस / FIR / जमानत / गिरफ्तारी अधिकार"
+      },
+      "forum": {
+        "en": "Criminal Court / Duty Magistrate + Remand / Legal Aid Defence Counsel (DLSA)",
+        "kn": "ಕ್ರಿಮಿನಲ್ ನ್ಯಾಯಾಲಯ / ಮ್ಯಾಜಿಸ್ಟ್ರೇಟ್ + ಕಾನೂನು ನೆರವು ರಕ್ಷಣಾ ವಕೀಲರು (DLSA)",
+        "hi": "आपराधिक न्यायालय / मजिस्ट्रेट + लीगल एड डिफेंस काउंसिल (DLSA)"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "nyaya-bandhu-probono"],
+      "right_slug": "arrest-fir-rights",
+      "official_url": "https://ecourts.gov.in/",
+      "official_label": "eCourts India Services",
+      "helpline": "15100 / 112"
+    },
+    {
+      "id": "rti",
+      "label": {
+        "en": "RTI / Government Service Delay",
+        "kn": "ಮಾಹಿತಿ ಹಕ್ಕು (RTI) / ಸರ್ಕಾರಿ ಸೇವಾ ವಿಳಂಬ",
+        "hi": "RTI / सरकारी सेवा में देरी"
+      },
+      "forum": {
+        "en": "Public Information Officer (PIO) → First Appellate Authority → Information Commission",
+        "kn": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ (PIO) → ಪ್ರಥಮ ಮೇಲ್ಮನವಿ → ಮಾಹಿತಿ ಆಯೋಗ",
+        "hi": "लोक सूचना अधिकारी (PIO) → प्रथम अपीलीय प्राधिकारी → सूचना आयोग"
+      },
+      "pathway_ids": ["tele-law-panel", "kslsa-dlsa-panel"],
+      "right_slug": "rti",
+      "official_url": "https://rtionline.gov.in/",
+      "official_label": "RTI Online Portal",
+      "helpline": "15100"
+    },
+    {
+      "id": "general-aid",
+      "label": {
+        "en": "Not Sure / General Civil or Family Dispute",
+        "kn": "ಖಚಿತವಿಲ್ಲ / ಸಾಮಾನ್ಯ ಸಿವಿಲ್ ಅಥವಾ ಕೌಟುಂಬಿಕ ವಿವಾದ",
+        "hi": "अनिश्चित / सामान्य सिविल या पारिवारिक विवाद"
+      },
+      "forum": {
+        "en": "DLSA / TLSC Front Office + Tele-Law Pre-Litigation Desk",
+        "kn": "DLSA / TLSC ಮುಂಭಾಗದ ಕಚೇರಿ + ಟೆಲಿ-ಲಾ ಸಮಾಲೋಚನೆ",
+        "hi": "DLSA / TLSC फ्रंट ऑफिस + टेली-लॉ परामर्श डेस्क"
+      },
+      "pathway_ids": ["kslsa-dlsa-panel", "nyaya-bandhu-probono", "tele-law-panel", "lok-adalat-mediation"],
+      "right_slug": "free-legal-aid",
+      "official_url": "https://nalsa.gov.in/",
+      "official_label": "NALSA Official Portal",
+      "helpline": "15100"
+    }
+  ],
+  "section12_categories": {
+    "en": [
+      "Women and children",
+      "Members of Scheduled Castes (SC) or Scheduled Tribes (ST)",
+      "Persons with disabilities or mental illness",
+      "Industrial workmen or victims of mass disaster/violence/trafficking",
+      "Persons in custody",
+      "Individuals whose annual income is below the notified Karnataka state threshold (confirm current limit directly at DLSA/KSLSA)"
+    ],
+    "kn": [
+      "ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳು",
+      "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ಅಥವಾ ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST) ಸದಸ್ಯರು",
+      "ವಿಕಲಚೇತನರು",
+      "ಕೈಗಾರಿಕಾ ಕಾರ್ಮಿಕರು ಅಥವಾ ದುರಂತ/ಹಿಂಸಾಚಾರ ಸಂತ್ರಸ್ತರು",
+      "ಬಂಧನದಲ್ಲಿರುವ ವ್ಯಕ್ತಿಗಳು",
+      "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ನಿಗದಿತ ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಆದಾಯ ಹೊಂದಿರುವವರು (ಪ್ರಸ್ತುತ ಮಿತಿಯನ್ನು DLSA/KSLSA ಯಲ್ಲಿ ದೃಢಪಡಿಸಿ)"
+    ],
+    "hi": [
+      "महिलाएँ और बच्चे",
+      "अनुसूचित जाति (SC) या अनुसूचित जनजाति (ST) के सदस्य",
+      "दिव्यांगजन या मानसिक रूप से अस्वस्थ व्यक्ति",
+      "औद्योगिक श्रमिक या आपदा/हिंसा/तस्करी से पीड़ित व्यक्ति",
+      "हिरासत में मौजूद व्यक्ति",
+      "वे व्यक्ति जिनकी वार्षिक आय राज्य द्वारा अधिसूचित सीमा से कम है (वर्तमान सीमा DLSA/KSLSA में पुष्टि करें)"
+    ]
+  },
+  "verification_checklist": [
+    {
+      "id": "bar-enrolment",
+      "title": {
+        "en": "Verify State Bar Council Enrolment Number",
+        "kn": "ರಾಜ್ಯ ಬಾರ್ ಕೌನ್ಸಿಲ್ ನೋಂದಣಿ ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+        "hi": "राज्य बार काउंसिल पंजीकरण संख्या की जांच करें"
+      },
+      "detail": {
+        "en": "Ask for the advocate's State Bar Council enrolment number (e.g., Karnataka roll) and verify active standing with the Karnataka State Bar Council before paying.",
+        "kn": "ಶುಲ್ಕ ಪಾವತಿಸುವ ಮೊದಲು ವಕೀಲರ ನೋಂದಣಿ ಸಂಖ್ಯೆಯನ್ನು ಕೇಳಿ ಕರ್ನಾಟಕ ರಾಜ್ಯ ಬಾರ್ ಕೌನ್ಸಿಲ್‌ನಲ್ಲಿ ದೃಢಪಡಿಸಿ.",
+        "hi": "फीस देने से पहले अधिवक्ता का पंजीकरण नंबर पूछें और कर्नाटक राज्य बार काउंसिल से सक्रिय स्थिति की जांच करें।"
+      },
+      "link_url": "https://ksbc.org.in/",
+      "link_label": "KSBC Portal"
+    },
+    {
+      "id": "written-fee",
+      "title": {
+        "en": "Get a Written Fee Scope & Payment Receipts",
+        "kn": "ಲಿಖಿತ ಶುಲ್ಕ ವಿವರ ಮತ್ತು ಪಾವತಿ ರಸೀದಿ ಪಡೆಯಿರಿ",
+        "hi": "लिखित फीस विवरण और भुगतान रसीद लें"
+      },
+      "detail": {
+        "en": "Clarify filing fees, appearance fees, and clerk charges in writing. Always take dated receipts for every payment (avoid undocumented cash transfers).",
+        "kn": "ಫೈಲಿಂಗ್ ಶುಲ್ಕ, ಹಾಜರಾತಿ ಶುಲ್ಕ ಮತ್ತು ಇತರ ವೆಚ್ಚಗಳನ್ನು ಲಿಖಿತವಾಗಿ ತಿಳಿದುಕೊಳ್ಳಿ ಹಾಗೂ ಪ್ರತಿ ಪಾವತಿಗೆ ರಸೀದಿ ಪಡೆಯಿರಿ.",
+        "hi": "फाइलिंग और सुनवाई शुल्क लिखित रूप में स्पष्ट करें। हर भुगतान की दिनांकित रसीद अवश्य लें।"
+      },
+      "link_url": null,
+      "link_label": null
+    },
+    {
+      "id": "vakalatnama-copy",
+      "title": {
+        "en": "Keep Copies of Your Signed Vakalatnama & Filings",
+        "kn": "ಸಹಿ ಮಾಡಿದ ವಕಾಲತನಾಮ ಮತ್ತು ಅರ್ಜಿ ಪ್ರತಿಗಳನ್ನು ಇರಿಸಿಕೊಳ್ಳಿ",
+        "hi": "हस्ताक्षरित वकालतनामा और याचिका की प्रतियाँ रखें"
+      },
+      "detail": {
+        "en": "Never sign blank papers. Keep scanned or physical copies of your Vakalatnama, petition, notices, and evidence submitted to court.",
+        "kn": "ಖಾಲಿ ಕಾಗದಗಳಿಗೆ ಎಂದಿಗೂ ಸಹಿ ಮಾಡಬೇಡಿ. ವಕಾಲತನಾಮ, ಅರ್ಜಿ ಮತ್ತು ನೋಟಿಸ್‌ಗಳ ಪ್ರತಿಗಳನ್ನು ನಿಮ್ಮ ಬಳಿ ಇರಿಸಿಕೊಳ್ಳಿ.",
+        "hi": "कभी भी कोरे कागज़ पर हस्ताक्षर न करें। अपने वकालतनामा, याचिका और नोटिस की प्रतियाँ सुरक्षित रखें।"
+      },
+      "link_url": null,
+      "link_label": null
+    },
+    {
+      "id": "ecourts-track",
+      "title": {
+        "en": "Track Your Case Independently on eCourts",
+        "kn": "eCourts ಮೂಲಕ ನಿಮ್ಮ ಪ್ರಕರಣವನ್ನು ಸ್ವತಃ ಪರಿಶೀಲಿಸಿ",
+        "hi": "eCourts पर अपने मामले की स्वतंत्र रूप से जांच करें"
+      },
+      "detail": {
+        "en": "Ask for your official CNR (Case Number Record) so you can verify hearing dates and orders directly on eCourts instead of relying only on verbal updates.",
+        "kn": "ವಿಚಾರಣೆ ದಿನಾಂಕ ಮತ್ತು ಆದೇಶಗಳನ್ನು ನೇರವಾಗಿ ನೋಡಲು ನಿಮ್ಮ ಅಧಿಕೃತ CNR ಸಂಖ್ಯೆಯನ್ನು ಕೇಳಿ eCourts ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+        "hi": "सुनवाई की तारीख और आदेश सीधे देखने के लिए आधिकारिक CNR नंबर पूछें और eCourts पर ट्रैक करें।"
+      },
+      "link_url": "https://ecourts.gov.in/",
+      "link_label": "eCourts India"
+    },
+    {
+      "id": "no-guarantee",
+      "title": {
+        "en": "Walk Away from 'Guaranteed Win' Claims",
+        "kn": "'ಖಚಿತ ಗೆಲುವು' ಎಂಬ ಭರವಸೆಗಳನ್ನು ನಂಬಬೇಡಿ",
+        "hi": "'गारंटीड जीत' के दावों से सावधान रहें"
+      },
+      "detail": {
+        "en": "No ethical advocate can legally guarantee a court judgment or claim personal influence over a judge. Courts decide on law and evidence.",
+        "kn": "ಯಾವುದೇ ನೈತಿಕ ವಕೀಲರು ನ್ಯಾಯಾಲಯದ ತೀರ್ಪನ್ನು ಖಚಿತವಾಗಿ ಹೇಳಲಾರರು ಅಥವಾ ನ್ಯಾಯಾಧೀಶರ ಮೇಲೆ ಪ್ರಭಾವವಿದೆ ಎಂದು ಹೇಳಲಾರರು.",
+        "hi": "कोई भी ईमानदार अधिवक्ता अदालती फैसले की गारंटी नहीं दे सकता और न ही जज पर प्रभाव का दावा कर सकता है।"
+      },
+      "link_url": "https://www.barcouncilofindia.org/",
+      "link_label": "Bar Council of India"
+    },
+    {
+      "id": "no-bribe",
+      "title": {
+        "en": "Refuse Any Payment Meant for 'Bribes'",
+        "kn": "'ಲಂಚ' ನೀಡಲು ಕೇಳುವ ಹಣವನ್ನು ನಿರಾಕರಿಸಿ",
+        "hi": "'रिश्वत' के नाम पर मांगे गए पैसे देने से मना करें"
+      },
+      "detail": {
+        "en": "Never pay money described as setting/bribing police, clerks, or officials. It is illegal and frequently a scam.",
+        "kn": "ಪೊಲೀಸ್, ಸಿಬ್ಬಂದಿ ಅಥವಾ ಅಧಿಕಾರಿಗಳಿಗೆ ಲಂಚ ನೀಡಲು ಕೇಳುವ ಹಣವನ್ನು ಎಂದಿಗೂ ಪಾವತಿಸಬೇಡಿ. ಅದು ಕಾನೂನುಬಾಹಿರ.",
+        "hi": "पुलिस, क्लर्क या अधिकारियों को रिश्वत देने के नाम पर कभी पैसा न दें। यह गैरकानूनी और अक्सर ठगी होती है।"
+      },
+      "link_url": null,
+      "link_label": null
+    },
+    {
+      "id": "check-free-aid-first",
+      "title": {
+        "en": "Check Free Legal Aid Eligibility First (15100)",
+        "kn": "ಮೊದಲು ಉಚಿತ ಕಾನೂನು ನೆರವು ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ (15100)",
+        "hi": "पहले निःशुल्क विधिक सहायता की पात्रता जांचें (15100)"
+      },
+      "detail": {
+        "en": "If you fall under Section 12 categories, you may receive a vetted DLSA panel advocate without fees. You can also report advocate misconduct to your State Bar Council.",
+        "kn": "ನೀವು ಸೆಕ್ಷನ್ 12 ವರ್ಗಕ್ಕೆ ಸೇರಿದರೆ ಉಚಿತ DLSA ವಕೀಲರನ್ನು ಪಡೆಯಬಹುದು. ವಕೀಲರ ದುರ್ನಡತೆ ಇದ್ದರೆ ರಾಜ್ಯ ಬಾರ್ ಕೌನ್ಸಿಲ್‌ಗೆ ದೂರು ನೀಡಬಹುದು.",
+        "hi": "धारा 12 श्रेणी में आने पर आपको निःशुल्क DLSA पैनल वकील मिल सकता है। दुर्व्यवहार की शिकायत राज्य बार काउंसिल में की जा सकती है।"
+      },
+      "link_url": "https://nalsa.gov.in/",
+      "link_label": "NALSA Portal"
+    }
+  ]
+}

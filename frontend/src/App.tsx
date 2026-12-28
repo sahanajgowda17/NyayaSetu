@@ -15,6 +15,9 @@ const RightDetailPage = lazy(() =>
 const LegalAidDirectoryPage = lazy(() =>
   import('./features/legal-aid/LegalAidDirectoryPage').then((m) => ({ default: m.LegalAidDirectoryPage }))
 );
+const FindAdvocatePage = lazy(() =>
+  import('./features/advocates/FindAdvocatePage').then((m) => ({ default: m.FindAdvocatePage }))
+);
 const GuidedNavigatorPage = lazy(() =>
   import('./features/navigator/GuidedNavigatorPage').then((m) => ({ default: m.GuidedNavigatorPage }))
 );
@@ -49,6 +52,7 @@ export function App() {
             <Route path="/rights" element={<RightsCentrePage />} />
             <Route path="/rights/:slug" element={<RightDetailPage />} />
             <Route path="/legal-aid" element={<LegalAidDirectoryPage />} />
+            <Route path="/find-advocate" element={<FindAdvocatePage />} />
             <Route path="/navigator" element={<GuidedNavigatorPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
             <Route path="/vault" element={<VaultPage />} />

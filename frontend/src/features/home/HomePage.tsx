@@ -149,6 +149,12 @@ export function HomePage() {
                     desc: t('hero.actions.aidDesc'),
                   },
                   {
+                    to: '/find-advocate',
+                    icon: Users,
+                    title: t('advocatePage.quickTitle'),
+                    desc: t('advocatePage.quickDesc'),
+                  },
+                  {
                     to: '/navigator',
                     icon: Compass,
                     title: t('hero.actions.navigatorTitle'),

@@ -7,7 +7,10 @@ import {
   Search,
   Navigation,
   Mail,
+  ArrowRight,
+  Scale,
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useLegalKnowledge } from '../../hooks/useLegalKnowledge';
 import { pickLang } from '../../types/legal';
@@ -136,6 +139,30 @@ export function LegalAidDirectoryPage() {
           <p>
             <strong>{t('legalAidPage.policyPrefix')}</strong> {t('legalAidPage.policyBody')}
           </p>
+        </div>
+
+        {/* Vetted Advocate & Pro Bono Pathway Matcher Banner */}
+        <div className="mb-6 flex flex-col justify-between gap-4 rounded-md border border-gold-200 bg-navy-900 p-5 text-white shadow-civic sm:flex-row sm:items-center">
+          <div className="flex items-start gap-3">
+            <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded border border-gold-200/30 bg-navy-800 text-gold-200">
+              <Scale className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div>
+              <h2 className="font-serif text-base font-bold text-white sm:text-lg">
+                {t('advocatePage.bannerTitle')}
+              </h2>
+              <p className="mt-0.5 max-w-2xl text-xs leading-relaxed text-ivory-200">
+                {t('advocatePage.bannerBody')}
+              </p>
+            </div>
+          </div>
+          <Link
+            to="/find-advocate"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-md bg-gold-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-gold-700"
+          >
+            <span>{t('advocatePage.bannerCta')}</span>
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </Link>
         </div>
 
         {/* Interactive OpenStreetMap Section */}
