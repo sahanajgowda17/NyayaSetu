@@ -94,5 +94,37 @@
     "url": "https://socialjustice.gov.in/",
     "last_verified_at": "2026-12-27",
     "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-nyayabandhu",
+    "authority": "Department of Justice, Ministry of Law & Justice (GoI)",
+    "title": "Nyaya Bandhu — Pro Bono Legal Services Portal",
+    "url": "https://www.probono-doj.in/",
+    "last_verified_at": "2026-12-28",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-telelaw",
+    "authority": "Department of Justice, Ministry of Law & Justice (GoI)",
+    "title": "Tele-Law — Pre-Litigation Legal Advice via Panel Lawyers",
+    "url": "https://www.tele-law.in/",
+    "last_verified_at": "2026-12-28",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-ksbc",
+    "authority": "Karnataka State Bar Council (KSBC)",
+    "title": "Karnataka State Bar Council — Advocate Roll & Regulatory Authority",
+    "url": "https://ksbc.org.in/",
+    "last_verified_at": "2026-12-28",
+    "verification_status": "verified_portal_root"
+  },
+  {
+    "id": "src-bci",
+    "authority": "Bar Council of India (BCI)",
+    "title": "Bar Council of India — Statutory Regulator for Advocates",
+    "url": "https://www.barcouncilofindia.org/",
+    "last_verified_at": "2026-12-28",
+    "verification_status": "verified_portal_root"
   }
 ]
