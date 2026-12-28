@@ -338,5 +338,42 @@
     "safeguardsTitle": "Zero-Trust Safeguards",
     "shareLimitTitle": "Important Sharing Limitation",
     "shareLimitBody": "Short-lived share links (max 7 days) store only a SHA-256 token hash and can be revoked anytime. However, revocation cannot erase copies already downloaded, saved, or photographed by a recipient."
+  },
+  "authPage": {
+    "navButton": "Sign In",
+    "eyebrow": "Optional Account · Zero-Trust Security",
+    "title": "Sign In to NyayaSetu",
+    "subtitle": "Sign in only if you use the optional encrypted Document Vault or are an authorized administrator. Reading legal rights and finding free legal aid never requires an account.",
+    "tabLogin": "Sign In",
+    "tabRegister": "Create Account",
+    "tabReset": "Forgot Password",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@example.org",
+    "passwordLabel": "Password",
+    "passwordHint": "Minimum 10 characters for new accounts",
+    "totpLabel": "6-Digit Authenticator Code (MFA, if enabled)",
+    "totpPlaceholder": "000000",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submitLogin": "Sign In Securely",
+    "submitRegister": "Create Vault Account",
+    "submitReset": "Send Reset Request",
+    "submitting": "Please wait…",
+    "registerSuccess": "Account created with least-privilege citizen Vault access. Please sign in now.",
+    "staticNoticeTitle": "Static Deployment Mode",
+    "staticNoticeBody": "No backend API URL (VITE_API_BASE_URL) is configured on this GitHub Pages host, so account sign-in is disabled instead of calling localhost. You can browse all public legal awareness tools freely without logging in.",
+    "unreachableError": "Cannot reach the NyayaSetu authentication server. Verify the backend API is running and CORS_ORIGIN is configured.",
+    "noLoginTitle": "You Don’t Need an Account for Public Help",
+    "noLoginBody": "Privacy-first design means citizens can read all 12 legal guides, search Bengaluru court locations on the map, and use the Guided Navigator completely anonymously.",
+    "browseRights": "Know Your Rights",
+    "openMap": "Free Legal Aid & Map",
+    "openNavigator": "Guided Help Navigator",
+    "securityNoteTitle": "Security Protections",
+    "securityPoints": [
+      "Passwords hashed with salted scrypt (never stored in plaintext).",
+      "HttpOnly SameSite=Strict session cookies with refresh-token rotation.",
+      "Progressive lockout after repeated failed sign-in attempts.",
+      "Optional RFC 6238 TOTP MFA (enforced for privileged admin roles in production)."
+    ]
   }
 }

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, X, PhoneCall, ShieldAlert } from 'lucide-react';
+import { Menu, X, PhoneCall, ShieldAlert, LogIn } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { BrandMark } from '../common/BrandMark';
 
@@ -116,9 +116,18 @@ export function SiteHeader() {
             ))}
           </ul>
 
-          <span className="text-xs font-medium text-gold-200">
-            EN · ಕನ್ನಡ · हिन्दी
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="text-xs font-medium text-gold-200">
+              EN · ಕನ್ನಡ · हिन्दी
+            </span>
+            <Link
+              to="/login"
+              className="inline-flex items-center gap-1.5 rounded-md border border-gold-200/40 bg-gold-600 px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-gold-700"
+            >
+              <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{t('authPage.navButton')}</span>
+            </Link>
+          </div>
         </div>
       </nav>
 
@@ -148,6 +157,22 @@ export function SiteHeader() {
                 </NavLink>
               </li>
             ))}
+            <li>
+              <NavLink
+                to="/login"
+                onClick={() => setMobileOpen(false)}
+                className={({ isActive }) =>
+                  `flex items-center gap-2 px-2 py-3 text-sm font-semibold ${
+                    isActive
+                      ? 'border-l-4 border-gold-500 pl-3 text-gold-200'
+                      : 'text-gold-200 hover:text-white'
+                  }`
+                }
+              >
+                <LogIn className="h-4 w-4" aria-hidden="true" />
+                <span>{t('authPage.navButton')}</span>
+              </NavLink>
+            </li>
             <li className="flex items-center justify-between px-2 py-3 text-xs text-ivory-200">
               <span>{t('brand.helplineLabel')}: <strong className="text-white">15100</strong></span>
               <span>{t('brand.emergencyLabel')}: <strong className="text-red-200">112</strong></span>

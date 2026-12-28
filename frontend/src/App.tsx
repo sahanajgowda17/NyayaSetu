@@ -27,6 +27,9 @@ const VaultPage = lazy(() =>
 const AdminDashboardPage = lazy(() =>
   import('./features/admin/AdminDashboardPage').then((m) => ({ default: m.AdminDashboardPage }))
 );
+const LoginPage = lazy(() =>
+  import('./features/auth/LoginPage').then((m) => ({ default: m.LoginPage }))
+);
 
 function RouteFallback() {
   return (
@@ -49,6 +52,7 @@ export function App() {
             <Route path="/navigator" element={<GuidedNavigatorPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
             <Route path="/vault" element={<VaultPage />} />
+            <Route path="/login" element={<LoginPage />} />
             <Route path="/admin" element={<AdminDashboardPage />} />
 
             <Route
